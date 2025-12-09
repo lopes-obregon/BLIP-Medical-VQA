@@ -1,0 +1,2249 @@
+image_path,question,answer,split
+vqa_rad_images/test_0.jpg,Are regions of the brain infarcted?,Yes,test
+vqa_rad_images/train_1.jpg,Are the lungs normal appearing?,No,train
+vqa_rad_images/train_2.jpg,Is there evidence of a pneumothorax,No,train
+vqa_rad_images/train_3.jpg,What type of imaging does this not represent?,Ultrasound,train
+vqa_rad_images/train_4.jpg,Is this a MRI of the chest?,No,train
+vqa_rad_images/test_5.jpg,What is not pictured in this image?,The extremities,test
+vqa_rad_images/train_6.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/train_7.jpg,Is there evidence of an aortic aneurysm?,No,train
+vqa_rad_images/train_8.jpg,Where is the abnormality?,Left temporal lobe,train
+vqa_rad_images/train_9.jpg,Is there blunting of the costovertebral angles?,No,train
+vqa_rad_images/test_10.jpg,Is there evidence of an aortic aneurysm?,Yes,test
+vqa_rad_images/train_11.jpg,Which organ system is abnormal in this image?,Cardiovascular,train
+vqa_rad_images/train_12.jpg,Is there airspace consolidation on the left side?,Yes,train
+vqa_rad_images/train_13.jpg,Is this an axial plane?,Yes,train
+vqa_rad_images/train_14.jpg,Where is the pathology in this image?,Vasculature,train
+vqa_rad_images/test_15.jpg,Is there a pneumothorax?,No,test
+vqa_rad_images/train_16.jpg,What type of imaging is this?,Mri diffusion weighted,train
+vqa_rad_images/train_17.jpg,What organ system is pictured?,The brain,train
+vqa_rad_images/train_18.jpg,Is there a fracture?,No,train
+vqa_rad_images/train_19.jpg,How is the patient oriented?,Posterior-anterior,train
+vqa_rad_images/test_20.jpg,Is there swelling of the grey matter?,Yes,test
+vqa_rad_images/train_21.jpg,Is there vascular pathology in this image?,Yes,train
+vqa_rad_images/train_22.jpg,Is this an anterior posterior image?,No,train
+vqa_rad_images/train_23.jpg,Is there cardiomyopathy?,Yes,train
+vqa_rad_images/train_24.jpg,Is this the brain?,Yes,train
+vqa_rad_images/test_25.jpg,Is there air under the diaphragm?,No,test
+vqa_rad_images/train_26.jpg,What type of image is this?,Chest x-ray,train
+vqa_rad_images/train_27.jpg,Is this a CT image?,No,train
+vqa_rad_images/train_28.jpg,Is this an anterior-posterior image,No,train
+vqa_rad_images/train_29.jpg,In what plane is this image oriented?,Axial,train
+vqa_rad_images/test_30.jpg,Is there a skull fracture pictured?,No,test
+vqa_rad_images/train_31.jpg,Are >12 ribs present in the image?,Yes,train
+vqa_rad_images/train_32.jpg,does this represent adequate inspiratory effort?,Yes,train
+vqa_rad_images/train_33.jpg,Is there a rib fracture?,No,train
+vqa_rad_images/train_34.jpg,Is there evidence of any fractures of the ribs?,No,train
+vqa_rad_images/test_35.jpg,Is there any intraparenchymal abnormalities in the lung fields?,No,test
+vqa_rad_images/train_36.jpg,Is there evidence of any abnormalities of the lung parenchyma?,No,train
+vqa_rad_images/train_37.jpg,was the arterial contrast phase selected?,Yes,train
+vqa_rad_images/train_38.jpg,does this plane of section include the gastric cardia?,Yes,train
+vqa_rad_images/train_39.jpg,Is there evidence of small bowel obstruction on this image?,Yes,train
+vqa_rad_images/test_40.jpg,Is there small bowel thickening present?,Yes,test
+vqa_rad_images/train_41.jpg,was the patient positioned appropriately 	without tilting?,Yes,train
+vqa_rad_images/train_42.jpg,was this taken with good x ray penetration,Yes,train
+vqa_rad_images/train_43.jpg,Are the common ileac arteries and veins patent in this section?,Yes,train
+vqa_rad_images/train_44.jpg,Are the common iliac vasculature open?,Yes,train
+vqa_rad_images/test_45.jpg,Is the spleen normal size?,Yes,test
+vqa_rad_images/train_46.jpg,Is the size of the spleen normal?,Yes,train
+vqa_rad_images/train_47.jpg,Are there air fluid levels present in the small bowel?,Yes,train
+vqa_rad_images/train_48.jpg,is there contrast material showing air-fluid levels in the small bowel,Yes,train
+vqa_rad_images/train_49.jpg,Is/Are the mass located near/in the mid brain?,Yes,train
+vqa_rad_images/test_50.jpg,Is the mass compressing the mid brain on this section?,Yes,test
+vqa_rad_images/train_51.jpg,Is the mass pushing on the midbrain structures?,Yes,train
+vqa_rad_images/train_52.jpg,Are brain structures shifted across the midline?,No,train
+vqa_rad_images/train_53.jpg,is there a midline shift of the cerebral parenchyma?,No,train
+vqa_rad_images/train_54.jpg,Is the gallbladder large in size?,No,train
+vqa_rad_images/test_55.jpg,Is the gallbladder distended?,No,test
+vqa_rad_images/train_56.jpg,Are there >8 ribs shown in this image?,Yes,train
+vqa_rad_images/train_57.jpg,Are there at least 8 ribs visible for good inspiratory effort?,Yes,train
+vqa_rad_images/train_58.jpg,is this an image of the cerebellum,Yes,train
+vqa_rad_images/train_59.jpg,Is this a transverse section?,Yes,train
+vqa_rad_images/test_60.jpg,Is the patient's vertebral body indicative of normal aging?,Yes,test
+vqa_rad_images/train_61.jpg,any observed degenerative changes in the vertebral body?,No,train
+vqa_rad_images/train_62.jpg,is the small bowel appropriately identified with GI contrast?,Yes,train
+vqa_rad_images/train_63.jpg,Is there a small bowel obstruction?,Yes,train
+vqa_rad_images/train_64.jpg,Is there evidence of herniation of the small bowel into the abdominal wall?,No,train
+vqa_rad_images/test_65.jpg,Is there evidence of an abdominal hernia?,No,test
+vqa_rad_images/train_66.jpg,Are there air-fluid levels present on this CT radiograph?,Yes,train
+vqa_rad_images/train_67.jpg,Is there evidence of air fluid levels in the patient's bowel?,Yes,train
+vqa_rad_images/train_68.jpg,Have brain structures crossed the midline of the brain?,Yes,train
+vqa_rad_images/train_69.jpg,Is there evidence of midlight shift of structures on this MRI?,Yes,train
+vqa_rad_images/test_70.jpg,was this taken in PA position?,Yes,test
+vqa_rad_images/train_71.jpg,Is there evidence of air in the peritoneum?,Yes,train
+vqa_rad_images/train_72.jpg,Is there air in the peritoneal cavity?,Yes,train
+vqa_rad_images/train_73.jpg,Are the hilar soft tissue densities symmetric?,No,train
+vqa_rad_images/train_74.jpg,Are the soft tissue densities in the left hilum equivalent in size to the soft tissue densities in the right hilum?,No,train
+vqa_rad_images/test_75.jpg,Is the descending aortic silhouette of normal contour?,Yes,test
+vqa_rad_images/train_76.jpg,Is the descending aortic silhouette of normal contour and size?,Yes,train
+vqa_rad_images/train_77.jpg,Is there tortuosity of the descending aorta?,Yes,train
+vqa_rad_images/train_78.jpg,Is the descending aortic silhouette of normal size?,Yes,train
+vqa_rad_images/train_79.jpg,Is the descending aortic silhouette of normal size?,Yes,train
+vqa_rad_images/test_80.jpg,are the vertebral arteries patent in this section?,Yes,test
+vqa_rad_images/train_81.jpg,Are the vertebral arteries in view?,Yes,train
+vqa_rad_images/train_82.jpg,Are there hyper attenuating material along the aortic walls?,Yes,train
+vqa_rad_images/train_83.jpg,are there calcifications present on the abdominal aorta?,Yes,train
+vqa_rad_images/train_84.jpg,Is the vertebro-basilar arterial network viewed in this section?,Yes,train
+vqa_rad_images/test_85.jpg,Is the vertebral artery/basilar artery located in this image?,Yes,test
+vqa_rad_images/train_86.jpg,Is there blurring of the grey-white matter junctions in the right temporal lobe?,Yes,train
+vqa_rad_images/train_87.jpg,Is there no definitive border between the grey matter and white matter in the right temporal lobe?,Yes,train
+vqa_rad_images/train_88.jpg,is there evidence of portal venous congestion?,No,train
+vqa_rad_images/train_89.jpg,Is the portal vein engorged?,No,train
+vqa_rad_images/test_90.jpg,is the plane of section transverse?,Yes,test
+vqa_rad_images/train_91.jpg,Is the liver parenchyma normal?,Yes,train
+vqa_rad_images/train_92.jpg,Is the liver parenchyma homogenous?,Yes,train
+vqa_rad_images/train_93.jpg,Is there no evidence of any hypo- or hyperattenuations located in the liver?,Yes,train
+vqa_rad_images/train_94.jpg,Is the liver parenchyma homogenous and normal?,Yes,train
+vqa_rad_images/test_95.jpg,was this chest x ray taken in PA format?,Yes,test
+vqa_rad_images/train_96.jpg,Is the stomach thickening regular and uniform or ragged/asymmetrical?,Asymmetric,train
+vqa_rad_images/train_97.jpg,Is the stomach wall thickening symmetric or asymmetric?,Asymmetric,train
+vqa_rad_images/train_98.jpg,Is there evidence of ectopic tissue present in surrounding organs?,No,train
+vqa_rad_images/train_99.jpg,Is there evidence of metastatic tissue on organs surrounding the liver?,No,train
+vqa_rad_images/test_100.jpg,Are lung opacities noted?,No,test
+vqa_rad_images/train_101.jpg,is there evidence of intraparenchymal lung nodules?,No,train
+vqa_rad_images/train_102.jpg,Does this patient have evidence of pneumoperitoneum?,No,train
+vqa_rad_images/train_103.jpg,Is there evidence of air in the peritoneal cavity?,No,train
+vqa_rad_images/train_104.jpg,Is the cardiac silhouette less than half the diameter of the diaphragm?,Yes,train
+vqa_rad_images/test_105.jpg,Is the cardiac silhouette within normal size limits?,Yes,test
+vqa_rad_images/train_106.jpg,Are there calcifications in the cerebral arteries?,Yes,train
+vqa_rad_images/train_107.jpg,Is there evidence of calcifications in the cerebral arteries?,Yes,train
+vqa_rad_images/train_108.jpg,Is there evidence of a right apical pneumothorax on this chest x-ray?,Yes,train
+vqa_rad_images/train_109.jpg,Is a pneumothorax present near the right lung field?,Yes,train
+vqa_rad_images/test_110.jpg,Are the branches of the superior mesenteric arteries filled with contrast?,Yes,test
+vqa_rad_images/train_111.jpg,Are the branches of the superior mesenteric arteries hyper attenuated?,Yes,train
+vqa_rad_images/train_112.jpg,Is there narrowing of the cardiac contour?,Yes,train
+vqa_rad_images/train_113.jpg,is the cardiac silhouette small/stretched,Yes,train
+vqa_rad_images/train_114.jpg,Are there any fractures in any of the ribs?,No,train
+vqa_rad_images/test_115.jpg,Are any of the patient's ribs fractured?,No,test
+vqa_rad_images/train_116.jpg,is there evidence of pulmonary edema?,No,train
+vqa_rad_images/train_117.jpg,Is there enlargement of the pulmonary vasculature?,No,train
+vqa_rad_images/train_118.jpg,Is there evidence of fluid in the peritoneal cavity?,No,train
+vqa_rad_images/train_119.jpg,Is there evidence of ascites?,No,train
+vqa_rad_images/test_120.jpg,Has the small bowel perforated?,No,test
+vqa_rad_images/train_121.jpg,is there evidence of pneumoperitoneum?,Yes,train
+vqa_rad_images/train_122.jpg,Is this the small bowel on this image?,Yes,train
+vqa_rad_images/train_123.jpg,Is the cardiac contour normal?,Yes,train
+vqa_rad_images/train_124.jpg,Is the cardiac silhouette less than half the lateral diameter of the chest wall?,Yes,train
+vqa_rad_images/test_125.jpg,Are feces located in the colon?,Yes,test
+vqa_rad_images/train_126.jpg,Is there stool in the colon?,Yes,train
+vqa_rad_images/train_127.jpg,Do the left and right middle cerebral arteries appear patent on this section?,Yes,train
+vqa_rad_images/train_128.jpg,Is the left and right MCA present?,Yes,train
+vqa_rad_images/train_129.jpg,Is this a T2 weighted image?,Yes,train
+vqa_rad_images/test_130.jpg,Is the lesion causing significant brainstem herniation?,No,test
+vqa_rad_images/train_131.jpg,Is there herniation of the brainstem secondary to the lesion,No,train
+vqa_rad_images/train_132.jpg,is it difficult to delineate the left costophrenic angle?,Yes,train
+vqa_rad_images/train_133.jpg,Is there blunting of the left costophrenic angle?,Yes,train
+vqa_rad_images/train_134.jpg,Are structures associated with the midbrain located in this image?,Yes,train
+vqa_rad_images/test_135.jpg,Is the midbrain identified in this section?,Yes,test
+vqa_rad_images/train_136.jpg,Is there a left apical pneumothorax?,Yes,train
+vqa_rad_images/train_137.jpg,Is the outline of visceral pleura visible in the upper left lung field?,Yes,train
+vqa_rad_images/train_138.jpg,Are there more than 5 enlarged (>1 cm) lymph nodes around the stomach,Yes,train
+vqa_rad_images/train_139.jpg,Are there >5 lymph nodes located near the stomach?,Yes,train
+vqa_rad_images/test_140.jpg,Does the gallbladder appear distended?,Yes,test
+vqa_rad_images/train_141.jpg,Is the gallbladder enlarged?,Yes,train
+vqa_rad_images/train_142.jpg,Is this image plane taken inferior to the liver?,Yes,train
+vqa_rad_images/train_143.jpg,is there any shift of midline structures visible in this section?,No,train
+vqa_rad_images/train_144.jpg,Is there shifting of structures across the middle?,No,train
+vqa_rad_images/test_145.jpg,is there slight dilation of the right renal pelvis?,Yes,test
+vqa_rad_images/train_146.jpg,Is there enlargement of the right renal pelvis?,Yes,train
+vqa_rad_images/train_147.jpg,Is there evidence of a small bowel obstruction with perforated viscus on this CT?,Yes,train
+vqa_rad_images/train_148.jpg,Is there evidence of a pneumoperitoneum secondary to a perforation?,Yes,train
+vqa_rad_images/train_149.jpg,Is there edema in the patient's right temporal lobe?,Yes,train
+vqa_rad_images/test_150.jpg,Is there evidence of cytotoxic edema in the right temporal lobe?,Yes,test
+vqa_rad_images/train_151.jpg,Does the mass have a smooth appearing border?,Yes,train
+vqa_rad_images/train_152.jpg,Is the mass well-defined?,Yes,train
+vqa_rad_images/train_153.jpg,Is there contrast in the colonic lumen?,Yes,train
+vqa_rad_images/train_154.jpg,Was the patient given oral contrast?,Yes,train
+vqa_rad_images/test_155.jpg,Is the celiac trunk visualized and patent?,Yes,test
+vqa_rad_images/train_156.jpg,Is the celiac trunk visualized?,Yes,train
+vqa_rad_images/train_157.jpg,Is the celiac trunk patent?,Yes,train
+vqa_rad_images/train_158.jpg,Is the celiac trunk able to be visualized in this patient and is it open?,Yes,train
+vqa_rad_images/train_159.jpg,Is the celiac trunk able to be visualized in this patient?,Yes,train
+vqa_rad_images/test_160.jpg,Is the celiac trunk open?,Yes,test
+vqa_rad_images/train_161.jpg,Has the midline of the mediastinum shifted?,No,train
+vqa_rad_images/train_162.jpg,Is there a mediastinal shift?,No,train
+vqa_rad_images/train_163.jpg,was this image taken without motion artifact,Yes,train
+vqa_rad_images/train_164.jpg,was this image taken with patient in symmetrical supine position?,Yes,train
+vqa_rad_images/test_165.jpg,Is the left lung field more radioopaque than the right side?,Yes,test
+vqa_rad_images/train_166.jpg,Is the left lung field more white?,Yes,train
+vqa_rad_images/train_167.jpg,Is this an image of the right and left temporal lobes?,Yes,train
+vqa_rad_images/train_168.jpg,Are the liver 	splee n	stomac h	and esophagus all visualized in this image?,Yes,train
+vqa_rad_images/train_169.jpg,Does the GI contrast hi-light the small bowel?,Yes,train
+vqa_rad_images/test_170.jpg,Is there oral contrast in the patient's small bowel?,Yes,test
+vqa_rad_images/train_171.jpg,Is there enlargement of the abdominal aorta on this image?,No,train
+vqa_rad_images/train_172.jpg,Is the abdominal aorta large in size?,No,train
+vqa_rad_images/train_173.jpg,Are the costophrenic angles sharp?,Yes,train
+vqa_rad_images/train_174.jpg,Is there no evidence of blunting of the costophrenic angles?,Yes,train
+vqa_rad_images/test_175.jpg,is the lung parenchyma well visualized?,Yes,test
+vqa_rad_images/train_176.jpg,Has the brainstem herniated?,No,train
+vqa_rad_images/train_177.jpg,is there evidence of brainstem herniation in this section,No,train
+vqa_rad_images/train_178.jpg,are the heart and lungs displayed well in this film,Yes,train
+vqa_rad_images/train_179.jpg,Is the liver normal?,No,train
+vqa_rad_images/test_180.jpg,Is this a typical liver?,No,test
+vqa_rad_images/train_181.jpg,Describe the lung abnormalities?,Pulmonary nodules,train
+vqa_rad_images/train_182.jpg,What abnormalities are seen within the lungs?,Pulmonary nodules,train
+vqa_rad_images/train_183.jpg,What is under the right hemidiaphragm?,Free air,train
+vqa_rad_images/train_184.jpg,What is the abnormality by the right hemidiaphragm?,Free air,train
+vqa_rad_images/test_185.jpg,Is this in the posterior anterior plane?,Yes,test
+vqa_rad_images/train_186.jpg,Any abnormal findings in the lower lung fields?,No,train
+vqa_rad_images/train_187.jpg,Are the lower lung fields normal?,Yes,train
+vqa_rad_images/train_188.jpg,Is the mass loculated?,Yes,train
+vqa_rad_images/train_189.jpg,Is there a loculated pancreatic mass?,Yes,train
+vqa_rad_images/test_190.jpg,How would you describe the spleen abnormality,Hypodense lesion,test
+vqa_rad_images/train_191.jpg,What is abnormal about the spleen?,Hypodense lesion,train
+vqa_rad_images/train_192.jpg,What organ system is evaluated primarily?,Gi,train
+vqa_rad_images/train_193.jpg,Are there gallstones?,Yes,train
+vqa_rad_images/train_194.jpg,Are gallstones present?,Yes,train
+vqa_rad_images/test_195.jpg,Is the left hemidiaphragm normal?,Yes,test
+vqa_rad_images/train_196.jpg,Is the left hemidiaphragm normal?,Yes,train
+vqa_rad_images/train_197.jpg,Is this a chest x-ray?,Yes,train
+vqa_rad_images/train_198.jpg,How would you describe the lesion?,Ring-enhancing lesion,train
+vqa_rad_images/train_199.jpg,What are key characteristics of the lesion?,Ring-enhancing lesion,train
+vqa_rad_images/test_200.jpg,Is the image of the gastrointestinal system?,Yes,test
+vqa_rad_images/train_201.jpg,Are there abnormal findings on this image?,Yes,train
+vqa_rad_images/train_202.jpg,Is this brain scan normal?,No,train
+vqa_rad_images/train_203.jpg,Is the brain tissue ischemic?,Yes,train
+vqa_rad_images/train_204.jpg,Is there atrophy of the brain?,Yes,train
+vqa_rad_images/test_205.jpg,How would you describe the abnormality?,Diffuse,test
+vqa_rad_images/train_206.jpg,Is the abnormality focal or diffuse?,Diffuse,train
+vqa_rad_images/train_207.jpg,What kind of scan is this?,Ct,train
+vqa_rad_images/train_208.jpg,Is there evidence of calcification in the mass?,Yes,train
+vqa_rad_images/train_209.jpg,Is the mass calcified?,Yes,train
+vqa_rad_images/test_210.jpg,What kind of image is this?,Chest x-ray,test
+vqa_rad_images/train_211.jpg,Is this a normal image?,No,train
+vqa_rad_images/train_212.jpg,Is the brain scan normal?,No,train
+vqa_rad_images/train_213.jpg,What organ is enlarged?,Pancreas,train
+vqa_rad_images/train_214.jpg,Which organ has the abnormality?,Pancreas,train
+vqa_rad_images/test_215.jpg,where is the cavitary lesion?,Right upper lobe,test
+vqa_rad_images/train_216.jpg,where is the abnormality?,Right upper lobe,train
+vqa_rad_images/train_217.jpg,Is the abnormality hyper dense or hypo dense?,Hypodense,train
+vqa_rad_images/train_218.jpg,What density is the abnormality?,Hypodense,train
+vqa_rad_images/train_219.jpg,What part of the liver is the mass located in?,Left hepatic lobe,train
+vqa_rad_images/test_220.jpg,Where is the mass in the liver?,Left hepatic lobe,test
+vqa_rad_images/train_221.jpg,What organ is primarily evaluated in this image?,Lungs,train
+vqa_rad_images/train_222.jpg,What hemisphere are the lesions located in?,Bilateral,train
+vqa_rad_images/train_223.jpg,Where are the abnormalities?,Bilateral,train
+vqa_rad_images/train_224.jpg,What does nodular liver suggest?,Cirrhosis,train
+vqa_rad_images/test_225.jpg,What does the shape of the liver suggest?,Cirrhosis,test
+vqa_rad_images/train_226.jpg,What is the brightness in the abdominal aorta?,Atherosclerotic calcification,train
+vqa_rad_images/train_227.jpg,What causes hyper intensity in aorta?,Atherosclerotic calcification,train
+vqa_rad_images/train_228.jpg,Is this a lateral film?,No,train
+vqa_rad_images/train_229.jpg,Where in the brain is the lesion?,Right parietal lobe,train
+vqa_rad_images/test_230.jpg,Where is the lesion?,Right parietal lobe,test
+vqa_rad_images/train_231.jpg,Which organ system is imaged?,Chest,train
+vqa_rad_images/train_232.jpg,Is there an abnormal lesion?,Yes,train
+vqa_rad_images/train_233.jpg,Is there a mass?,Yes,train
+vqa_rad_images/train_234.jpg,What does the hypodensity suggest?,Metastasis,train
+vqa_rad_images/test_235.jpg,What caused the lesion?,Metastasis,test
+vqa_rad_images/train_236.jpg,In what plane is this image taken?,Axial,train
+vqa_rad_images/train_237.jpg,Is this a study of the chest?,Yes,train
+vqa_rad_images/train_238.jpg,Which plane is this image taken?,Pa,train
+vqa_rad_images/train_239.jpg,What is abnormal about the hila?,Enlarged,train
+vqa_rad_images/test_240.jpg,Is the hila normal or enlarged?,Enlarged,test
+vqa_rad_images/train_241.jpg,What is happening in the right lung?,Volume loss,train
+vqa_rad_images/train_242.jpg,What is finding in the right lung?,Volume loss,train
+vqa_rad_images/train_243.jpg,Are there multiple or just 1 metastatic focus?,One,train
+vqa_rad_images/train_244.jpg,How many lesions are in the spleen?,One,train
+vqa_rad_images/test_245.jpg,What is most alarming about the appendix?,Extraluminal air and small fluid collection,test
+vqa_rad_images/train_246.jpg,Is the liver normal?,No,train
+vqa_rad_images/train_247.jpg,Is this a normal image?,No,train
+vqa_rad_images/train_248.jpg,Are the lungs normal?,No,train
+vqa_rad_images/train_249.jpg,Is the chest x-ray normal?,No,train
+vqa_rad_images/test_250.jpg,What is abnormal about the pancreas?,Enlarged,test
+vqa_rad_images/train_251.jpg,Why is the pancreas abnormal?,Enlarged,train
+vqa_rad_images/train_252.jpg,What abnormalities are in the lung apices?,Nodular opacities,train
+vqa_rad_images/train_253.jpg,What is seen in the lung apices?,Nodular opacities,train
+vqa_rad_images/train_254.jpg,Where is the mass?,Extra-axial and at the right choroidal fissure,train
+vqa_rad_images/test_255.jpg,What can cause asymmetrical breasts?,Prior surgery,test
+vqa_rad_images/train_256.jpg,Why are the breasts asymmetrical?,Prior surgery,train
+vqa_rad_images/train_257.jpg,Is the mass enhancing?,No,train
+vqa_rad_images/train_258.jpg,Are the lungs normal?,No,train
+vqa_rad_images/train_259.jpg,Is the image study normal?,No,train
+vqa_rad_images/test_260.jpg,How would you describe the abnormalities,Ring-enhancing lesions,test
+vqa_rad_images/train_261.jpg,Are the lesions ring-enhancing?,Yes,train
+vqa_rad_images/train_262.jpg,What lobe is the lesion located in?,Right temporal lobe,train
+vqa_rad_images/train_263.jpg,Where is the abnormality located?,Right temporal lobe,train
+vqa_rad_images/train_264.jpg,What organ is the mass in?,Pancreas,train
+vqa_rad_images/test_265.jpg,Where is the mass?,Pancreas,test
+vqa_rad_images/train_266.jpg,What abnormalities are in the right upper quadrant?,Gallstones,train
+vqa_rad_images/train_267.jpg,What is in the right upper quadrant?,Gallstones,train
+vqa_rad_images/train_268.jpg,Which kidney is abnormal?,Right,train
+vqa_rad_images/train_269.jpg,Which kidney has abnormalities?,Right,train
+vqa_rad_images/test_270.jpg,Is there a pelvic fracture?,No,test
+vqa_rad_images/train_271.jpg,Is this a study of the brain?,No,train
+vqa_rad_images/train_272.jpg,What is the image suggestive of?,Abscess,train
+vqa_rad_images/train_273.jpg,What is the lesion most likely to be?,Abscess,train
+vqa_rad_images/train_274.jpg,Describe the lesions in the right kidney?,Cystic lesions,train
+vqa_rad_images/test_275.jpg,What is seen in the right kidney?,Cystic lesions,test
+vqa_rad_images/train_276.jpg,Did the patient have a cholecystectomy?,Yes,train
+vqa_rad_images/train_277.jpg,Has the gallbladder been removed?,Yes,train
+vqa_rad_images/train_278.jpg,How would you describe the aortopulmonary window?,Middle mogul,train
+vqa_rad_images/train_279.jpg,What characteristic finding do you see in the aortopulmonary window?,Middle mogul,train
+vqa_rad_images/test_280.jpg,Which sign do you see in the aortopulmonary window in this image?,Middle mogul,test
+vqa_rad_images/train_281.jpg,Is there evidence of enhancement?,Yes,train
+vqa_rad_images/train_282.jpg,Is the lesion enhancing?,Yes,train
+vqa_rad_images/train_283.jpg,Is there contrast given?,Yes,train
+vqa_rad_images/train_284.jpg,Is this a CT scan?,Yes,train
+vqa_rad_images/test_285.jpg,Where is the diffuse pleural thickening?,Right lung,test
+vqa_rad_images/train_286.jpg,Which lung is abnormal?,Right lung,train
+vqa_rad_images/train_287.jpg,Describe the appendix,"Enlarged, fluid-filled",train
+vqa_rad_images/train_288.jpg,Is the mass calcified?,Yes,train
+vqa_rad_images/train_289.jpg,Are there 2 kidneys?,Yes,train
+vqa_rad_images/test_290.jpg,Are there normal number of kidneys?,Yes,test
+vqa_rad_images/train_291.jpg,Where is the mass?,Pancreatic body,train
+vqa_rad_images/train_292.jpg,Where is the abnormality?,Right lobe of the liver,train
+vqa_rad_images/train_293.jpg,Where is the hypodensity located?,Right lobe of the liver,train
+vqa_rad_images/train_294.jpg,Does this look like a healthy liver?,Yes,train
+vqa_rad_images/test_295.jpg,Is the liver normal?,Yes,test
+vqa_rad_images/train_296.jpg,Which hemisphere is the ischemia located?,Right hemisphere,train
+vqa_rad_images/train_297.jpg,Where is the abnormality?,Right pca,train
+vqa_rad_images/train_298.jpg,Is this a normal x ray?,No,train
+vqa_rad_images/train_299.jpg,Is the right hemidiaphragm normal?,No,train
+vqa_rad_images/test_300.jpg,Is the mass homogeneous?,No,test
+vqa_rad_images/train_301.jpg,Where is the abnormality in this image?,Basal ganglia,train
+vqa_rad_images/train_302.jpg,Where is the catheter tip located?,Right superior cavoatrial junction,train
+vqa_rad_images/train_303.jpg,Where does the catheter tip extend into?,Right superior cavoatrial junction,train
+vqa_rad_images/train_304.jpg,What kind of image is this?,X-ray,train
+vqa_rad_images/test_305.jpg,Does the mass affect neighboring structure?,Yes,test
+vqa_rad_images/train_306.jpg,Is there mass effect?,Yes,train
+vqa_rad_images/train_307.jpg,Is this image normal?,No,train
+vqa_rad_images/train_308.jpg,Is the small bowel filled with contrast?,Yes,train
+vqa_rad_images/train_309.jpg,Is the cecum dilated,Yes,train
+vqa_rad_images/test_310.jpg,What does the abnormality suggest?,Ischemia,test
+vqa_rad_images/train_311.jpg,What causes the hyperintensity?,Ischemia,train
+vqa_rad_images/train_312.jpg,Is this in a coronal plane?,No,train
+vqa_rad_images/train_313.jpg,Is there fat stranding?,Yes,train
+vqa_rad_images/train_314.jpg,Is the heart abnormal?,Yes,train
+vqa_rad_images/test_315.jpg,Does the heart appear enlarged?,Yes,test
+vqa_rad_images/train_316.jpg,Where is the mass?,Suprasellar cistern,train
+vqa_rad_images/train_317.jpg,Where is the mass located?,Suprasellar cistern,train
+vqa_rad_images/train_318.jpg,Is the surrounding phlegmon normal?,No,train
+vqa_rad_images/train_319.jpg,Is the fat surrounding the pancreas normal?,No,train
+vqa_rad_images/test_320.jpg,Which plane is the image taken?,Axial,test
+vqa_rad_images/train_321.jpg,Where is this plane relative to the eyes?,Above,train
+vqa_rad_images/train_322.jpg,How was this x-ray taken?,Pa,train
+vqa_rad_images/train_323.jpg,Which ribs are located near the abnormality seen in this image?,4th and 5th,train
+vqa_rad_images/train_324.jpg,What level is the abnormality located at?,T5,train
+vqa_rad_images/test_325.jpg,Are lung markings present in the entire thoracic cavity?,Yes,test
+vqa_rad_images/train_326.jpg,Is there a pneumothorax present?,No,train
+vqa_rad_images/train_327.jpg,Do the lung markings extend to the periphery?,Yes,train
+vqa_rad_images/train_328.jpg,Is a pneumothorax present in this image?,No,train
+vqa_rad_images/train_329.jpg,Does the width of the heart exceed more than half of the thorax?,No,train
+vqa_rad_images/test_330.jpg,How wide is the cardiac shadow?,Less than half the thorax,test
+vqa_rad_images/train_331.jpg,Is the diaphragm obscured?,No,train
+vqa_rad_images/train_332.jpg,Is the diaphragm clearly visualized on both sides?,Yes,train
+vqa_rad_images/train_333.jpg,Are nodular calcifications present in the lungs?,No,train
+vqa_rad_images/train_334.jpg,What lesions are present in the lungs?,None,train
+vqa_rad_images/test_335.jpg,How big is the liver lesion?,5 cm,test
+vqa_rad_images/train_336.jpg,What is the size of the mass lesion?,5 cm,train
+vqa_rad_images/train_337.jpg,What is the modality by which the image was taken?,Ct,train
+vqa_rad_images/train_338.jpg,Are the calcifications superior or inferior to the diaphragm?,Superior,train
+vqa_rad_images/train_339.jpg,Where in the image are the calcifications located?,High on the image,train
+vqa_rad_images/test_340.jpg,Where is the aortic arch?,Right side,test
+vqa_rad_images/train_341.jpg,Which side of the image is the aortic arch visualized?,Right side,train
+vqa_rad_images/train_342.jpg,Is there more than one organ system present in the image?,No,train
+vqa_rad_images/train_343.jpg,Where is the lung lesion located?,Right lung,train
+vqa_rad_images/train_344.jpg,Which lobe of the lung is the lesion located in?,Right upper lobe,train
+vqa_rad_images/test_345.jpg,Do bones appear lighter on this image's modality?,Yes,test
+vqa_rad_images/train_346.jpg,Are the bowel loops on the right or left side of the patient?,Left side,train
+vqa_rad_images/train_347.jpg,Where in this image are the bowel loops?,Left side,train
+vqa_rad_images/train_348.jpg,Is there evidence of periappendiceal fluid and fat stranding?,Yes,train
+vqa_rad_images/train_349.jpg,What indicates that appendicitis is present?,Periappendiceal fluid and fat stranding,train
+vqa_rad_images/test_350.jpg,Is the appendix visualized with contrast?,No,test
+vqa_rad_images/train_351.jpg,Is there contrast in the appendix?,No,train
+vqa_rad_images/train_352.jpg,How many instances of intussusception are in the image?,One,train
+vqa_rad_images/train_353.jpg,Is there more than one intussusception present?,No,train
+vqa_rad_images/train_354.jpg,Are any organs besides the intestines present in this image?,Yes,train
+vqa_rad_images/test_355.jpg,"Besides the intestines, what other organs are present?",Kidneys,test
+vqa_rad_images/train_356.jpg,Is a cystic cavity present in the left kidney on this image?,No,train
+vqa_rad_images/train_357.jpg,Is there a cyst in the left kidney?,No,train
+vqa_rad_images/train_358.jpg,Is this in the lumbar vertebral level?,Yes,train
+vqa_rad_images/train_359.jpg,Is the pathologic part of this image the small bowel or colon?,Small bowel,train
+vqa_rad_images/test_360.jpg,Where is the intussesception located?,Small bowel,test
+vqa_rad_images/train_361.jpg,How many lesions are present in the image?,One,train
+vqa_rad_images/train_362.jpg,Is there more that one lesion present?,No,train
+vqa_rad_images/train_363.jpg,Is the liver normal?,Yes,train
+vqa_rad_images/train_364.jpg,Is a ring enhancing lesion present in the right lobe of the liver?,No,train
+vqa_rad_images/test_365.jpg,Is the lesion on the patient's right or left side?,Left side,test
+vqa_rad_images/train_366.jpg,Where on the image is the lesion?,Left temporal lobe,train
+vqa_rad_images/train_367.jpg,Which side is more clearly visualized?,Left,train
+vqa_rad_images/train_368.jpg,Which lung is clearer?,Left,train
+vqa_rad_images/train_369.jpg,What are the two major organs present in this image?,Heart 	lungs,train
+vqa_rad_images/test_370.jpg,Is the diaphragm clearly visualized on both sides of the thorax?,Yes,test
+vqa_rad_images/train_371.jpg,Is the diaphragm obscured?,No,train
+vqa_rad_images/train_372.jpg,Is the liver abnormal?,No,train
+vqa_rad_images/train_373.jpg,Are there any abnormal hypodense lesions in the liver?,No,train
+vqa_rad_images/train_374.jpg,Is the heart wider than more than half the width of the thorax?,No,train
+vqa_rad_images/test_375.jpg,How wide is the heart compared to the thorax?,It is less than half the width of the thorax,test
+vqa_rad_images/train_376.jpg,Is there evidence of subdiaphragmatic free air on the left?,No,train
+vqa_rad_images/train_377.jpg,Is the free air under the left hemidiaphragm pathologic?,No,train
+vqa_rad_images/train_378.jpg,Is the largest cyst in the left or right kidney?,Left kidney,train
+vqa_rad_images/train_379.jpg,Where is the largest cystic lesion in the image?,Left kidney,train
+vqa_rad_images/test_380.jpg,Was oral or IV contrast used?,Both,test
+vqa_rad_images/train_381.jpg,Are the lesions in the image more or less dense than surrounding tissue?,More dense,train
+vqa_rad_images/train_382.jpg,"What is denser, the cystic lesions or the kidney parenchyma?",Cystic lesions,train
+vqa_rad_images/train_383.jpg,Is the primary abnormality more or less dense than surrounding matter?,Less dense,train
+vqa_rad_images/train_384.jpg,"What is denser, the mass or the surrounding brain tissue?",Surrounding tissue,train
+vqa_rad_images/test_385.jpg,Is the lesion in this image more or less dense than the surrounding tissue?,Less dense,test
+vqa_rad_images/train_386.jpg,"What is denser, the lesion or the surrounding tissue?",The surrounding tissue,train
+vqa_rad_images/train_387.jpg,Was contrast applied?,No,train
+vqa_rad_images/train_388.jpg,Is this an AP image?,No,train
+vqa_rad_images/train_389.jpg,Are calcified lesions present in the lung fields?,No,train
+vqa_rad_images/test_390.jpg,Is there evidence of large calcified lesions in the lung fields?,No,test
+vqa_rad_images/train_391.jpg,Is the gallbladder present?,Yes,train
+vqa_rad_images/train_392.jpg,What is the dense mass visualized in the liver?,Blood vessel,train
+vqa_rad_images/train_393.jpg,Where is free air trapped subcutaneously in this image?,Above the clavicles bilaterally,train
+vqa_rad_images/train_394.jpg,Is there free air in the supraclavicular fossae?,Yes,train
+vqa_rad_images/test_395.jpg,What is the organ system visualized?,Gastrointestinal,test
+vqa_rad_images/train_396.jpg,Is the air under the left hemidiaphragm pathologic?,No,train
+vqa_rad_images/train_397.jpg,Is there free air under the left diaphragm?,No,train
+vqa_rad_images/train_398.jpg,Is this image of the thorax?,Yes,train
+vqa_rad_images/train_399.jpg,Where is the lesion?,Right lower lobe,train
+vqa_rad_images/test_400.jpg,Which lung lobe is the lesion present in?,Right lower lobe,test
+vqa_rad_images/train_401.jpg,Where is the aneurysm located?,In the thorasic aorta,train
+vqa_rad_images/train_402.jpg,What is the most important abnormality found in this image?,Width of aorta,train
+vqa_rad_images/train_403.jpg,Where is the ascending colon?,Posterior to the appendix,train
+vqa_rad_images/train_404.jpg,What structure lies directly posterior to the appendix in this image?,Psoas muscle,train
+vqa_rad_images/test_405.jpg,At which rib is the lesion located?,7th rib,test
+vqa_rad_images/train_406.jpg,What rib is the lesion located inferior to?,7th rib,train
+vqa_rad_images/train_407.jpg,On which side is the cardiac border more obscured?,Right,train
+vqa_rad_images/train_408.jpg,Where is the cardiac border more obscured?,Right,train
+vqa_rad_images/train_409.jpg,What organ system is primarily present in this image?,Gastrointestinal,train
+vqa_rad_images/test_410.jpg,Which side of the cardiac border is more prominent?,Left,test
+vqa_rad_images/train_411.jpg,Which cardiac border is more prominently visualized?,Left,train
+vqa_rad_images/train_412.jpg,Is this image a CT scan?,No,train
+vqa_rad_images/train_413.jpg,Is there evidence of hematoma?,No,train
+vqa_rad_images/train_414.jpg,Is there blood present?,No,train
+vqa_rad_images/test_415.jpg,Are the borders of the heart clearly visualized?,Yes,test
+vqa_rad_images/train_416.jpg,Which lung has more extensive infiltration?,Left,train
+vqa_rad_images/train_417.jpg,Where are the most infiltrates located?,Left lung,train
+vqa_rad_images/train_418.jpg,How would you describe the duodenum?,Edematous,train
+vqa_rad_images/train_419.jpg,Is the duodenum edematous?,Yes,train
+vqa_rad_images/test_420.jpg,Is the largest air collection on the patient's left or the right side?,Right side,test
+vqa_rad_images/train_421.jpg,Where is the largest air collection in this image?,Right lung base,train
+vqa_rad_images/train_422.jpg,Where is the lesion located?,Anterior mediastinum,train
+vqa_rad_images/train_423.jpg,What is the location of the primary lesion?,Right lung hilum,train
+vqa_rad_images/train_424.jpg,Is the air under the left hemidiaphragm pathologic?,No,train
+vqa_rad_images/test_425.jpg,Is subdiaphragmatic air present on the left side?,No,test
+vqa_rad_images/train_426.jpg,Which side is the lateral ventricle visible on?,Left,train
+vqa_rad_images/train_427.jpg,Where is the lateral ventricle?,Left hemisphere,train
+vqa_rad_images/train_428.jpg,Where is the lesion located?,Right lobe,train
+vqa_rad_images/train_429.jpg,Which liver lobe is the lesion in?,Right lobe,train
+vqa_rad_images/test_430.jpg,Is there an intussusception present?,No,test
+vqa_rad_images/train_431.jpg,Is there evidence of intussusception on the right side?,No,train
+vqa_rad_images/train_432.jpg,Is there a mass in the right hilum?,No,train
+vqa_rad_images/train_433.jpg,Is there evidence of a mass lesion at the right hilum?,No,train
+vqa_rad_images/train_434.jpg,Is there a fracture on the left 5th rib?,No,train
+vqa_rad_images/test_435.jpg,Is the left fifth rib broken?,No,test
+vqa_rad_images/train_436.jpg,Is subcutaneous air present?,No,train
+vqa_rad_images/train_437.jpg,Is there evidence of subcutaneous air collection?,No,train
+vqa_rad_images/train_438.jpg,Are any ribs in the image fractured?,No,train
+vqa_rad_images/train_439.jpg,Are there any fractures present?,No,train
+vqa_rad_images/test_440.jpg,Where is the subcutaneous air collection?,On the right shoulder.,test
+vqa_rad_images/train_441.jpg,Is there subcutaneous air present in the right neck?,Yes,train
+vqa_rad_images/train_442.jpg,Is this image taken above the diaphragm?,No,train
+vqa_rad_images/train_443.jpg,Is the opacity near the left lung apex pathologic?,No,train
+vqa_rad_images/train_444.jpg,What is the opacity near the left lung apex?,Pacemaker,train
+vqa_rad_images/test_445.jpg,What is in the left apex?,A bullous lesion,test
+vqa_rad_images/train_446.jpg,Is a pneumothorax present in the left apex?,No,train
+vqa_rad_images/train_447.jpg,Where is the lesion located?,Anterior mediastinum,train
+vqa_rad_images/train_448.jpg,Which side of the heart border is obscured?,Right,train
+vqa_rad_images/train_449.jpg,How was this image taken?,X-ray,train
+vqa_rad_images/test_450.jpg,Where are the kidney?,Not seen here,test
+vqa_rad_images/train_451.jpg,Are the kidneys present in this image?,No,train
+vqa_rad_images/train_452.jpg,Where is the lesion?,In the right hilum,train
+vqa_rad_images/train_453.jpg,Which lobe is the lesion located in?,Upper right lobe,train
+vqa_rad_images/train_454.jpg,Is the colon more prominent on the patient's right or left side?,Left,train
+vqa_rad_images/test_455.jpg,Where is the colon most prominent from this view?,Left,test
+vqa_rad_images/train_456.jpg,Is the heart size in this image smaller or larger than if the image was taken AP?,Smaller,train
+vqa_rad_images/train_457.jpg,Is there any inappropriate air collection in subcutaneous tissue?,No,train
+vqa_rad_images/train_458.jpg,Is subcutaneous air present?,No,train
+vqa_rad_images/train_459.jpg,Where on the image is most obscured?,Right lung base,train
+vqa_rad_images/test_460.jpg,Is the costophrenic angle blunted?,Yes,test
+vqa_rad_images/train_461.jpg,What are the opacities to the left?,Contrast in the intestines,train
+vqa_rad_images/train_462.jpg,Is there any hemorrhage?,No,train
+vqa_rad_images/train_463.jpg,What are those densities in the wall of the aorta?,Calcifications,train
+vqa_rad_images/train_464.jpg,What is the radiological description of the color of the edema?,Hypodense,train
+vqa_rad_images/test_465.jpg,Is the cerebellum visible?,No,test
+vqa_rad_images/train_466.jpg,Is this an axial image?,Yes,train
+vqa_rad_images/train_467.jpg,Is the liver normal in size?,No,train
+vqa_rad_images/train_468.jpg,Is the liver visible in the image?,No,train
+vqa_rad_images/train_469.jpg,Is this an axial image?,Yes,train
+vqa_rad_images/test_470.jpg,Is this film properly exposed?,Yes,test
+vqa_rad_images/train_471.jpg,Is it possible to see the cerebellum in this image?,No,train
+vqa_rad_images/train_472.jpg,What structures are visible in this image?,Skull 	cartilage and medulla,train
+vqa_rad_images/train_473.jpg,Is the heart dilated?,No,train
+vqa_rad_images/train_474.jpg,What is this lucency amid densities in the right lung?,The right bronchus,train
+vqa_rad_images/test_475.jpg,In which lobe is the nodule located?,Left upper lobe,test
+vqa_rad_images/train_476.jpg,Is the patient's kidney this large mass to the right?,Yes,train
+vqa_rad_images/train_477.jpg,Are the temporal bones fractured?,No,train
+vqa_rad_images/train_478.jpg,Are these small opacities in the right lung calcifications?,No,train
+vqa_rad_images/train_479.jpg,Is there any shifting on the path of the trachea?,No,train
+vqa_rad_images/test_480.jpg,Is there swelling of the choroid fissure?,No,test
+vqa_rad_images/train_481.jpg,Is there consolidation in the lungs?,No,train
+vqa_rad_images/train_482.jpg,Is this a MRI image?,Yes,train
+vqa_rad_images/train_483.jpg,Is there swelling around the lesion?,No,train
+vqa_rad_images/train_484.jpg,What is the organ principally shown in this image?,Lung,train
+vqa_rad_images/test_485.jpg,Are the basal ganglia enlarged?,No,test
+vqa_rad_images/train_486.jpg,Is there any other alteration in the image?,No,train
+vqa_rad_images/train_487.jpg,What are those lines in the posterior brain?,Imaging artifacts,train
+vqa_rad_images/train_488.jpg,Is the medulla swollen?,Yes,train
+vqa_rad_images/train_489.jpg,What are these densities inside the intestines?,Contrast,train
+vqa_rad_images/test_490.jpg,What is the name of this image's plane?,Posteroanterior,test
+vqa_rad_images/train_491.jpg,What type of image is this?,Plain film x-ray,train
+vqa_rad_images/train_492.jpg,Is the lesion infiltrating?,No,train
+vqa_rad_images/train_493.jpg,Is the abdomen distended?,No,train
+vqa_rad_images/train_494.jpg,Is there leakage of contrast?,No,train
+vqa_rad_images/test_495.jpg,In which lobe is the enhancement?,Right frontal lobe,test
+vqa_rad_images/train_496.jpg,Is this a solitary nodule?,Yes,train
+vqa_rad_images/train_497.jpg,Is there ascites?,No,train
+vqa_rad_images/train_498.jpg,What are these opacities anterior to the right kidney?,The small intestines,train
+vqa_rad_images/train_499.jpg,Is there any hemorrhage?,No,train
+vqa_rad_images/test_500.jpg,Is the right lung normal in size?,No,test
+vqa_rad_images/train_501.jpg,Is there a cyst in the right kidney?,No,train
+vqa_rad_images/train_502.jpg,What is the plane of this image?,Axial,train
+vqa_rad_images/train_503.jpg,Is there involvement of the temporal lobes?,No,train
+vqa_rad_images/train_504.jpg,Are the brain ventricles visible?,No,train
+vqa_rad_images/test_505.jpg,Are the brain gyri atrophied?,No,test
+vqa_rad_images/train_506.jpg,Is there fluid in the anterior abdominal wall?,No,train
+vqa_rad_images/train_507.jpg,Are the lateral ventricles compressed?,Yes,train
+vqa_rad_images/train_508.jpg,Is the anatomy of the brain gyri affected?,No,train
+vqa_rad_images/train_509.jpg,Is this a cyst in the left lung?,No,train
+vqa_rad_images/test_510.jpg,What is happening with the path of the trachea?,It is shifted to the right,test
+vqa_rad_images/train_511.jpg,Is the stomach dilated?,No,train
+vqa_rad_images/train_512.jpg,Where are the enlarged feeding arteries located?,Occipital lobe,train
+vqa_rad_images/train_513.jpg,What is the medium density close to the anterior abdominal wall?,The diaphragm,train
+vqa_rad_images/train_514.jpg,Is the right kidney at its normal height in the abdomen?,Yes,train
+vqa_rad_images/test_515.jpg,Is this an AP image?,No,test
+vqa_rad_images/train_516.jpg,Is this an infiltrating mass?,Yes,train
+vqa_rad_images/train_517.jpg,Is the renal mass distending the abdominal wall?,A bit,train
+vqa_rad_images/train_518.jpg,Is it contrast these hyperintensities in the intestines?,Yes,train
+vqa_rad_images/train_519.jpg,What is the hypodensity in the posterior left?,The posterior horn of the left lateral ventricle,train
+vqa_rad_images/test_520.jpg,What is this mass to the left of the patient?,The liver,test
+vqa_rad_images/train_521.jpg,Is there lesion to other structures besides the medulla?,No,train
+vqa_rad_images/train_522.jpg,What are these hyperintensities to the right?,Infarcted areas,train
+vqa_rad_images/train_523.jpg,Are there any other cysts in the image?,No,train
+vqa_rad_images/train_524.jpg,Is there any lesion in the left kidney,No,train
+vqa_rad_images/test_525.jpg,Are there multiple masses or just a single big one?,Just one,test
+vqa_rad_images/train_526.jpg,Are the kidneys atrophied?,No,train
+vqa_rad_images/train_527.jpg,What is the plane of this image?,Axial,train
+vqa_rad_images/train_528.jpg,What are these hypodensities in the liver?,Fat accumulations,train
+vqa_rad_images/train_529.jpg,Is this a CT image?,No,train
+vqa_rad_images/test_530.jpg,In which lobe is the cyst?,Right frontal lobe,test
+vqa_rad_images/train_531.jpg,What type of image is this?,Ct with contrast,train
+vqa_rad_images/train_532.jpg,Is there leakage of blood?,No,train
+vqa_rad_images/train_533.jpg,Is it possible to see the cerebellum?,No,train
+vqa_rad_images/train_534.jpg,Is this a CT image?,No,train
+vqa_rad_images/test_535.jpg,How do we call these wide undulations along the vertebral column?,Scoliosis,test
+vqa_rad_images/train_536.jpg,To which side is the trachea deviated?,Right,train
+vqa_rad_images/train_537.jpg,Is the left kidney affected?,No,train
+vqa_rad_images/train_538.jpg,Is the brain atrophied or shrunk?,No,train
+vqa_rad_images/train_539.jpg,Is there herniation?,No,train
+vqa_rad_images/test_540.jpg,Are there fractures on the skull?,No,test
+vqa_rad_images/train_541.jpg,Is there any lesion to bone structures?,No,train
+vqa_rad_images/train_542.jpg,Is the heart a normal size?,Yes,train
+vqa_rad_images/train_543.jpg,Is the heart size normal?,Yes,train
+vqa_rad_images/train_544.jpg,Can a pulmonary mass be appreciated?,No,train
+vqa_rad_images/test_545.jpg,Is a pulmonary mass present?,No,test
+vqa_rad_images/train_546.jpg,What bright white structures form an X?,Lateral ventricles,train
+vqa_rad_images/train_547.jpg,"What are the bright white structures, almost forming an X""?""",Lateral ventricles,train
+vqa_rad_images/train_548.jpg,Is this a solid or cystic lesion?,Solid,train
+vqa_rad_images/train_549.jpg,Is the lesion a solid or cystic lesion?,Solid,train
+vqa_rad_images/test_550.jpg,Is this in the PA plane?,Yes,test
+vqa_rad_images/train_551.jpg,Is there anything abnormal about the heart size?,Yes,train
+vqa_rad_images/train_552.jpg,Is the heart enlarged?,Yes,train
+vqa_rad_images/train_553.jpg,Can you see the esophagus in this image?,No,train
+vqa_rad_images/train_554.jpg,Is the esophagus visible?,No,train
+vqa_rad_images/test_555.jpg,Is this supratentorial or infratentorial?,Supratentorial,test
+vqa_rad_images/train_556.jpg,Is this patient male or female?,Female,train
+vqa_rad_images/train_557.jpg,What is the likely sex of this patient?,Female,train
+vqa_rad_images/train_558.jpg,Is the cerebellum present in the image?,No,train
+vqa_rad_images/train_559.jpg,Can this image highlight bone fractures (if present)?,Yes,train
+vqa_rad_images/test_560.jpg,Can you appreciate a pleural effusion?,No,test
+vqa_rad_images/train_561.jpg,Is a pleural effusion present?,No,train
+vqa_rad_images/train_562.jpg,Do you see a subdural hematoma?,No,train
+vqa_rad_images/train_563.jpg,Is there a subdural hematoma?,No,train
+vqa_rad_images/train_564.jpg,Approximately how much time was required to obtain this image?,10-20 minutes,train
+vqa_rad_images/test_565.jpg,Is the heart enlarged?,No,test
+vqa_rad_images/train_566.jpg,Is the heart size increased?,No,train
+vqa_rad_images/train_567.jpg,Is this a ring enhancing lesion?,No,train
+vqa_rad_images/train_568.jpg,Is there ring-enhancement?,No,train
+vqa_rad_images/train_569.jpg,Are the dark areas grey or white matter?,White matter,train
+vqa_rad_images/test_570.jpg,The dark areas of the image show what type of brain matter?,White matter,test
+vqa_rad_images/train_571.jpg,Which ventricles are visible?,Lateral ventricles,train
+vqa_rad_images/train_572.jpg,Is there a fracture?,No,train
+vqa_rad_images/train_573.jpg,Is a fracture present?,No,train
+vqa_rad_images/train_574.jpg,Is this modality safe for pregnant women?,No,train
+vqa_rad_images/test_575.jpg,Is this image sufficient for a diagnosis?,No,test
+vqa_rad_images/train_576.jpg,Is the image enough to diagnose?,No,train
+vqa_rad_images/train_577.jpg,Would you suspect abcess or cancer for this finding?,Abscess,train
+vqa_rad_images/train_578.jpg,Is this an abscess or cancer?,Abscess,train
+vqa_rad_images/train_579.jpg,What are the dark areas at the top of the picture?,Large bowel,train
+vqa_rad_images/test_580.jpg,What is the dark space in the body cavity near the top of the image?,Large bowel,test
+vqa_rad_images/train_581.jpg,Is there a right-sided pleural effusion?,No,train
+vqa_rad_images/train_582.jpg,Is there an effusion present on the right-side?,No,train
+vqa_rad_images/train_583.jpg,Do you see a pleural effusion?,No,train
+vqa_rad_images/train_584.jpg,Is a pleural effusion present?,No,train
+vqa_rad_images/test_585.jpg,Are sections of bowel recognizable?,Yes,test
+vqa_rad_images/train_586.jpg,Is a pleural effusion present?,No,train
+vqa_rad_images/train_587.jpg,Is there a pleural effusion?,No,train
+vqa_rad_images/train_588.jpg,Is the heart size abnormal?,No,train
+vqa_rad_images/train_589.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/test_590.jpg,Can fluids be highlighted with this modality?,Yes,test
+vqa_rad_images/train_591.jpg,What can be typically visualized in this plane?,Lungs 	bony thoracic cavit y	mediastinum and great vessels,train
+vqa_rad_images/train_592.jpg,In what space/cavity is the abnormal organ located?,Retroperitoneum; retroperitoneal space,train
+vqa_rad_images/train_593.jpg,Is the patient lying down?,Yes,train
+vqa_rad_images/train_594.jpg,How long does this imaging modality take to complete? (hours?	minutes?),~15 minutes	potentially faster with newer imaging systems,train
+vqa_rad_images/test_595.jpg,Can you evaluate the kidneys 	bladde r	or ureters in this image?,No,test
+vqa_rad_images/train_596.jpg,Are the kidneys normal?,Yes,train
+vqa_rad_images/train_597.jpg,Do the kidneys appear to be normal?,Yes,train
+vqa_rad_images/train_598.jpg,Are the lateral ventricles visible?,Yes,train
+vqa_rad_images/train_599.jpg,Can the lateral ventricles be seen?,Yes,train
+vqa_rad_images/test_600.jpg,Can you appreciate a shift of the midline?,Yes,test
+vqa_rad_images/train_601.jpg,Is there a midline shift?,Yes,train
+vqa_rad_images/train_602.jpg,What hypoattenuated tissue is between the abdominal wall and skin?,Fat,train
+vqa_rad_images/train_603.jpg,What is the dark structure underneath the skin?,Fat,train
+vqa_rad_images/train_604.jpg,Can you diagnose a pericardial effusion from this image?,No,train
+vqa_rad_images/test_605.jpg,Is this image sufficient to diagnose pericardial effusion?,No,test
+vqa_rad_images/train_606.jpg,Can a diagnosis or impression be made in this plane?,Yes,train
+vqa_rad_images/train_607.jpg,Does this mass likely represent a neoplastic process?,No,train
+vqa_rad_images/train_608.jpg,IS this a neoplastic process?,No,train
+vqa_rad_images/train_609.jpg,Would perform this same modality in a patient with AKI?,No,train
+vqa_rad_images/test_610.jpg,Are abdominal fat pads prominently visualized?,No,test
+vqa_rad_images/train_611.jpg,Can you see the abdominal fat pads?,No,train
+vqa_rad_images/train_612.jpg,Is there a pleural effusion present?,No,train
+vqa_rad_images/train_613.jpg,Is there a pleural effusion,No,train
+vqa_rad_images/train_614.jpg,Did this patient sustain physical damage?,No,train
+vqa_rad_images/test_615.jpg,Do you suspect a physical injury?,No,test
+vqa_rad_images/train_616.jpg,Can you see all of the ribs on the left side?,No,train
+vqa_rad_images/train_617.jpg,Can the left ribs be evaluated?,No,train
+vqa_rad_images/train_618.jpg,Can you appreciate a pleural effusion anywhere?,No,train
+vqa_rad_images/train_619.jpg,Is pleural effusion present?,No,train
+vqa_rad_images/test_620.jpg,Are adrenal glands present in this image?,No,test
+vqa_rad_images/train_621.jpg,Can you see the adrenals?,No,train
+vqa_rad_images/train_622.jpg,Did the problem originate in the brain?,No,train
+vqa_rad_images/train_623.jpg,Do you suspect a primary brain process?,No,train
+vqa_rad_images/train_624.jpg,Is the vertebrae fractured?,No,train
+vqa_rad_images/test_625.jpg,Is there a verterbral fracture?,No,test
+vqa_rad_images/train_626.jpg,Can you evaluate a mediastinum in the shown image?,No,train
+vqa_rad_images/train_627.jpg,Is the mediastinum visualized?,No,train
+vqa_rad_images/train_628.jpg,Does the left humerus appear to be fractured?,No,train
+vqa_rad_images/train_629.jpg,Is there a fracture of the left humerus?,No,train
+vqa_rad_images/test_630.jpg,Can this plane detect an aortic aneurysm 	if present?,Yes,test
+vqa_rad_images/train_631.jpg,Can a diagnosis of appendicitis be made from this image?,No,train
+vqa_rad_images/train_632.jpg,Is this confirmed appendicitis?,No,train
+vqa_rad_images/train_633.jpg,Are both lungs abnormally inflated?,No,train
+vqa_rad_images/train_634.jpg,Can you visualize the 4th ventricle?,No,train
+vqa_rad_images/test_635.jpg,Is the 4th ventricle present in this image?,No,test
+vqa_rad_images/train_636.jpg,Can a pleural effusion be appreciated on the right side?,No,train
+vqa_rad_images/train_637.jpg,Is there a right-sided pleural effusion?,No,train
+vqa_rad_images/train_638.jpg,Do you suspect a physical injury or a medical process?,Medical process,train
+vqa_rad_images/train_639.jpg,What is the cause of this finding: medical process or physical injury?,Medical process,train
+vqa_rad_images/test_640.jpg,Does the skull appear fractured?,No,test
+vqa_rad_images/train_641.jpg,Is there a skull fracture?,No,train
+vqa_rad_images/train_642.jpg,what is the secondary pathology?,Moderate edema,train
+vqa_rad_images/train_643.jpg,What is the secondary abnormality in this image?,Moderate edema,train
+vqa_rad_images/train_644.jpg,Is this an anoxic injury?,Yes,train
+vqa_rad_images/test_645.jpg,Is there anoxic brain infarction?,Yes,test
+vqa_rad_images/train_646.jpg,Where is the tip of the line?,Mid left subclavian vein,train
+vqa_rad_images/train_647.jpg,Where is the tip of the Port-a-Cath catheter located?,Mid left subclavian vein,train
+vqa_rad_images/train_648.jpg,Do you see hylar lymphadenopathy in this image?,Yes,train
+vqa_rad_images/train_649.jpg,is there hylar lymphadenopathy?,Yes,train
+vqa_rad_images/test_650.jpg,Is there a widened mediastinum?,Yes,test
+vqa_rad_images/train_651.jpg,Is the mediastinum wider than normal?,Yes,train
+vqa_rad_images/train_652.jpg,Does this image show heart failure?,Yes,train
+vqa_rad_images/train_653.jpg,is this heart failure,Yes,train
+vqa_rad_images/train_654.jpg,is the heart enlarged?,Yes,train
+vqa_rad_images/test_655.jpg,Is there cardiomegaly?,Yes,test
+vqa_rad_images/train_656.jpg,is the heart enlarged?,Yes,train
+vqa_rad_images/train_657.jpg,Is there cardiomegaly?,Yes,train
+vqa_rad_images/train_658.jpg,Is this coronal plane?,Yes,train
+vqa_rad_images/train_659.jpg,is the stomach wall thickened?,Yes,train
+vqa_rad_images/test_660.jpg,Is there thickening of the gastric wall?,Yes,test
+vqa_rad_images/train_661.jpg,What is the location of the mass,Anterior to the transverse colon,train
+vqa_rad_images/train_662.jpg,where is the mass located?,Anterior to the transverse colon,train
+vqa_rad_images/train_663.jpg,is this an axial plane image,Yes,train
+vqa_rad_images/train_664.jpg,Is there fluid in the lung?,Yes,train
+vqa_rad_images/test_665.jpg,Is this a pleural effusion,Yes,test
+vqa_rad_images/train_666.jpg,Is mass effect present?,No,train
+vqa_rad_images/train_667.jpg,Is there mass effect?,No,train
+vqa_rad_images/train_668.jpg,Is there a lung mass?,Yes,train
+vqa_rad_images/train_669.jpg,Is there a mass in the lung?,Yes,train
+vqa_rad_images/test_670.jpg,is there a bowel obstrution,Yes,test
+vqa_rad_images/train_671.jpg,Is the bowel obstructed?,Yes,train
+vqa_rad_images/train_672.jpg,Is there hemorrhage?,No,train
+vqa_rad_images/train_673.jpg,Is hemorrhage seen?,No,train
+vqa_rad_images/train_674.jpg,What is the primary abnormality in this image?,Ring enhancing lesion in the left occipital lobe,train
+vqa_rad_images/test_675.jpg,what is the primary pathology,Ring enhancing lesion in the left occipital lobe,test
+vqa_rad_images/train_676.jpg,is the peritoneum thickened?,Yes,train
+vqa_rad_images/train_677.jpg,Is there thickening of the peritoneum?,Yes,train
+vqa_rad_images/train_678.jpg,How was this image taken,T2-mri,train
+vqa_rad_images/train_679.jpg,Is this mass located in the liver?,Yes,train
+vqa_rad_images/test_680.jpg,Is this a hepatic mass?,Yes,test
+vqa_rad_images/train_681.jpg,The pathology is located in which lobes of the brain?,Parietal and occipital lobes,train
+vqa_rad_images/train_682.jpg,which lobes demonstrate pathology,Parietal and occipital lobes,train
+vqa_rad_images/train_683.jpg,What is the likely pathology?,Pres,train
+vqa_rad_images/train_684.jpg,What is the most likely cause of these abnormalities?,Pres,train
+vqa_rad_images/test_685.jpg,is there a mass,Yes,test
+vqa_rad_images/train_686.jpg,Is a mass present in this xray?,Yes,train
+vqa_rad_images/train_687.jpg,Describe the pathology,Cardiomegaly with pulmonary edema,train
+vqa_rad_images/train_688.jpg,what is the pathology?,Cardiomegaly with pulmonary edema,train
+vqa_rad_images/train_689.jpg,does this constitute a pulmonary pathology?,Yes,train
+vqa_rad_images/test_690.jpg,What organ system is displayed?,Cns,test
+vqa_rad_images/train_691.jpg,Are the sulci blunted?,Yes,train
+vqa_rad_images/train_692.jpg,Is there blunting of the sulci?,Yes,train
+vqa_rad_images/train_693.jpg,is the mass cystic?,Yes,train
+vqa_rad_images/train_694.jpg,Would you describe the mass as cystic?,Yes,train
+vqa_rad_images/test_695.jpg,what is the location of the mass?,Cecum,test
+vqa_rad_images/train_696.jpg,Where is the mass?,Cecum,train
+vqa_rad_images/train_697.jpg,Is this lesion loculated,No,train
+vqa_rad_images/train_698.jpg,Is there loculation of this lesion?,No,train
+vqa_rad_images/train_699.jpg,Is this a standing CXR,No,train
+vqa_rad_images/test_700.jpg,What organ system is this?,Cns,test
+vqa_rad_images/train_701.jpg,what it causing the widening?,Mass,train
+vqa_rad_images/train_702.jpg,What is the widened mediastinum caused by?,Mass,train
+vqa_rad_images/train_703.jpg,is this an AP CXR,Yes,train
+vqa_rad_images/train_704.jpg,Is this an axial image?,Yes,train
+vqa_rad_images/test_705.jpg,What organ system is the pathology?,Pulmonary/lymphatic,test
+vqa_rad_images/train_706.jpg,What is the modality?,Cxr,train
+vqa_rad_images/train_707.jpg,is there brain edema,Yes,train
+vqa_rad_images/train_708.jpg,Is the brain swollen?,Yes,train
+vqa_rad_images/train_709.jpg,is the pulmonary system shown?,Yes,train
+vqa_rad_images/test_710.jpg,in what system is the pathology?,Gi,test
+vqa_rad_images/train_711.jpg,What system is this pathology in?,Gi,train
+vqa_rad_images/train_712.jpg,Is the structure cystic?,Yes,train
+vqa_rad_images/train_713.jpg,Is the mass a cyst?,Yes,train
+vqa_rad_images/train_714.jpg,Do the masses contain calcification?,Yes,train
+vqa_rad_images/test_715.jpg,is there calcification,Yes,test
+vqa_rad_images/train_716.jpg,Is the mediastinum widened?,Yes,train
+vqa_rad_images/train_717.jpg,Is there a widened mediastium?,Yes,train
+vqa_rad_images/train_718.jpg,What plane is demonstrated?,Coronal,train
+vqa_rad_images/train_719.jpg,is the stomach filled?,Yes,train
+vqa_rad_images/test_720.jpg,Is there gastric fullness?,Yes,test
+vqa_rad_images/train_721.jpg,How would you characterize the lesion?,Ring enhancing lesion,train
+vqa_rad_images/train_722.jpg,What is the characterization of the lesion,Ring enhancing lesion,train
+vqa_rad_images/train_723.jpg,what is the location of the cavitary lesion,Right upper lobe,train
+vqa_rad_images/train_724.jpg,Where is the cavitary lesion located?,Right upper lobe,train
+vqa_rad_images/test_725.jpg,is the renal system dilated?,Yes,test
+vqa_rad_images/train_726.jpg,Is there hydronephrosis?,Yes,train
+vqa_rad_images/train_727.jpg,are there increased vascular markings,Yes,train
+vqa_rad_images/train_728.jpg,Are the vascular markings increased?,Yes,train
+vqa_rad_images/train_729.jpg,Is the bowel dilated?,Yes,train
+vqa_rad_images/test_730.jpg,is there dilation of the bowel?,Yes,test
+vqa_rad_images/train_731.jpg,What is the pathology?,Left apical pneumothorax,train
+vqa_rad_images/train_732.jpg,What pathology is shown?,Left apical pneumothorax,train
+vqa_rad_images/train_733.jpg,Can you appreciate a mass in this image?,Yes,train
+vqa_rad_images/train_734.jpg,is there a mass demonstrated?,Yes,train
+vqa_rad_images/test_735.jpg,What plane is this film,Coronal,test
+vqa_rad_images/train_736.jpg,Doe this image depict an interstitial lung process?,Yes,train
+vqa_rad_images/train_737.jpg,Is there an interstitial lung process?,Yes,train
+vqa_rad_images/train_738.jpg,is the caudate nucleus involved?,Yes,train
+vqa_rad_images/train_739.jpg,Is there involvement of the caudate nucleus?,Yes,train
+vqa_rad_images/test_740.jpg,What is the lesion's disease origin?,Vascular,test
+vqa_rad_images/train_741.jpg,"What disease origin is the lesion(eg, vascular vs. neoplastic)?",Vascular,train
+vqa_rad_images/train_742.jpg,Is this a PA film?,Yes,train
+vqa_rad_images/train_743.jpg,Does the pathology involve the CV system,Yes,train
+vqa_rad_images/train_744.jpg,Does this image show a normal gallbladder?,Yes,train
+vqa_rad_images/test_745.jpg,Is the GB normal?,Yes,test
+vqa_rad_images/train_746.jpg,what is the composition of the mass?,Fat,train
+vqa_rad_images/train_747.jpg,What is this mass primarily made of?,Fat,train
+vqa_rad_images/train_748.jpg,Is there gall bladder pathology?,No,train
+vqa_rad_images/train_749.jpg,Is there pathology of the gallbladder?,No,train
+vqa_rad_images/test_750.jpg,What is the pathology in this image?,Cardiomegaly,test
+vqa_rad_images/train_751.jpg,what pathology is demonstrated?,Cardiomegaly,train
+vqa_rad_images/train_752.jpg,Can you appreciate inflammation?,Yes,train
+vqa_rad_images/train_753.jpg,is there inflammation?,Yes,train
+vqa_rad_images/train_754.jpg,Is the chest xray underexposed?,Yes,train
+vqa_rad_images/test_755.jpg,Is this image underexposed?,Yes,test
+vqa_rad_images/train_756.jpg,Can you appreciate hemorrhage in this image?,Yes,train
+vqa_rad_images/train_757.jpg,Is there hemorrhage,Yes,train
+vqa_rad_images/train_758.jpg,This radiograph contains what foreign body?,Sternotomy wires and surgical clips,train
+vqa_rad_images/train_759.jpg,what is the foreign body,Sternotomy wires and surgical clips,train
+vqa_rad_images/test_760.jpg,what is the location of the mass?,Head of the pancreas,test
+vqa_rad_images/train_761.jpg,Where is the mass located?,Head of the pancreas,train
+vqa_rad_images/train_762.jpg,what is the plane?,Coronal,train
+vqa_rad_images/train_763.jpg,What modality is shown?,Flair mri,train
+vqa_rad_images/train_764.jpg,Do you see a cavitary lesion in this chest xray?,Yes,train
+vqa_rad_images/test_765.jpg,is there a cavitary lesion?,Yes,test
+vqa_rad_images/train_766.jpg,The mass is found in which part of the pancreas?,The pancreatic head,train
+vqa_rad_images/train_767.jpg,Does this patient have cardiomegaly?,No,train
+vqa_rad_images/train_768.jpg,What type of MRI sequence is displayed in this image?,T2 weighted mri,train
+vqa_rad_images/train_769.jpg,Is this patient intubated?,No,train
+vqa_rad_images/test_770.jpg,Is there intraperitoneal hemorrhage present in this image?,Yes,test
+vqa_rad_images/train_771.jpg,Can the kidneys be visualized in this CT scan?,Yes,train
+vqa_rad_images/train_772.jpg,Where can omental caking be seen in this image?,Left lateral aspect of anterior peritoneum,train
+vqa_rad_images/train_773.jpg,From what structure is the large hypodense mass emanating from?,The base of the cecum,train
+vqa_rad_images/train_774.jpg,Where is the lesion located?,Left mid lung,train
+vqa_rad_images/test_775.jpg,Is this a PA image?,Yes,test
+vqa_rad_images/train_776.jpg,Does this patient have a pneumothorax?,Yes,train
+vqa_rad_images/train_777.jpg,In what ventricle is the enhancing intraventricular mass seen?,4th ventricle,train
+vqa_rad_images/train_778.jpg,What signs of appendicitis are seen in this image?,"Fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well",train
+vqa_rad_images/train_779.jpg,Does this radiograph contain parts of the cardiovascular system?,Yes,train
+vqa_rad_images/test_780.jpg,Does this patient have a skull fracture?,No,test
+vqa_rad_images/train_781.jpg,Does this image show a normal gallbladder?,No,train
+vqa_rad_images/train_782.jpg,Is there fat stranding around the appendix?,Yes,train
+vqa_rad_images/train_783.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_784.jpg,How would you describe this lesion?,Ring enhancing lesion in the right frontal lobe,train
+vqa_rad_images/test_785.jpg,Is there acute blood present on this head CT?,No,test
+vqa_rad_images/train_786.jpg,What lobe of the brain is the lesion located in?,Right frontal lobe,train
+vqa_rad_images/train_787.jpg,Does this patient have a pleural effusion?,No,train
+vqa_rad_images/train_788.jpg,Was this image taken in the AP or PA plane?,Pa,train
+vqa_rad_images/train_789.jpg,What region of the brain shows hyperintensity?,Right lenticular nucleus,train
+vqa_rad_images/test_790.jpg,Is this an MRI?,No,test
+vqa_rad_images/train_791.jpg,Does this patient have a pneumothorax?,No,train
+vqa_rad_images/train_792.jpg,Does this xray show an intubated patient?,No,train
+vqa_rad_images/train_793.jpg,Is this an axial image?,Yes,train
+vqa_rad_images/train_794.jpg,Which side is the pneumothorax on?,Right side,train
+vqa_rad_images/test_795.jpg,Does this image display the CNS?,Yes,test
+vqa_rad_images/train_796.jpg,Is this CT scan enhanced by IV contrast?,Yes,train
+vqa_rad_images/train_797.jpg,Does this image show a pneumothorax?,No,train
+vqa_rad_images/train_798.jpg,What is represented by the black parts of the image within the large intestine?,Air,train
+vqa_rad_images/train_799.jpg,Does this image display hydrocephalus?,Yes,train
+vqa_rad_images/test_800.jpg,Which rib is fractured?,3rd rib,test
+vqa_rad_images/train_801.jpg,In what plane is this MRI taken?,Axial,train
+vqa_rad_images/train_802.jpg,What type of imaging modality is seen in this image?,X-ray plain film,train
+vqa_rad_images/train_803.jpg,"What organ is seen in the Left posterior portion of this image, to the left of the spinal column?",The left kidney,train
+vqa_rad_images/train_804.jpg,Is this a CT scan?,No,train
+vqa_rad_images/test_805.jpg,What solid organ is seen on the right side of this image?,The liver,test
+vqa_rad_images/train_806.jpg,What is one organ system seen in this image?,Respiratory system,train
+vqa_rad_images/train_807.jpg,Is this xray suggestive of aortic dissection?,No,train
+vqa_rad_images/train_808.jpg,Does this patient have any fractured ribs?,No,train
+vqa_rad_images/train_809.jpg,Is there fat stranding shown in this image?,Yes,train
+vqa_rad_images/test_810.jpg,What part of the body is being imaged?,The abdomen,test
+vqa_rad_images/train_811.jpg,What type of imaging modality is this?,Xray - plain film,train
+vqa_rad_images/train_812.jpg,What abnormality can be seen in the greater omentum?,Omental caking,train
+vqa_rad_images/train_813.jpg,Is this a contrast enhanced image?,Yes,train
+vqa_rad_images/train_814.jpg,Is this an MRI?,Yes,train
+vqa_rad_images/test_815.jpg,Is the width of the abdominal aorta within normal limits?,No,test
+vqa_rad_images/train_816.jpg,What type of MRI sequence is this?,Diffusion weighted imaging (dwi),train
+vqa_rad_images/train_817.jpg,In what plane was this image taken?,Axial plane,train
+vqa_rad_images/train_818.jpg,Is this image enhanced by contrast?,Yes,train
+vqa_rad_images/train_819.jpg,Is this an MRI or a CT scan?,Mri,train
+vqa_rad_images/test_820.jpg,What lobe of the brain is the lesion found in?,The right frontal lobe,test
+vqa_rad_images/train_821.jpg,There is a mass found in which organ?,The pancreas,train
+vqa_rad_images/train_822.jpg,Does the appendix appear normal?,No,train
+vqa_rad_images/train_823.jpg,Was this a contrast CT or a non-contrast CT?,Contrast ct with gi and iv contrast,train
+vqa_rad_images/train_824.jpg,Do we see diffuse cerebral edema in this MRI?,No,train
+vqa_rad_images/test_825.jpg,What is the difference between the left and right costophrenic angles?,The left costophrenic angle is blunted,test
+vqa_rad_images/train_826.jpg,Is there a clavicle fracture shown in this radiograph?,No,train
+vqa_rad_images/train_827.jpg,On which side of the brain is the infarction?,Right side,train
+vqa_rad_images/train_828.jpg,There is a large enhancing mass growing from what organ in this CT scan?,The left kidney,train
+vqa_rad_images/train_829.jpg,Is this a contrast CT or a non-contrast CT?,Non-contrast ct,train
+vqa_rad_images/test_830.jpg,Does this patient have an endotracheal tube placed?,No,test
+vqa_rad_images/train_831.jpg,Which lobe of the brain demonstrates a hyper-intense signal in this T2 weighted MRI image?,The left occipital lobe,train
+vqa_rad_images/train_832.jpg,Does this CXR display pneumoperitoneum?,No,train
+vqa_rad_images/train_833.jpg,Is the appendix seen in this image ruptured?,No,train
+vqa_rad_images/train_834.jpg,Can the liver be seen in this image?,Yes,train
+vqa_rad_images/test_835.jpg,What imaging modality is seen here?,Ct with gi and iv contrast,test
+vqa_rad_images/train_836.jpg,Can you see intraperitoneal bleeding in this CT?,No,train
+vqa_rad_images/train_837.jpg,What vessel is seen just anterior to the spine enhancing with contrast?,The aorta,train
+vqa_rad_images/train_838.jpg,What two large vessels are seen directly anterior to the spinal column?,The aorta and the inferior vena cava,train
+vqa_rad_images/train_839.jpg,Is the appendix seen in this image inflamed?,Yes,train
+vqa_rad_images/test_840.jpg,Can the optic nerve be visualized in this MRI image?,Yes,test
+vqa_rad_images/train_841.jpg,Does this image display the contents of the abdomen?,Yes,train
+vqa_rad_images/train_842.jpg,Which side of the image is the thoracic mass located on?,Left side,train
+vqa_rad_images/train_843.jpg,Was contrast used with this image?,Yes,train
+vqa_rad_images/train_844.jpg,Does this image show a pleural effusion?,No,train
+vqa_rad_images/test_845.jpg,In which two ventricles can calcifications be seen on this CT scan?,The 3rd ventricle and the lateral ventricles,test
+vqa_rad_images/train_846.jpg,What part of the body is being imaged here?,Abdomen,train
+vqa_rad_images/train_847.jpg,Does this patient have pneumomediastinum?,No,train
+vqa_rad_images/train_848.jpg,What abnormality is seen on the left side of the frontal lobe?,Regression of left frontal mass,train
+vqa_rad_images/train_849.jpg,Is this a coronal view?,No,train
+vqa_rad_images/test_850.jpg,Where is the bleed?,Subarachnoid,test
+vqa_rad_images/train_851.jpg,What kind of brain bleed is this?,Subarachnoid,train
+vqa_rad_images/train_852.jpg,Are these normal kidney findings?,No,train
+vqa_rad_images/train_853.jpg,Where is the enhancement in left rectus muscles?,Medial rectus,train
+vqa_rad_images/train_854.jpg,Which rectus muscles are enhanced on the left?,Medial rectus,train
+vqa_rad_images/test_855.jpg,How do you tell which side is R vs L?,Imagine the patient is laying down and you are looking from the feet,test
+vqa_rad_images/train_856.jpg,How can you tell contrast has been give orally?,Bowel contents light up on image,train
+vqa_rad_images/train_857.jpg,Diaphragm is elevated on which side?,Right,train
+vqa_rad_images/train_858.jpg,Which side of the diaphragm is elevated?,Right,train
+vqa_rad_images/train_859.jpg,Where does the L renal vein connect to,Ivc,train
+vqa_rad_images/test_860.jpg,Where does the L renal vein drain into?,Ivc,test
+vqa_rad_images/train_861.jpg,Is the Saggital plane?,No,train
+vqa_rad_images/train_862.jpg,What type of image is this?,Chest xray,train
+vqa_rad_images/train_863.jpg,Is there evidence of pneumothorax?,No,train
+vqa_rad_images/train_864.jpg,Is there a pneumothorax?,No,train
+vqa_rad_images/test_865.jpg,What side are the infarcts located?,Bilateral,test
+vqa_rad_images/train_866.jpg,Where are the infarcts seen?,Bilateral,train
+vqa_rad_images/train_867.jpg,Are the pulmonary arteries enlarged?,Yes,train
+vqa_rad_images/train_868.jpg,Do the pulmonary arteries appear enlarged?,Yes,train
+vqa_rad_images/train_869.jpg,Is this an mri?,Yes,train
+vqa_rad_images/test_870.jpg,How would you describe the lesions?,Loculated,test
+vqa_rad_images/train_871.jpg,What is one adjective to describe the lesion(s)?,Loculated,train
+vqa_rad_images/train_872.jpg,Does the lesion appear to be wedge-shaped?,Yes,train
+vqa_rad_images/train_873.jpg,Is the lesion wedge-shaped?,Yes,train
+vqa_rad_images/train_874.jpg,Is the lesion on the left or right side of the brain?,Left,train
+vqa_rad_images/test_875.jpg,What side of the brain is a lesion on?,Left,test
+vqa_rad_images/train_876.jpg,Are the lesions in the cerebellum?,Yes,train
+vqa_rad_images/train_877.jpg,What kind of image is this?,Chest x ray,train
+vqa_rad_images/train_878.jpg,What modality is this?,Chest x ray,train
+vqa_rad_images/train_879.jpg,Are the findings normal?,No,train
+vqa_rad_images/test_880.jpg,Is this a normal image?,No,test
+vqa_rad_images/train_881.jpg,Where is the enhancement in right rectus muscles?,Medial and lateral rectus,train
+vqa_rad_images/train_882.jpg,Which Rectus muscles are enhanced on the right?,Medial and lateral rectus,train
+vqa_rad_images/train_883.jpg,Is this normal gallbladder finding?,No,train
+vqa_rad_images/train_884.jpg,Does the lesion demonstrate ring enhancement?,Yes,train
+vqa_rad_images/test_885.jpg,Is this lesion ring enhancing?,Yes,test
+vqa_rad_images/train_886.jpg,What plane is this?,Axial,train
+vqa_rad_images/train_887.jpg,Is there evidence of calcification?,No,train
+vqa_rad_images/train_888.jpg,Is the mass calcified?,No,train
+vqa_rad_images/train_889.jpg,What is the location of the mass?,Pineal gland,train
+vqa_rad_images/test_890.jpg,Where is the mass located?,Pineal gland,test
+vqa_rad_images/train_891.jpg,Do you always recommend using both IV and oral contrast?,No,train
+vqa_rad_images/train_892.jpg,Are the lungs hyperinflated?,Yes,train
+vqa_rad_images/train_893.jpg,Do the lungs appear hyperinflated?,Yes,train
+vqa_rad_images/train_894.jpg,The air fluid level is in which location?,Cardiac region,train
+vqa_rad_images/test_895.jpg,Where is there an air fluid level?,Cardiac region,test
+vqa_rad_images/train_896.jpg,Where is there evidence of a pleural effusion?,Right side,train
+vqa_rad_images/train_897.jpg,Where is the pleural effusion located?,Right side,train
+vqa_rad_images/train_898.jpg,Do you see dependent layering in the occipital horns of the lateral ventricles?,Yes,train
+vqa_rad_images/train_899.jpg,Is there dependent layering in the occipital horns of the lateral ventricles?,Yes,train
+vqa_rad_images/test_900.jpg,What do the hyperdensities represent?,Infarct,test
+vqa_rad_images/train_901.jpg,What are the hyperdensities indicative of?,Infarct,train
+vqa_rad_images/train_902.jpg,What could cause this finding?,Congenital developmental disorder? history of surgery and past manipulation?,train
+vqa_rad_images/train_903.jpg,What type of image modality is this?,Mr flair,train
+vqa_rad_images/train_904.jpg,Which image modality is this?,Mr flair,train
+vqa_rad_images/test_905.jpg,How is the image oriented?,Pa,test
+vqa_rad_images/train_906.jpg,What plane is this X-ray in?,Pa,train
+vqa_rad_images/train_907.jpg,Are the enhanced muscles also enlarged?,Yes,train
+vqa_rad_images/train_908.jpg,Do the enhanced muscles appear enlarged?,Yes,train
+vqa_rad_images/train_909.jpg,What side of the abdomen is the aorta on?,Left,train
+vqa_rad_images/test_910.jpg,Where is the aorta located relative to the midline?,Left,test
+vqa_rad_images/train_911.jpg,Which side is abnormal?,Left,train
+vqa_rad_images/train_912.jpg,Which lung has a defect?,Left,train
+vqa_rad_images/train_913.jpg,Is there an acute infarction?,Yes,train
+vqa_rad_images/train_914.jpg,Is this consistent with an acute infarction?,Yes,train
+vqa_rad_images/test_915.jpg,Is this a CT?,Yes,test
+vqa_rad_images/train_916.jpg,What area is abnormal?,Right cerebellum,train
+vqa_rad_images/train_917.jpg,Where is/are the abnormality located?,Right cerebellum,train
+vqa_rad_images/train_918.jpg,Where are the acute infarcts?,R frontal lobe,train
+vqa_rad_images/train_919.jpg,Where do you see acute infarcts?,R frontal lobe,train
+vqa_rad_images/test_920.jpg,In which area of the brain are the infarcts found?,Right cerebellum,test
+vqa_rad_images/train_921.jpg,Where are the infarcts located?,Right cerebellum,train
+vqa_rad_images/train_922.jpg,What organ systems can be evaluated with this image?,Respiratory 	cardia c	musculoskeletal,train
+vqa_rad_images/train_923.jpg,Is the trachea located normally?,Yes,train
+vqa_rad_images/train_924.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/test_925.jpg,What side is the lesion located on?,Right,test
+vqa_rad_images/train_926.jpg,Where is the lesion?,Right,train
+vqa_rad_images/train_927.jpg,Is the lesion located in gray or white matter?,White matter,train
+vqa_rad_images/train_928.jpg,Is the lesion seen in the gray or white matter?,White matter,train
+vqa_rad_images/train_929.jpg,Are the findings normal?,No,train
+vqa_rad_images/test_930.jpg,Is this image normal?,No,test
+vqa_rad_images/train_931.jpg,how can you tell this is a T2 weighted image?,Csf is white,train
+vqa_rad_images/train_932.jpg,Is this image best taken on expiration?,No,train
+vqa_rad_images/train_933.jpg,Is this the axial plane?,Yes,train
+vqa_rad_images/train_934.jpg,What is the best MRI weighting for ring enhancing lesions?,T2,train
+vqa_rad_images/test_935.jpg,What is seen in the occipital lobe?,Ring enhancing lesion,test
+vqa_rad_images/train_936.jpg,What is abnormal about the occipital lobe?,Ring enhancing lesion,train
+vqa_rad_images/train_937.jpg,Does the R vertebral artery appear normal?,No,train
+vqa_rad_images/train_938.jpg,Is the Right vertebral artery normal?,No,train
+vqa_rad_images/train_939.jpg,How would you measure the length of the kidneys?,Coronal plane?,train
+vqa_rad_images/test_940.jpg,What plane is this image in?,Axial,test
+vqa_rad_images/train_941.jpg,Which plane is the image shown in?,Axial,train
+vqa_rad_images/train_942.jpg,Where are the lesions located?,Bilateral cerebellum,train
+vqa_rad_images/train_943.jpg,Where are the lesions located?,Bilateral cerebellum,train
+vqa_rad_images/train_944.jpg,Do you see fluid in the left lung?,Yes,train
+vqa_rad_images/test_945.jpg,Is there fluid in the left lung?,Yes,test
+vqa_rad_images/train_946.jpg,Where is the lesion located?,Left parietal lobe,train
+vqa_rad_images/train_947.jpg,Which lobe is the lesion in?,Left parietal lobe,train
+vqa_rad_images/train_948.jpg,Does the heart appear normal size?,No,train
+vqa_rad_images/train_949.jpg,Is the width of the cardiac silhouette normal?,No,train
+vqa_rad_images/test_950.jpg,What type of image is this?,Chest x-ray,test
+vqa_rad_images/train_951.jpg,What image modality is this?,Chest x-ray,train
+vqa_rad_images/train_952.jpg,What are the hyperdense findings in the mediastinum?,Sternal wires,train
+vqa_rad_images/train_953.jpg,What are seen as hyperdense in the mediastinum of this image?,Sternal wires,train
+vqa_rad_images/train_954.jpg,Any evidence of epidural or subdural hematoma?,No,train
+vqa_rad_images/test_955.jpg,Are there epidural or subdural bleeds as well?,No,test
+vqa_rad_images/train_956.jpg,Is there evidence of hemorrhage?,No,train
+vqa_rad_images/train_957.jpg,Is the mass hemorrhagic?,No,train
+vqa_rad_images/train_958.jpg,What is the abnormality seen above the heart on the patient's right side?,Right sided aortic arch,train
+vqa_rad_images/train_959.jpg,what is the bump seen above the heart on the patient's right side?,Right sided aortic arch,train
+vqa_rad_images/test_960.jpg,Is this a CT of the abdomen?,No,test
+vqa_rad_images/train_961.jpg,Brain structure shown in this image?,Cerebellum,train
+vqa_rad_images/train_962.jpg,What part of the brain is seen in this image?,Cerebellum,train
+vqa_rad_images/train_963.jpg,What type of imaging modality is used to acquire the above image?,Mri - t2 weighted,train
+vqa_rad_images/train_964.jpg,What lobe of the brain is the lesion located in?,Right frontal lobe,train
+vqa_rad_images/test_965.jpg,Where is the brain lesion located?,Right frontal lobe,test
+vqa_rad_images/train_966.jpg,The image is taken in what plane?,Axial,train
+vqa_rad_images/train_967.jpg,What plane is the above image acquired in?,Axial,train
+vqa_rad_images/train_968.jpg,In what plane is the above taken?,Pa,train
+vqa_rad_images/train_969.jpg,Is the image above oriented in the axial plane?,Yes,train
+vqa_rad_images/test_970.jpg,Is this image taken with or without contrast?,With contrast,test
+vqa_rad_images/train_971.jpg,Was contrast used to take this image?,With contrast,train
+vqa_rad_images/train_972.jpg,Are there any bone fractures present?,No,train
+vqa_rad_images/train_973.jpg,Does the patient have any bone fractures?,No,train
+vqa_rad_images/train_974.jpg,What is the location of the lesion?,Right lower lateral lung field,train
+vqa_rad_images/test_975.jpg,Where is the lesion located?,Right lower lateral lung field,test
+vqa_rad_images/train_976.jpg,How large is the mass in the right upper quadrant?,3.4 cm,train
+vqa_rad_images/train_977.jpg,Size of the mass in the right upper quadrant?,3.4 cm,train
+vqa_rad_images/train_978.jpg,Are the patients' ribs symmetric on both sides?,No,train
+vqa_rad_images/train_979.jpg,Is there symmetry of the patient's ribs on both sides?,No,train
+vqa_rad_images/test_980.jpg,What is the location of the mass?,Sella and suprasellar cistern,test
+vqa_rad_images/train_981.jpg,Where is the mass located?,Sella and suprasellar cistern,train
+vqa_rad_images/train_982.jpg,Is the patient a female or male?,Female,train
+vqa_rad_images/train_983.jpg,What is the biological sex of the patient?,Female,train
+vqa_rad_images/train_984.jpg,MRI imaging modality used for this image?,T2 weighted,train
+vqa_rad_images/test_985.jpg,What type of MRI is used to acquire this image?,T2 weighted,test
+vqa_rad_images/train_986.jpg,"The patient's left contains a bright round organ, what is it?",Left kidney,train
+vqa_rad_images/train_987.jpg,What is the bright round organ seen on the patient's left?,Left kidney,train
+vqa_rad_images/train_988.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_989.jpg,Is the heart abnormally large?,No,train
+vqa_rad_images/test_990.jpg,What organ system is shown in the above image?,Brain,test
+vqa_rad_images/train_991.jpg,What is the organ system in this image?,Brain,train
+vqa_rad_images/train_992.jpg,Is this image showing the chest?,Yes,train
+vqa_rad_images/train_993.jpg,What organ system is being imaged?,Brain,train
+vqa_rad_images/train_994.jpg,Does this image show edema?,Yes,train
+vqa_rad_images/test_995.jpg,Is there edema?,Yes,test
+vqa_rad_images/train_996.jpg,The hemorrhage is adjacent to what structures?,Left thalamus and basal ganglia,train
+vqa_rad_images/train_997.jpg,What structures are located near the hemorrhage shown?,Left thalamus and basal ganglia,train
+vqa_rad_images/train_998.jpg,What cranial nerves may be affected by the lesion seen in the above image?,Oculomotor nerve (cn iii) and trigeminal nerves (cn v),train
+vqa_rad_images/train_999.jpg,Which cranial nerves are possibly affected by this lesion?,Oculomotor nerve (cn iii) and trigeminal nerves (cn v),train
+vqa_rad_images/test_1000.jpg,Is this taken in the axial plane?,Yes,test
+vqa_rad_images/train_1001.jpg,Are the colon walls thickened?,Yes,train
+vqa_rad_images/train_1002.jpg,Are the walls of the colon thickened?,Yes,train
+vqa_rad_images/train_1003.jpg,What type of MRI is this?,T2,train
+vqa_rad_images/train_1004.jpg,What is the modality of this MRI?,T2,train
+vqa_rad_images/test_1005.jpg,Imaging modality used to take this image?,Pa xray,test
+vqa_rad_images/train_1006.jpg,What imaging modality is used to acquire this picture?,Pa xray,train
+vqa_rad_images/train_1007.jpg,What major artery of the brain may be affected by the lesion seen in the above image?,Basilar artery,train
+vqa_rad_images/train_1008.jpg,Which major artery of the brain is affected by this lesion?,Basilar artery,train
+vqa_rad_images/train_1009.jpg,What MRI imaging sequence is shown above?,T2 weighted,train
+vqa_rad_images/test_1010.jpg,What type of MRI is shown in the above image?,T2 weighted,test
+vqa_rad_images/train_1011.jpg,Is the image an CT scan?,No,train
+vqa_rad_images/train_1012.jpg,Was this image taken with or without contrast?,With contrast,train
+vqa_rad_images/train_1013.jpg,Was contrast used to take this image?,Yes,train
+vqa_rad_images/train_1014.jpg,Did the patient ingest contrast prior to taking this image?,Yes,train
+vqa_rad_images/test_1015.jpg,Was contrast used in this image?,Yes,test
+vqa_rad_images/train_1016.jpg,Evidence of hemorrhage in the kidneys?,No,train
+vqa_rad_images/train_1017.jpg,Is there any hemorrhage seen within the kidneys?,No,train
+vqa_rad_images/train_1018.jpg,Does the lesion above enhance?,No,train
+vqa_rad_images/train_1019.jpg,Is there enhancement of the lesion?,No,train
+vqa_rad_images/test_1020.jpg,Is this a T1 weighted MRI?,No,test
+vqa_rad_images/train_1021.jpg,Where are the brain lesions located?,Right hemisphere,train
+vqa_rad_images/train_1022.jpg,Which hemisphere of the brain are the lesions located in?,Right hemisphere,train
+vqa_rad_images/train_1023.jpg,Is the consistency of the abscess located in the left upper quadrant homogeneous or heterogeneous?,Heterogeneous,train
+vqa_rad_images/train_1024.jpg,Is the abscess in the left upper quadrant homogenous or heterogenous?,Heterogeneous,train
+vqa_rad_images/test_1025.jpg,Is there a pneumothorax seen in the above image?,No,test
+vqa_rad_images/train_1026.jpg,Is there a pneumothorax present?,No,train
+vqa_rad_images/train_1027.jpg,What ventricle is the lesion compressing?,4th ventricle,train
+vqa_rad_images/train_1028.jpg,Which ventricle is compressed by the lesion?,4th ventricle,train
+vqa_rad_images/train_1029.jpg,Is this a noncontrast CT?,Yes,train
+vqa_rad_images/test_1030.jpg,Where do you see a large hematoma?,Right lateral ventricle,test
+vqa_rad_images/train_1031.jpg,Where is the large hematoma located?,Right lateral ventricle,train
+vqa_rad_images/train_1032.jpg,What organ system is shown in the above image?,Brain,train
+vqa_rad_images/train_1033.jpg,Which organ system is shown in the image?,Brain,train
+vqa_rad_images/train_1034.jpg,MRI imaging modality used?,Dwi,train
+vqa_rad_images/test_1035.jpg,What type of MRI is the above image?,Dwi,test
+vqa_rad_images/train_1036.jpg,Does the image show midline shift?,Yes,train
+vqa_rad_images/train_1037.jpg,Is there midline shift?,Yes,train
+vqa_rad_images/train_1038.jpg,In which brain area is the lesion located?,Right cerebellopontine angle,train
+vqa_rad_images/train_1039.jpg,Where is the lesion located?,Right cerebellopontine angle,train
+vqa_rad_images/test_1040.jpg,Does the heart look enlarged?,No,test
+vqa_rad_images/train_1041.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_1042.jpg,In what plane is the image above captured?,Axial,train
+vqa_rad_images/train_1043.jpg,What organ contains multiple lesions in the above image?,Kidneys,train
+vqa_rad_images/train_1044.jpg,Which organ has multiple lesions?,Kidneys,train
+vqa_rad_images/test_1045.jpg,Is the heart larger than normal?,No,test
+vqa_rad_images/train_1046.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_1047.jpg,How was this image taken?,X-ray,train
+vqa_rad_images/train_1048.jpg,What imaging modality is seen?,X-ray,train
+vqa_rad_images/train_1049.jpg,Does this image show midline shift?,Yes,train
+vqa_rad_images/test_1050.jpg,Is there midline shift in this image?,Yes,test
+vqa_rad_images/train_1051.jpg,What organ system is being imaged?,Chest,train
+vqa_rad_images/train_1052.jpg,The tissue within the hyperattenuating ovoid mass adjacent to the ascending colon is similar in density to what tissue normally found?,Adipose tissue,train
+vqa_rad_images/train_1053.jpg,The tissue in the hyperattenuating ovoid mass on the patient's right is similar density wise to what tissue that is normally found?,Adipose tissue,train
+vqa_rad_images/train_1054.jpg,How was this MRI taken?,Dwi,train
+vqa_rad_images/test_1055.jpg,What type of MRI is this?,Dwi,test
+vqa_rad_images/train_1056.jpg,In which lobes do you see a higher density of masses?,Upper lobes,train
+vqa_rad_images/train_1057.jpg,Which lobes of the lung contain a higher density of masses?,Upper lobes,train
+vqa_rad_images/train_1058.jpg,Is there mass shift pathology?,No,train
+vqa_rad_images/train_1059.jpg,Is there any mass shift?,No,train
+vqa_rad_images/test_1060.jpg,The lesion seen in the image above is isointense to what object that is normally found in the brain?,Csf,test
+vqa_rad_images/train_1061.jpg,The lesion is isointense to what object normally found in the brain?,Csf,train
+vqa_rad_images/train_1062.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_1063.jpg,Is the heart abnormally large?,No,train
+vqa_rad_images/train_1064.jpg,In what plane is this image taken?,Axial,train
+vqa_rad_images/test_1065.jpg,What imaging modality is used?,Mri - t1 weighted,test
+vqa_rad_images/train_1066.jpg,The condition in which a patient has enlarged ventricles as seen in this image?,Hydrocephalus,train
+vqa_rad_images/train_1067.jpg,What is the condition in which the ventricles are enlarged as seen in this image?,Hydrocephalus,train
+vqa_rad_images/train_1068.jpg,What organ system is visualized in the above image?,Brain,train
+vqa_rad_images/train_1069.jpg,How was this image taken?,Ct,train
+vqa_rad_images/test_1070.jpg,What imaging modality is used?,Ct,test
+vqa_rad_images/train_1071.jpg,Is this a PA film?,Yes,train
+vqa_rad_images/train_1072.jpg,In which lobe do you see an abnormal mass in the above images?,Right upper lobe,train
+vqa_rad_images/train_1073.jpg,Where is the abnormal mass located with respect to the lungs?,Right upper lobe,train
+vqa_rad_images/train_1074.jpg,Are there multiple lesions in the chest of the above patient?,No,train
+vqa_rad_images/test_1075.jpg,Does this patient have multiple lesions in their chest?,No,test
+vqa_rad_images/train_1076.jpg,The azygoesophageal recess is deviated in which direction?,Right,train
+vqa_rad_images/train_1077.jpg,Which direction is the azygoesophageal recess deviated?,Right,train
+vqa_rad_images/train_1078.jpg,In which side is the hemidiaphragm elevated?,Right,train
+vqa_rad_images/train_1079.jpg,Which diaphragm is elevated?,Right,train
+vqa_rad_images/test_1080.jpg,Does the image show pericolonic fat stranding?,Yes,test
+vqa_rad_images/train_1081.jpg,Is there pericolic fat stranding?,Yes,train
+vqa_rad_images/train_1082.jpg,Is this an image of the brain?,Yes,train
+vqa_rad_images/train_1083.jpg,What imaging modality was used to take this image?,Xray,train
+vqa_rad_images/train_1084.jpg,Where is the abnormality?,Right posteroinferior cerebellum,train
+vqa_rad_images/test_1085.jpg,What abnormality is present?,Bleeding in the right posteroinferior cerebellum,test
+vqa_rad_images/train_1086.jpg,Is this MRI with contrast or without contrast?,With contrast,train
+vqa_rad_images/train_1087.jpg,Was this MRI taken with or without contrast?,With contrast,train
+vqa_rad_images/train_1088.jpg,Are the pulmonary nodules diffuse in the chest or lateralized to one side?,Diffuse,train
+vqa_rad_images/train_1089.jpg,Is the location of the pulmonary nodules diffuse or lateralized to one side?,Diffuse,train
+vqa_rad_images/test_1090.jpg,Are the lesions only in one lobe?,No,test
+vqa_rad_images/train_1091.jpg,Are the opacities confined to one lung lobe?,No,train
+vqa_rad_images/train_1092.jpg,Is the lesion in the image enhancing?,No,train
+vqa_rad_images/train_1093.jpg,Is the mass contrast-enhancing?,No,train
+vqa_rad_images/train_1094.jpg,Where is the lesion located?,Left cerebellum,train
+vqa_rad_images/test_1095.jpg,Where is the abnormality in this image?,Left cerebellum,test
+vqa_rad_images/train_1096.jpg,Is the cortex atrophied?,No,train
+vqa_rad_images/train_1097.jpg,Is there cortical atrophy?,No,train
+vqa_rad_images/train_1098.jpg,Is free air present in this image?,No,train
+vqa_rad_images/train_1099.jpg,Is there free air in the abdomen?,No,train
+vqa_rad_images/test_1100.jpg,Are these masses encompassing the aorta?,No,test
+vqa_rad_images/train_1101.jpg,Are the liver masses growing around the aorta?,No,train
+vqa_rad_images/train_1102.jpg,Are the ventricles enlarged?,Yes,train
+vqa_rad_images/train_1103.jpg,Is the size of the ventricle abnormal?,Yes,train
+vqa_rad_images/train_1104.jpg,How is the patient positioned for this scan?,Supine (see air-fluid level),train
+vqa_rad_images/test_1105.jpg,Is this a mid-sagittal film?,No,test
+vqa_rad_images/train_1106.jpg,Is there free air under the diaphragm?,No,train
+vqa_rad_images/train_1107.jpg,Is there air in the abdominal cavity?,No,train
+vqa_rad_images/train_1108.jpg,Is this an axial image?,No,train
+vqa_rad_images/train_1109.jpg,Is a skull fracture present?,No,train
+vqa_rad_images/test_1110.jpg,Is the skull fractured?,No,test
+vqa_rad_images/train_1111.jpg,What is the hypodensity in the liver?,Gallbladder,train
+vqa_rad_images/train_1112.jpg,Is there a hypodense mass in the liver,Yes,train
+vqa_rad_images/train_1113.jpg,What are the hyperdensities on the periphery of the left side,Ribs,train
+vqa_rad_images/train_1114.jpg,What are the foci of hyperdensities on the left?,Ribs,train
+vqa_rad_images/test_1115.jpg,Where is the abnormality in this image?,Choroid plexus,test
+vqa_rad_images/train_1116.jpg,Where is the mass located?,Lateral ventricles,train
+vqa_rad_images/train_1117.jpg,Is there free air under the diaphragm?,No,train
+vqa_rad_images/train_1118.jpg,Is subdiaphragmatic free air present?,No,train
+vqa_rad_images/train_1119.jpg,Are there any consolidations present in the lungs?,No,train
+vqa_rad_images/test_1120.jpg,Are there any pulmonary consolidations?,No,test
+vqa_rad_images/train_1121.jpg,Is this patient male or female?,Female,train
+vqa_rad_images/train_1122.jpg,What is the patient's gender?,Female,train
+vqa_rad_images/train_1123.jpg,Is the vertebrae fractured?,No,train
+vqa_rad_images/train_1124.jpg,Is there a vertebral fracture?,No,train
+vqa_rad_images/test_1125.jpg,Why are the chostrochondral junctions not seen on this film?,Cartilage is not well viewed by x rays,test
+vqa_rad_images/train_1126.jpg,Is the heart shadow abnormally large?,No,train
+vqa_rad_images/train_1127.jpg,Is the cardiac silhouette enlarged?,No,train
+vqa_rad_images/train_1128.jpg,Is there a pneumothorax?,No,train
+vqa_rad_images/train_1129.jpg,Is a pneumothorax present?,No,train
+vqa_rad_images/test_1130.jpg,Is the trachea normal?,No,test
+vqa_rad_images/train_1131.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/train_1132.jpg,Is there pneumothorax?,No,train
+vqa_rad_images/train_1133.jpg,How can you tell there is no pneumothorax present?,Lung markings present all the way laterally to the ribs,train
+vqa_rad_images/train_1134.jpg,Is the pelvis of the left kidney dilated?,No,train
+vqa_rad_images/test_1135.jpg,Is the left renal pelvis dilated?,No,test
+vqa_rad_images/train_1136.jpg,Why is the right lung most common location for aspirations?,The right mainstem bronchus is more in line with the trachea than the left,train
+vqa_rad_images/train_1137.jpg,Is the bowel perforated?,No,train
+vqa_rad_images/train_1138.jpg,Is there bowel perforation present?,No,train
+vqa_rad_images/train_1139.jpg,Can the white and gray matter be differentiated?,Yes,train
+vqa_rad_images/test_1140.jpg,Is there good gray-white matter differentiation?,Yes,test
+vqa_rad_images/train_1141.jpg,Is there a pneumothorax present?,No,train
+vqa_rad_images/train_1142.jpg,Is there free air in the thorax?,No,train
+vqa_rad_images/train_1143.jpg,Are there cilia present at the level of alveoli?,No,train
+vqa_rad_images/train_1144.jpg,What is located immediately inferior to the right hemidiaphragm?,The liver,train
+vqa_rad_images/test_1145.jpg,Are any of the ribs fractured?,No,test
+vqa_rad_images/train_1146.jpg,Are there rib fractures present?,No,train
+vqa_rad_images/train_1147.jpg,Does a blocked alveoli cause a V/Q mismatch?,Yes,train
+vqa_rad_images/train_1148.jpg,What radiographic sign is seen in the intestines,Air fluid level,train
+vqa_rad_images/train_1149.jpg,What is the finding in lumen of the intestine called?,Air fluid level,train
+vqa_rad_images/test_1150.jpg,Can a mass in the pancreatic head cause a liver injury?,Yes,test
+vqa_rad_images/train_1151.jpg,What are the multiple round hyperdensities located immediately inferior to the musculature?,Intestine,train
+vqa_rad_images/train_1152.jpg,What are the anterior circular hyperdensities?,Intestine,train
+vqa_rad_images/train_1153.jpg,Are the ventricles enlarged?,No,train
+vqa_rad_images/train_1154.jpg,Is there ventricular enlargement?,No,train
+vqa_rad_images/test_1155.jpg,What is the air under the left hemidiaphragm?,Stomach bubble,test
+vqa_rad_images/train_1156.jpg,What is hyperdensity under the diaphragm on the left?,Stomach bubble,train
+vqa_rad_images/train_1157.jpg,Does the liver show an enhancing mass or lesion?,No,train
+vqa_rad_images/train_1158.jpg,Is there an enhancing lesion in the liver?,No,train
+vqa_rad_images/train_1159.jpg,Where is the infarct?,Left cerebellum,train
+vqa_rad_images/test_1160.jpg,Which vessel is infarcted in this image?,Right pica,test
+vqa_rad_images/train_1161.jpg,What signs of cerebral edema are present?,Sulcal effacement,train
+vqa_rad_images/train_1162.jpg,Which signs of edema are visualized here?,Sulcal effacement,train
+vqa_rad_images/train_1163.jpg,Is the mass surrounding the aorta?,No,train
+vqa_rad_images/train_1164.jpg,Is the aorta encompassed by the mass?,No,train
+vqa_rad_images/test_1165.jpg,What area of cerebrum is visible?,Temporal lobe,test
+vqa_rad_images/train_1166.jpg,Which lobe of the cerebrum is visible?,Temporal lobe,train
+vqa_rad_images/train_1167.jpg,Which vertebral level is this image?,L2,train
+vqa_rad_images/train_1168.jpg,What level of the spine is most likely seen here?,L2-3,train
+vqa_rad_images/train_1169.jpg,What else do you need in order to localize lesions on a CXR?,Lateral film as well as pa,train
+vqa_rad_images/test_1170.jpg,Is the trachea deviated from midline?,No,test
+vqa_rad_images/train_1171.jpg,Is there tracheal deviation?,No,train
+vqa_rad_images/train_1172.jpg,What are the black areas at the top of the image?,Maxillary sinuses,train
+vqa_rad_images/train_1173.jpg,What does the least dense region represent,Maxillary sinuses,train
+vqa_rad_images/train_1174.jpg,What is the orientation of the patient?,Lying supine with their feet towards the screen,train
+vqa_rad_images/test_1175.jpg,Where is the lesion located?,Left occipital lobe,test
+vqa_rad_images/train_1176.jpg,Which lobe is the lesion in?,Left occipital lobe,train
+vqa_rad_images/train_1177.jpg,Can x rays be used to identify liver lesions?,No,train
+vqa_rad_images/train_1178.jpg,Where is the lesion located?,Right temporal lobe,train
+vqa_rad_images/train_1179.jpg,Where is the cortical lesion?,Right temporal lobe,train
+vqa_rad_images/test_1180.jpg,Is the pancreatic mass enhancing?,No,test
+vqa_rad_images/train_1181.jpg,Is the mass in the pancreas enhancing?,No,train
+vqa_rad_images/train_1182.jpg,What does the black on an x ray indicate?,Air,train
+vqa_rad_images/train_1183.jpg,Can CT be used to assess soft tissues?,Yes,train
+vqa_rad_images/train_1184.jpg,Are the hemidiaphragms flattened?,No,train
+vqa_rad_images/test_1185.jpg,Is the diaphragm flattened on either side,No,test
+vqa_rad_images/train_1186.jpg,Is the bowel perforated?,No,train
+vqa_rad_images/train_1187.jpg,Is there sign of perforated bowel?,No,train
+vqa_rad_images/train_1188.jpg,Where is the abnormality in this image?,Left kidney,train
+vqa_rad_images/train_1189.jpg,Where is the lesion located?,Left kidney,train
+vqa_rad_images/test_1190.jpg,Are any fractures present?,No,test
+vqa_rad_images/train_1191.jpg,Is there a skull fracture?,No,train
+vqa_rad_images/train_1192.jpg,Is there a skull fracture present?,No,train
+vqa_rad_images/train_1193.jpg,Is the skull fractured?,No,train
+vqa_rad_images/train_1194.jpg,Is this a coronal section?,No,train
+vqa_rad_images/test_1195.jpg,Are there any skeletal joints in the CT?,No,test
+vqa_rad_images/train_1196.jpg,What skeletal joint is seen in this image?,Sacroiliac joint,train
+vqa_rad_images/train_1197.jpg,Is the cardiac silhouette enlarged?,No,train
+vqa_rad_images/train_1198.jpg,Is the heart size abnormal,No,train
+vqa_rad_images/train_1199.jpg,Is there a subarachnoid bleed in the image?,No,train
+vqa_rad_images/test_1200.jpg,Is a subarachnoid bleed present?,No,test
+vqa_rad_images/train_1201.jpg,What material is the peripheral hypodensity?,Fat,train
+vqa_rad_images/train_1202.jpg,What is the the dark gray surrounding the periphery of the image?,Fat,train
+vqa_rad_images/train_1203.jpg,Can a patient with a metal implant get a CXR?,Yes,train
+vqa_rad_images/train_1204.jpg,Does the right kidney show signs of hydronephrosis?,No,train
+vqa_rad_images/test_1205.jpg,Is the right kidney abnormal here?,No,test
+vqa_rad_images/train_1206.jpg,Is the lesion on the left or right?,Right,train
+vqa_rad_images/train_1207.jpg,What side is the lesion on?,Right,train
+vqa_rad_images/train_1208.jpg,Is the aorta abnormally wide?,No,train
+vqa_rad_images/train_1209.jpg,Is the aortic knob widened?,No,train
+vqa_rad_images/test_1210.jpg,Is the trachea normal?,Yes,test
+vqa_rad_images/train_1211.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/train_1212.jpg,What are the hyperdensities on the periphery of the image?,Ribs,train
+vqa_rad_images/train_1213.jpg,What are the hyperdense opacities located around the periphery?,Ribs,train
+vqa_rad_images/train_1214.jpg,Are there skull fractures present?,No,train
+vqa_rad_images/test_1215.jpg,Is the skull fractured?,No,test
+vqa_rad_images/train_1216.jpg,Is there sign of a skull fracture?,No,train
+vqa_rad_images/train_1217.jpg,Is the skull fractured?,No,train
+vqa_rad_images/train_1218.jpg,Are the cortexes atrophied here?,No,train
+vqa_rad_images/train_1219.jpg,Is cortical atrophy present?,No,train
+vqa_rad_images/test_1220.jpg,Is there a pneumothorax?,No,test
+vqa_rad_images/train_1221.jpg,Is a pneuomothorax present?,No,train
+vqa_rad_images/train_1222.jpg,Is the skull fractured?,No,train
+vqa_rad_images/train_1223.jpg,Is there a skull fracture?,No,train
+vqa_rad_images/train_1224.jpg,What is better identified on a PA CXR vs a lateral CXR?,Right vs left sided pathology,train
+vqa_rad_images/test_1225.jpg,If the mass compressed the left renal vein in a male	what else might you expect to see?,Varicocele,test
+vqa_rad_images/train_1226.jpg,Does this image show a pneumothorax?,No,train
+vqa_rad_images/train_1227.jpg,Is there a pneumothorax present?,No,train
+vqa_rad_images/train_1228.jpg,Are the clavicles fractured?,No,train
+vqa_rad_images/train_1229.jpg,Is a clavicular fracture present?,No,train
+vqa_rad_images/test_1230.jpg,Is the liver lacerated?,No,test
+vqa_rad_images/train_1231.jpg,Is there damage to the liver?,No,train
+vqa_rad_images/train_1232.jpg,What does the small white lesions in the aorta mean,Calcification,train
+vqa_rad_images/train_1233.jpg,What do the hyperdensities in the aorta suggest?,Calcification,train
+vqa_rad_images/train_1234.jpg,Is a pleural effusion present?,No,train
+vqa_rad_images/test_1235.jpg,Is there a pleural effusion?,No,test
+vqa_rad_images/train_1236.jpg,Are the hemidiaphragms flattened?,No,train
+vqa_rad_images/train_1237.jpg,Is the diaphragm flat on either side?,No,train
+vqa_rad_images/train_1238.jpg,Is this in the coronal plane?,No,train
+vqa_rad_images/train_1239.jpg,Is there lymphadenopathy?,No,train
+vqa_rad_images/test_1240.jpg,Is lymphadenopathy present?,No,test
+vqa_rad_images/train_1241.jpg,Are the ventricles unaltered?,No,train
+vqa_rad_images/train_1242.jpg,Are the ventricles normal?,No,train
+vqa_rad_images/train_1243.jpg,Is there any abnormality in this image?,Yes,train
+vqa_rad_images/train_1244.jpg,Are there lesions in this image?,Yes,train
+vqa_rad_images/test_1245.jpg,What is the shape of the mass?,Elliptical,test
+vqa_rad_images/train_1246.jpg,What is the form of the mass?,Elliptical,train
+vqa_rad_images/train_1247.jpg,Is this an MRI?,No,train
+vqa_rad_images/train_1248.jpg,Describe the borders of the lesion.,Smooth,train
+vqa_rad_images/train_1249.jpg,How are the borders of the lesion?,Smooth,train
+vqa_rad_images/test_1250.jpg,What is the location of the mass?,Left temporal horn,test
+vqa_rad_images/train_1251.jpg,Where is the mass?,Left temporal horn,train
+vqa_rad_images/train_1252.jpg,Is the mass heterogenous?,Yes,train
+vqa_rad_images/train_1253.jpg,Is the mass varied?,Yes,train
+vqa_rad_images/train_1254.jpg,Is there mass effect seen on this image?,Yes,train
+vqa_rad_images/test_1255.jpg,Is there bulging of structures in this image?,Yes,test
+vqa_rad_images/train_1256.jpg,Are there clearly defined cardiac borders in this image?,Yes,train
+vqa_rad_images/train_1257.jpg,Can you name the organ captured by this image?,Brain,train
+vqa_rad_images/train_1258.jpg,How would you describe the lesion?,Ring-enhancing,train
+vqa_rad_images/train_1259.jpg,What is this type of lesion called?,Ring-enhancing,train
+vqa_rad_images/test_1260.jpg,What is the location of the abnormality?,Right lung,test
+vqa_rad_images/train_1261.jpg,Where is the abnormality?,Right lung,train
+vqa_rad_images/train_1262.jpg,What is the location of the abnormality?,Right side of the trachea,train
+vqa_rad_images/train_1263.jpg,Where is the abnormality?,Right side of the trachea,train
+vqa_rad_images/train_1264.jpg,Which plane is this image in?,Axial,train
+vqa_rad_images/test_1265.jpg,The bottom of the image indicates what area of the brain?,Posterior brain,test
+vqa_rad_images/train_1266.jpg,Is there edema present near the lesion?,Yes,train
+vqa_rad_images/train_1267.jpg,Is there fluid accumulation near the lesion?,Yes,train
+vqa_rad_images/train_1268.jpg,Are there abnormal findings?,Yes,train
+vqa_rad_images/train_1269.jpg,Is anything irregular in this image?,Yes,train
+vqa_rad_images/test_1270.jpg,What injury does this brain image suggest?,Hypoxic ischemic injury,test
+vqa_rad_images/train_1271.jpg,What is evinced by this brain image?,Loss of normal gray-white matter junction,train
+vqa_rad_images/train_1272.jpg,Is this an image of normal physiology?,No,train
+vqa_rad_images/train_1273.jpg,Is this patient healthy?,No,train
+vqa_rad_images/train_1274.jpg,Name one organ that is captured by this image.,Intestines,train
+vqa_rad_images/test_1275.jpg,What is the location of the lesion?,Abdomen and pelvis,test
+vqa_rad_images/train_1276.jpg,Where is the lesion?,Abdomen and pelvis,train
+vqa_rad_images/train_1277.jpg,What is wrong with the ventricles?,Lateral and third ventricular hydrocephalus,train
+vqa_rad_images/train_1278.jpg,What ventricular abnormalities are seen?,Lateral and third ventricular hydrocephalus,train
+vqa_rad_images/train_1279.jpg,Is there a localized mass?,No,train
+vqa_rad_images/test_1280.jpg,Is there a focal mass present?,No,test
+vqa_rad_images/train_1281.jpg,Are the airway walls thickened in the bases?,Yes,train
+vqa_rad_images/train_1282.jpg,Is there increased airway wall thickening of the bilateral bases?,Yes,train
+vqa_rad_images/train_1283.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_1284.jpg,Is there cardiomegaly?,No,train
+vqa_rad_images/test_1285.jpg,Are there abnormalities seen in the lungs?,Yes,test
+vqa_rad_images/train_1286.jpg,How would you describe the location of the lesion?,Retrocardiac,train
+vqa_rad_images/train_1287.jpg,Where is the lesion located?,Retrocardiac,train
+vqa_rad_images/train_1288.jpg,Where is the nodule?,Below the 7th rib in the right lung.,train
+vqa_rad_images/train_1289.jpg,What is the abnormality?,Single lung nodule,train
+vqa_rad_images/test_1290.jpg,Are there abnormalities?,Yes,test
+vqa_rad_images/train_1291.jpg,Is anything wrong in this image?,Yes,train
+vqa_rad_images/train_1292.jpg,Is anything wrong in the image?,Yes,train
+vqa_rad_images/train_1293.jpg,Is there an abnormality?,Yes,train
+vqa_rad_images/train_1294.jpg,Are there other abnormalities besides the mass in the temporal horn?,Yes,train
+vqa_rad_images/test_1295.jpg,"Besides the mass in the temporal horn, are there other enhancements in the image?",Yes,test
+vqa_rad_images/train_1296.jpg,How was this image taken?,Mri,train
+vqa_rad_images/train_1297.jpg,Is there air trapped in the body?,No,train
+vqa_rad_images/train_1298.jpg,Is there free air present?,No,train
+vqa_rad_images/train_1299.jpg,What is the condition of the patient,Blind loop syndrome,train
+vqa_rad_images/test_1300.jpg,What abnormality is seen?,Blind-ending loop of bowel arising from the cecum,test
+vqa_rad_images/train_1301.jpg,Are there pulmonary findings?,No,train
+vqa_rad_images/train_1302.jpg,Is there any abnormality in the lungs?,No,train
+vqa_rad_images/train_1303.jpg,What is the location of the mass?,Pineal region,train
+vqa_rad_images/train_1304.jpg,Where is the mass?,Pineal region,train
+vqa_rad_images/test_1305.jpg,Is this image in the transverse plane?,Yes,test
+vqa_rad_images/train_1306.jpg,Are there any pulmonary findings?,No,train
+vqa_rad_images/train_1307.jpg,Are the lungs affected?,No,train
+vqa_rad_images/train_1308.jpg,In which lobe are the lesions?,Bilateral frontal lobes,train
+vqa_rad_images/train_1309.jpg,Where are the lesions?,Bilateral frontal lobes,train
+vqa_rad_images/test_1310.jpg,What type of image is this?,Mri-dwi,test
+vqa_rad_images/train_1311.jpg,Is the gyral enhancement?,Yes,train
+vqa_rad_images/train_1312.jpg,What is the location of the abnormality?,Right colon,train
+vqa_rad_images/train_1313.jpg,Where is the abnormal finding?,Right colon,train
+vqa_rad_images/train_1314.jpg,What plane is seen?,Pa,train
+vqa_rad_images/test_1315.jpg,How would you describe the mass?,Isointense,test
+vqa_rad_images/train_1316.jpg,What are the characteristics of the mass?,Isointense,train
+vqa_rad_images/train_1317.jpg,Which plane is this image taken in?,Pa,train
+vqa_rad_images/train_1318.jpg,Is the mass hyperintense or hypointense?,Hyperintense,train
+vqa_rad_images/train_1319.jpg,What is the radiological description of the mass?,Hyperintense,train
+vqa_rad_images/test_1320.jpg,What allows for the bright areas seen in this image?,Iv contrast,test
+vqa_rad_images/train_1321.jpg,Is this an MRI?,No,train
+vqa_rad_images/train_1322.jpg,Is the mass heterogenous?,Yes,train
+vqa_rad_images/train_1323.jpg,Is the mass heterogenous in consistency?,Yes,train
+vqa_rad_images/train_1324.jpg,Are there abnormal findings?,Yes,train
+vqa_rad_images/test_1325.jpg,Is anything not normal in the image?,Yes,test
+vqa_rad_images/train_1326.jpg,Are there abnormalities with in the contrast between white and grey matter?,Yes,train
+vqa_rad_images/train_1327.jpg,Is the gray-white matter junction altered?,Yes,train
+vqa_rad_images/train_1328.jpg,Is there evidence of inflammation?,Yes,train
+vqa_rad_images/train_1329.jpg,Is any structure inflamed?,Yes,train
+vqa_rad_images/test_1330.jpg,What is the condition?,Diverticulitis,test
+vqa_rad_images/train_1331.jpg,What is the pathology?,Diverticulitis,train
+vqa_rad_images/train_1332.jpg,Is the image in the axial plane?,Yes,train
+vqa_rad_images/train_1333.jpg,How can the distribution in this image be described?,Micronodular,train
+vqa_rad_images/train_1334.jpg,What type of distributions is seen on this image?,Micronodular,train
+vqa_rad_images/test_1335.jpg,What is the location of the mass?,Left rectus abdominus,test
+vqa_rad_images/train_1336.jpg,Where is the mass?,Left rectus abdominus,train
+vqa_rad_images/train_1337.jpg,Is this a T1 weighted image?,No,train
+vqa_rad_images/train_1338.jpg,Is the right renal vein visualized?,No,train
+vqa_rad_images/train_1339.jpg,Is it possible to identify the right renal vein?,No,train
+vqa_rad_images/test_1340.jpg,Are the kidneys visible in this image?,Yes,test
+vqa_rad_images/train_1341.jpg,Is air visible in the bowels?,Yes,train
+vqa_rad_images/train_1342.jpg,Is there air in the bowel?,Yes,train
+vqa_rad_images/train_1343.jpg,What do the two bright dots represent?,Nipple location,train
+vqa_rad_images/train_1344.jpg,What are the two hyperlucent inferior dots?,Nipple location,train
+vqa_rad_images/test_1345.jpg,In what plane was this image taken?,Axial,test
+vqa_rad_images/train_1346.jpg,What are the locations of the hyperintensities?,Bilateral frontal lobes and body of corpus callosum,train
+vqa_rad_images/train_1347.jpg,Where are the hyperintensities located?,Bilateral frontal lobes and body of corpus callosum,train
+vqa_rad_images/train_1348.jpg,Are the kidneys visualized?,Yes,train
+vqa_rad_images/train_1349.jpg,Can you see the kidneys,Yes,train
+vqa_rad_images/test_1350.jpg,Is this a PA or AP film?,Pa,test
+vqa_rad_images/train_1351.jpg,What laterality is this film?,Pa,train
+vqa_rad_images/train_1352.jpg,What artery is the embolus from?,Distal basilar artery,train
+vqa_rad_images/train_1353.jpg,Where is the embolus located?,Distal basilar artery,train
+vqa_rad_images/train_1354.jpg,Is the heart enlarged?,Yes,train
+vqa_rad_images/test_1355.jpg,Is cardiomegaly present?,Yes,test
+vqa_rad_images/train_1356.jpg,The mass is located in what region?,Suprasellar,train
+vqa_rad_images/train_1357.jpg,Where is the mass located?,Suprasellar,train
+vqa_rad_images/train_1358.jpg,What are the bright specks in the gallbladder,Gallstones,train
+vqa_rad_images/train_1359.jpg,Are gallstones identifiable?,Yes,train
+vqa_rad_images/test_1360.jpg,The imaging modality is...?,Mri/flair,test
+vqa_rad_images/train_1361.jpg,What is the image modality?,Mri/flair,train
+vqa_rad_images/train_1362.jpg,Is there fluid in the lungs?,No,train
+vqa_rad_images/train_1363.jpg,Is a pleural effusion present?,No,train
+vqa_rad_images/train_1364.jpg,Is this an axial cut?,Yes,train
+vqa_rad_images/test_1365.jpg,Is the trachea deviated?,Yes,test
+vqa_rad_images/train_1366.jpg,Is tracheal deviation present?,Yes,train
+vqa_rad_images/train_1367.jpg,What image modality is this?,Ct,train
+vqa_rad_images/train_1368.jpg,What imaging modality was used,Ct,train
+vqa_rad_images/train_1369.jpg,Is air present in the bowels?,Yes,train
+vqa_rad_images/test_1370.jpg,Is there bowel gas?,Yes,test
+vqa_rad_images/train_1371.jpg,Are patchy infiltrates depicted?,Yes,train
+vqa_rad_images/train_1372.jpg,Are there patchy infiltrates present?,Yes,train
+vqa_rad_images/train_1373.jpg,What two tributaries of blood vessels are impacted?,Left aca and mca,train
+vqa_rad_images/train_1374.jpg,Which blood vessels are affected?,Left aca and mca,train
+vqa_rad_images/test_1375.jpg,Are the margins of the cardiac silhouette normal?,No,test
+vqa_rad_images/train_1376.jpg,Is the heart border normal?,No,train
+vqa_rad_images/train_1377.jpg,Is this an axial plane,Yes,train
+vqa_rad_images/train_1378.jpg,Is there intrahepatic ductal dilatation?,Yes,train
+vqa_rad_images/train_1379.jpg,Is intrahepatic ductal dilatation present?,Yes,train
+vqa_rad_images/test_1380.jpg,What imaging modality was used?,X-ray,test
+vqa_rad_images/train_1381.jpg,What type of image is this?,X-ray,train
+vqa_rad_images/train_1382.jpg,Are air fluid levels depicted in this image?,Yes,train
+vqa_rad_images/train_1383.jpg,Is there an air fluid level present?,Yes,train
+vqa_rad_images/train_1384.jpg,What organ is affected by pathology in this image?,Brain,train
+vqa_rad_images/test_1385.jpg,What structures are involved?,"Caudate, putamen, left parietal",test
+vqa_rad_images/train_1386.jpg,Where is the pathology located?,Anterior cerebrum,train
+vqa_rad_images/train_1387.jpg,Which region of the brain is impacted?,Anterior surface,train
+vqa_rad_images/train_1388.jpg,Is there air in the bowel?,Yes,train
+vqa_rad_images/train_1389.jpg,Is air present in the bowel?,Yes,train
+vqa_rad_images/test_1390.jpg,What is behind the liver?,Ascites,test
+vqa_rad_images/train_1391.jpg,What finding is associated with liver?,Ascites,train
+vqa_rad_images/train_1392.jpg,What type of image is this?,Mri-flair,train
+vqa_rad_images/train_1393.jpg,what imaging modality was used,Mri-flair,train
+vqa_rad_images/train_1394.jpg,Is there evidence of a pneumoperitoneum?,No,train
+vqa_rad_images/test_1395.jpg,Is there free air underneath the diaphragm?,No,test
+vqa_rad_images/train_1396.jpg,What imaging plane is depicted here?,Axial,train
+vqa_rad_images/train_1397.jpg,What is the plane?,Axial,train
+vqa_rad_images/train_1398.jpg,Is cardiomegaly shown?,Yes,train
+vqa_rad_images/train_1399.jpg,Is the heart enlarged?,Yes,train
+vqa_rad_images/test_1400.jpg,What is the location of the mass?,Right kidney,test
+vqa_rad_images/train_1401.jpg,Where is the mass located?,Right kidney,train
+vqa_rad_images/train_1402.jpg,How was this image taken?,With contrast,train
+vqa_rad_images/train_1403.jpg,What do the hyperintensities likely represent?,Hemorrhage,train
+vqa_rad_images/train_1404.jpg,What are the hyperintensities signaling?,Hemorrhage,train
+vqa_rad_images/test_1405.jpg,Can you see kidneys in this image,Yes,test
+vqa_rad_images/train_1406.jpg,What organ system is shown?,Brain,train
+vqa_rad_images/train_1407.jpg,What structure is depicted?,Brain,train
+vqa_rad_images/train_1408.jpg,What pathology does the image represent,Kidney cyst,train
+vqa_rad_images/train_1409.jpg,What is the mass most likely?,Kidney cyst,train
+vqa_rad_images/test_1410.jpg,How was this image taken?,With contrast,test
+vqa_rad_images/train_1411.jpg,Is there contrast in this image,Yes,train
+vqa_rad_images/train_1412.jpg,Is pericholecystic inflammation present?,Yes,train
+vqa_rad_images/train_1413.jpg,What is the lighter substance around the gallbladder,Pericholecystic fluid,train
+vqa_rad_images/train_1414.jpg,What type of imaging was used?,Mr - t2 weighted,train
+vqa_rad_images/test_1415.jpg,Which image modality is this?,Mr - t2 weighted,test
+vqa_rad_images/train_1416.jpg,What is the plane?,Axial,train
+vqa_rad_images/train_1417.jpg,What plane was used?,Axial,train
+vqa_rad_images/train_1418.jpg,Does this image use contrast or not?,Contrast,train
+vqa_rad_images/train_1419.jpg,Does this CT have contrast or no contrast?,Contrast,train
+vqa_rad_images/test_1420.jpg,What is wrong with the pancreas?,Fatty infiltration,test
+vqa_rad_images/train_1421.jpg,What pathology does the pancreas deominstrate?,Fatty infiltration,train
+vqa_rad_images/train_1422.jpg,Is the liver cirrhotic?,Yes,train
+vqa_rad_images/train_1423.jpg,What organ exhibits pathology,Jejunum,train
+vqa_rad_images/train_1424.jpg,Which part of the bowel is involved by the mass?,Jejunum,train
+vqa_rad_images/test_1425.jpg,What plane are we in?,Axial,test
+vqa_rad_images/train_1426.jpg,What is the modality used?,Mr - adc map,train
+vqa_rad_images/train_1427.jpg,What imaging method was used?,Mr - adc map,train
+vqa_rad_images/train_1428.jpg,Are the borders of the mass well-defined ?,No,train
+vqa_rad_images/train_1429.jpg,Are the borders of the mass well-defined and is the interior of the mass homogenous?,No,train
+vqa_rad_images/test_1430.jpg,is the interior of the mass homogenous?,No,test
+vqa_rad_images/train_1431.jpg,Is the mass well circumscribed?,No,train
+vqa_rad_images/train_1432.jpg,Is the mass homogenous?,No,train
+vqa_rad_images/train_1433.jpg,Is the mass well circumscribed and homogenous?,No,train
+vqa_rad_images/train_1434.jpg,What is at the base of the right lung?,Nodules,train
+vqa_rad_images/test_1435.jpg,What pathology is shown at the lung bases?,Nodules,test
+vqa_rad_images/train_1436.jpg,How was the image taken?,Axial,train
+vqa_rad_images/train_1437.jpg,What plane was used in this image?,Axial,train
+vqa_rad_images/train_1438.jpg,Is this a PA film?,Yes,train
+vqa_rad_images/train_1439.jpg,What image modality is this?,X-ray,train
+vqa_rad_images/test_1440.jpg,Is this an axial plane?,Yes,test
+vqa_rad_images/train_1441.jpg,Is this a CT image?,Yes,train
+vqa_rad_images/train_1442.jpg,The abscess is located in what structure?,Descending colon,train
+vqa_rad_images/train_1443.jpg,Where is the abscess located?,Descending colon,train
+vqa_rad_images/train_1444.jpg,Where are the hyperlucencies located?,"Thalami, left occipital lobe, brainstem and left cerebellum",train
+vqa_rad_images/test_1445.jpg,Which areas are lighting up?,"Thalami, left occipital lobe, brainstem and left cerebellum",test
+vqa_rad_images/train_1446.jpg,Are there multiple septations within the cyst?,Yes,train
+vqa_rad_images/train_1447.jpg,Is the cyst complex?,Yes,train
+vqa_rad_images/train_1448.jpg,What organ is involved?,Pancreas,train
+vqa_rad_images/train_1449.jpg,Which organ is affected?,Pancreas,train
+vqa_rad_images/test_1450.jpg,Where are the kidneys located?,Adjacent to vertebrae,test
+vqa_rad_images/train_1451.jpg,Is there contrast in this image?,Yes,train
+vqa_rad_images/train_1452.jpg,Is there evidence of mesenteric lymphadenopathy?,Yes,train
+vqa_rad_images/train_1453.jpg,Is mesenteric lymphadenopathy present?,Yes,train
+vqa_rad_images/train_1454.jpg,What imaging modality was used?,Mr - flair,train
+vqa_rad_images/test_1455.jpg,What type of image modality is this?,Mr - flair,test
+vqa_rad_images/train_1456.jpg,Is the right conal fascia inflammed?,Yes,train
+vqa_rad_images/train_1457.jpg,Is inflammation present at the right conal fascia?,Yes,train
+vqa_rad_images/train_1458.jpg,What organ is enlarged?,Spleen,train
+vqa_rad_images/train_1459.jpg,Which organ is abnormally large?,Spleen,train
+vqa_rad_images/test_1460.jpg,What does the enhancing periphery of the mass represent?,Calcification,test
+vqa_rad_images/train_1461.jpg,What is the outer rim of the mass?,Calcification,train
+vqa_rad_images/train_1462.jpg,"What are the two humps"" at the base on the image signifying?""",Diaphragm,train
+vqa_rad_images/train_1463.jpg,Are liver findings normal?,Yes,train
+vqa_rad_images/train_1464.jpg,Does the liver look normal?,Yes,train
+vqa_rad_images/test_1465.jpg,Blunting of the costophrenic angles indicate what condition?,Pleural effusion,test
+vqa_rad_images/train_1466.jpg,What does the blunting of the costophrenic angles indicate?,Pleural effusion,train
+vqa_rad_images/train_1467.jpg,What are the two bright images on either side,Hip bones,train
+vqa_rad_images/train_1468.jpg,Is there air outside the bowel walls?,No,train
+vqa_rad_images/train_1469.jpg,Is pneumoperitoneum evident?,No,train
+vqa_rad_images/test_1470.jpg,Is there hilar adenopathy?,Yes,test
+vqa_rad_images/train_1471.jpg,Is the ET tube properly placed?,Yes,train
+vqa_rad_images/train_1472.jpg,Is there perinephric fat stranding?,Yes,train
+vqa_rad_images/train_1473.jpg,Which plane is the image in?,Axial,train
+vqa_rad_images/train_1474.jpg,What organ system is visualized?,Chest,train
+vqa_rad_images/test_1475.jpg,Is this a singular or multilobulated lesion?,Multilobulated,test
+vqa_rad_images/train_1476.jpg,Is there cardiomegaly?,Yes,train
+vqa_rad_images/train_1477.jpg,Is the air under the diaphragm pathologic?,No,train
+vqa_rad_images/train_1478.jpg,Is there free air under the diaphragm?,No,train
+vqa_rad_images/train_1479.jpg,Are the sulci visible in this image?,No,train
+vqa_rad_images/test_1480.jpg,What imaging modality was used?,Ct,test
+vqa_rad_images/train_1481.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/train_1482.jpg,Are there any fractures in this image?,No,train
+vqa_rad_images/train_1483.jpg,Was the patient given IV contrast?,Yes,train
+vqa_rad_images/train_1484.jpg,Is there contrast in the patient's vasculature?,Yes,train
+vqa_rad_images/test_1485.jpg,Is there pleural thickening in the R lung?,Yes,test
+vqa_rad_images/train_1486.jpg,Is there biliary duct dilation?,Yes,train
+vqa_rad_images/train_1487.jpg,Is IV contrast used?,Yes,train
+vqa_rad_images/train_1488.jpg,Which ventricle is the mass located in?,4th ventricle,train
+vqa_rad_images/train_1489.jpg,Is this process bilateral?,Yes,train
+vqa_rad_images/test_1490.jpg,Is the sigmoid colon visualized at this axial section?,Yes,test
+vqa_rad_images/train_1491.jpg,Is there a pneumothorax?,Yes,train
+vqa_rad_images/train_1492.jpg,Is the abnormality hyper intense?,Yes,train
+vqa_rad_images/train_1493.jpg,Is there ring-enhancement?,Yes,train
+vqa_rad_images/train_1494.jpg,Is there air in the lesion?,No,train
+vqa_rad_images/test_1495.jpg,What part of the posterior brain contains the lesions?,Temporal and lateral occipital lobes,test
+vqa_rad_images/train_1496.jpg,Which lung are the nodules located in?,Bilateral,train
+vqa_rad_images/train_1497.jpg,Is this a normal liver?,No,train
+vqa_rad_images/train_1498.jpg,Is there contrast used?,Yes,train
+vqa_rad_images/train_1499.jpg,Is there contrast in the patient's arteries and veins?,Yes,train
+vqa_rad_images/test_1500.jpg,What is the signal intensity of the lesion?,Mixed intensity,test
+vqa_rad_images/train_1501.jpg,Is there a shift of midline structures?,No,train
+vqa_rad_images/train_1502.jpg,Is the lesion hyperdense?,No,train
+vqa_rad_images/train_1503.jpg,In what lobe of the brain is the lesion located?,Right temporal lobe,train
+vqa_rad_images/train_1504.jpg,Is the air under the diaphragm pathologic?,No,train
+vqa_rad_images/test_1505.jpg,Is there free air under the diaphragm?,No,test
+vqa_rad_images/train_1506.jpg,Are the cerebellar infarcts hyper attenuated?,Yes,train
+vqa_rad_images/train_1507.jpg,Is this patient intubated?,No,train
+vqa_rad_images/train_1508.jpg,Where is the spleen located?,On the left,train
+vqa_rad_images/train_1509.jpg,Is the spleen present?,Yes,train
+vqa_rad_images/test_1510.jpg,What modality is used to take this image?,Xr,test
+vqa_rad_images/train_1511.jpg,How many gallstones are identified?,4,train
+vqa_rad_images/train_1512.jpg,What would be the most probably diagnosis for this patient?,Acute stroke,train
+vqa_rad_images/train_1513.jpg,Why is the left hemithorax more lucent?,Decreased muscle bulk,train
+vqa_rad_images/train_1514.jpg,How big is the mass?,6.5 x 6.2 x 8.8cm,train
+vqa_rad_images/test_1515.jpg,Is there a rib fracture?,No,test
+vqa_rad_images/train_1516.jpg,Are there decreased lung markings in the right upper lung field?,Yes,train
+vqa_rad_images/train_1517.jpg,Is there an brain bleed?,No,train
+vqa_rad_images/train_1518.jpg,What is the term for the sign in this image?,Right vertebral artery sign,train
+vqa_rad_images/train_1519.jpg,Is the aorta size abnormal?,No,train
+vqa_rad_images/test_1520.jpg,Is the aorta dilated?,No,test
+vqa_rad_images/train_1521.jpg,Are there increased interstitial markings?,Yes,train
+vqa_rad_images/train_1522.jpg,Is the mass in the left or right side?,Left,train
+vqa_rad_images/train_1523.jpg,Which lung lobe has the least opacities?,Upper left,train
+vqa_rad_images/train_1524.jpg,Is the corpus callosum involved?,Yes,train
+vqa_rad_images/test_1525.jpg,Which side is the diaphragm more depressed?,Left,test
+vqa_rad_images/train_1526.jpg,Term for the enhancement of the luminal surface seen in the image?,Mucosal hyperemia,train
+vqa_rad_images/train_1527.jpg,Is there pneumoperitoneum?,No,train
+vqa_rad_images/train_1528.jpg,Is there contrast in the patient's small bowel?,Yes,train
+vqa_rad_images/train_1529.jpg,How large is the mass?,5cm,train
+vqa_rad_images/test_1530.jpg,Is there grey-white matter differentiation?,Yes,test
+vqa_rad_images/train_1531.jpg,The hyperattenuating ovoid mass is lateral to what structure?,Ascending colon,train
+vqa_rad_images/train_1532.jpg,Is there any lesion in the ventricles?,Yes,train
+vqa_rad_images/train_1533.jpg,What do the two small hyperintensities indicate?,Yes,train
+vqa_rad_images/train_1534.jpg,Is the abdominal aorta within normal size limits?,Yes,train
+vqa_rad_images/test_1535.jpg,Is the lesion on the right or left side of the brain?,Right,test
+vqa_rad_images/train_1536.jpg,Is there cardiac enlargement?,Yes,train
+vqa_rad_images/train_1537.jpg,Is there bilateral hilar enlargement?,Yes,train
+vqa_rad_images/train_1538.jpg,Are the orbits in view of this image?,Yes,train
+vqa_rad_images/train_1539.jpg,Where is the abnormality located?,R hemidiaphragm,train
+vqa_rad_images/test_1540.jpg,Is there ectatic or aneurysmal enlargement of the abdominal aorta?,No,test
+vqa_rad_images/train_1541.jpg,Are the kidneys hyper attenuated?,Yes,train
+vqa_rad_images/train_1542.jpg,Is there a fracture in the vertebrae seen?,No,train
+vqa_rad_images/train_1543.jpg,Is the aorta visualized?,Yes,train
+vqa_rad_images/train_1544.jpg,Can the patient's encephalon be seen in this image?,No,train
+vqa_rad_images/test_1545.jpg,What is the size of the lesion,Almost entire right side,test
+vqa_rad_images/train_1546.jpg,What part of the body does this radiograph show?,Chest,train
+vqa_rad_images/train_1547.jpg,Are the clavicles fractured?,No,train
+vqa_rad_images/train_1548.jpg,Is this an abnormal film?,Yes,train
+vqa_rad_images/train_1549.jpg,Is there a cavitary lesion?,Yes,train
+vqa_rad_images/test_1550.jpg,The increased signal is a result of what material?,Fluid,test
+vqa_rad_images/train_1551.jpg,Which kidney has fluid around it?,Right,train
+vqa_rad_images/train_1552.jpg,What does the abnormality in this image represent?,Infarct,train
+vqa_rad_images/train_1553.jpg,Is there a pneumothorax present?,No,train
+vqa_rad_images/train_1554.jpg,Is the contrast in the bowels or the vasculature?,In the vasculature,train
+vqa_rad_images/test_1555.jpg,Is pneumo intestinalis present?,Yes,test
+vqa_rad_images/train_1556.jpg,Is the heart enlarged?,Yes,train
+vqa_rad_images/train_1557.jpg,What structures is identified in the middle of this image?,Pons,train
+vqa_rad_images/train_1558.jpg,Is there bleeding in the brain?,No,train
+vqa_rad_images/train_1559.jpg,Is there evidence of a pleural effusion?,No,train
+vqa_rad_images/test_1560.jpg,What type of image modality is used?,Mri,test
+vqa_rad_images/train_1561.jpg,Is this image abnormal?,Yes,train
+vqa_rad_images/train_1562.jpg,Is there restricted diffusion?,No,train
+vqa_rad_images/train_1563.jpg,Were both sides affected?,Yes,train
+vqa_rad_images/train_1564.jpg,Is there an acute bleed present?,Necrotic tissue,train
+vqa_rad_images/test_1565.jpg,What is on the anterior wall of the right chest?,Mediport,test
+vqa_rad_images/train_1566.jpg,What type of imaging is this?,Xray,train
+vqa_rad_images/train_1567.jpg,Are the lateral ventricles viewed in this section?,Yes,train
+vqa_rad_images/train_1568.jpg,How many kidneys are visualizable in this image?,2,train
+vqa_rad_images/train_1569.jpg,Is the trachea midline?,Midline,train
+vqa_rad_images/test_1570.jpg,Is there evidence of free peritoneal fluid?,No,test
+vqa_rad_images/train_1571.jpg,Is the liver abnormal?,No,train
+vqa_rad_images/train_1572.jpg,Is the cerebellum seen on this axial section?,No,train
+vqa_rad_images/train_1573.jpg,What do the masses contain?,Fat,train
+vqa_rad_images/train_1574.jpg,Is there bone in the top of the image?,No,train
+vqa_rad_images/test_1575.jpg,What organ is superimposed on the lung fields?,Breasts,test
+vqa_rad_images/train_1576.jpg,Is the image normal?,No,train
+vqa_rad_images/train_1577.jpg,Is the left renal cyst uniform?,Yes,train
+vqa_rad_images/train_1578.jpg,Which side is the abnormality on?,Right,train
+vqa_rad_images/train_1579.jpg,Is there blurring of the grey-white matter junction?,No,train
+vqa_rad_images/test_1580.jpg,Is there a calcification on the upper left lobe?,No,test
+vqa_rad_images/train_1581.jpg,Is this image abnormal?,Yes,train
+vqa_rad_images/train_1582.jpg,Which lung has diffuse opacification?,Right,train
+vqa_rad_images/train_1583.jpg,Is there evidence of pneumoperitoneum?,No,train
+vqa_rad_images/train_1584.jpg,Is there hydronephrosis in the patient's kidneys?,No,train
+vqa_rad_images/test_1585.jpg,What modality is used in this image?,Ct,test
+vqa_rad_images/train_1586.jpg,Is this image abnormal?,Yes,train
+vqa_rad_images/train_1587.jpg,What does the abnormal contour of the left hilum suggest in terms of pathology?,Double arch,train
+vqa_rad_images/train_1588.jpg,Are the kidney present?,Yes,train
+vqa_rad_images/train_1589.jpg,Are the clavicles broken?,No,train
+vqa_rad_images/test_1590.jpg,The cystic findings in the bilateral apices are consistent with what pathology?,Emphysema,test
+vqa_rad_images/train_1591.jpg,Is there an air-fluid level?,No,train
+vqa_rad_images/train_1592.jpg,IS there anything wrong with the lungs?,No,train
+vqa_rad_images/train_1593.jpg,Is there a chest tube placed?,No,train
+vqa_rad_images/train_1594.jpg,How would you describe the sulci in this image?,Reduced sulci,train
+vqa_rad_images/test_1595.jpg,Is this picture abnormal?,Yes,test
+vqa_rad_images/train_1596.jpg,What does the black area signify?,Black,train
+vqa_rad_images/train_1597.jpg,What side of the brain is the lesion on?,Right,train
+vqa_rad_images/train_1598.jpg,Is this image abnormal?,Yes,train
+vqa_rad_images/train_1599.jpg,Are the ventricles smaller than normal?,Yes,train
+vqa_rad_images/test_1600.jpg,Is there evidence of pneumoperitoneum?,Yes,test
+vqa_rad_images/train_1601.jpg,Was contrast used?,Yes,train
+vqa_rad_images/train_1602.jpg,Is the mass heterogeneous or homogeneous in appearance?,Heterogeneous,train
+vqa_rad_images/train_1603.jpg,Is there a fracture of the skull?,No,train
+vqa_rad_images/train_1604.jpg,What is the gender of this patient?,Man,train
+vqa_rad_images/test_1605.jpg,Is this a contrast-enhanced CT?,Yes,test
+vqa_rad_images/train_1606.jpg,Are nodules present in both lungs?,Yes,train
+vqa_rad_images/train_1607.jpg,Is the heart greater than 50% of the chest diameter,Yes,train
+vqa_rad_images/train_1608.jpg,Is this image normal?,No,train
+vqa_rad_images/train_1609.jpg,Where is the location of the mass?,Anterior mediastinum,train
+vqa_rad_images/test_1610.jpg,Are the structures in the pancreas cystic or solid?,Cystic,test
+vqa_rad_images/train_1611.jpg,How many ring enhancing lesions can be found in this image?,One,train
+vqa_rad_images/train_1612.jpg,Is there consolidation in the lungs?,No,train
+vqa_rad_images/train_1613.jpg,Which orientation is the image acquired?,Pa,train
+vqa_rad_images/train_1614.jpg,Is the gallbladder wall thickened?,Yes,train
+vqa_rad_images/test_1615.jpg,Is there an air-fluid level?,No,test
+vqa_rad_images/train_1616.jpg,Is the finding normal?,No,train
+vqa_rad_images/train_1617.jpg,What imaging modality is used?,Xray,train
+vqa_rad_images/train_1618.jpg,Is there free air in the abdomen?,No,train
+vqa_rad_images/train_1619.jpg,Is the liver normal?,Yes,train
+vqa_rad_images/test_1620.jpg,Is there mass effect?,Yes,test
+vqa_rad_images/train_1621.jpg,Is there a nodule in the left lung?,No,train
+vqa_rad_images/train_1622.jpg,What is the hyperdensity in the image?,Infarct,train
+vqa_rad_images/train_1623.jpg,Is there contrast in the vasculature?,No,train
+vqa_rad_images/train_1624.jpg,Was this patient given IV contrast?,Yes,train
+vqa_rad_images/test_1625.jpg,How large is the mass?,5mm,test
+vqa_rad_images/train_1626.jpg,Are any intestinal abnormalities present?,No,train
+vqa_rad_images/train_1627.jpg,Is there a pneumothorax present?,Yes,train
+vqa_rad_images/train_1628.jpg,Are there EKG leads on this patient?,Yes,train
+vqa_rad_images/train_1629.jpg,Is the stomach visualized here?,No,train
+vqa_rad_images/test_1630.jpg,Is the lesion uniform in density?,No,test
+vqa_rad_images/train_1631.jpg,Is this a normal image?,No,train
+vqa_rad_images/train_1632.jpg,Are the nodules well circumscribed?,Yes,train
+vqa_rad_images/train_1633.jpg,Is this a normal image?,No,train
+vqa_rad_images/train_1634.jpg,Is the appendix enlarged?,Yes,train
+vqa_rad_images/test_1635.jpg,What image plane is this?,Axial,test
+vqa_rad_images/train_1636.jpg,Are the ribs broken?,No,train
+vqa_rad_images/train_1637.jpg,What modality was used?,Plain film,train
+vqa_rad_images/train_1638.jpg,Is there adequate inspiration?,Yes,train
+vqa_rad_images/train_1639.jpg,Which side was affected?,Left,train
+vqa_rad_images/test_1640.jpg,Are there rib fractures present?,No,test
+vqa_rad_images/train_1641.jpg,Is there air present under the diaphragm?,No,train
+vqa_rad_images/train_1642.jpg,In what lobes are the lesions located?,Bilateral parietal lobes,train
+vqa_rad_images/train_1643.jpg,Is this image normal or abnormal?,Abnormal,train
+vqa_rad_images/train_1644.jpg,Is there an NG tube present?,Yes,train
+vqa_rad_images/test_1645.jpg,Is there a blood clot?,Yes,test
+vqa_rad_images/train_1646.jpg,What is on the differential?,Chronic sinusitis vs. hemorrhage,train
+vqa_rad_images/train_1647.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/train_1648.jpg,What modality was used for this image?,Mri,train
+vqa_rad_images/train_1649.jpg,Is the lesion ring enhancing?,Yes,train
+vqa_rad_images/test_1650.jpg,Is there free air under the diaphragm?,No,test
+vqa_rad_images/train_1651.jpg,Is this patient lying supine?,Yes,train
+vqa_rad_images/train_1652.jpg,Is the cardiac contour normal in shape?,Yes,train
+vqa_rad_images/train_1653.jpg,Is the pancreas edematous?,Yes,train
+vqa_rad_images/train_1654.jpg,Where are the signals most intense?,Frontal and occipital,train
+vqa_rad_images/test_1655.jpg,Are there rib fractures present?,Yes,test
+vqa_rad_images/train_1656.jpg,Where are the infarcts?,"Basal ganglia, cerebellum, cerebral cortex",train
+vqa_rad_images/train_1657.jpg,Is there air-fluid levels?,Yes,train
+vqa_rad_images/train_1658.jpg,What is the image plane?,Axial,train
+vqa_rad_images/train_1659.jpg,Is there a shift of midline structures?,No,train
+vqa_rad_images/test_1660.jpg,Is the image normal?,No,test
+vqa_rad_images/train_1661.jpg,In what plane is the above image?,Axial,train
+vqa_rad_images/train_1662.jpg,What is abnormal about the image?,White matter plaques,train
+vqa_rad_images/train_1663.jpg,Is there a mediastinal shift?,Yes,train
+vqa_rad_images/train_1664.jpg,Is the contrast in the bowels or the vasculature?,In the bowels,train
+vqa_rad_images/test_1665.jpg,Is there fat stranding?,No,test
+vqa_rad_images/train_1666.jpg,What imaging modality is used?,Plain film xray,train
+vqa_rad_images/train_1667.jpg,What plane is the image in?,Axial,train
+vqa_rad_images/train_1668.jpg,Is there abnormal air present under the diaphragm?,No,train
+vqa_rad_images/train_1669.jpg,Is the skull fractured?,No,train
+vqa_rad_images/test_1670.jpg,Is there contrast in the bowels?,In the bowels,test
+vqa_rad_images/train_1671.jpg,The hypointense nature of the hemorrhage signifies what in terms of the timeline?,Early hemorrhage,train
+vqa_rad_images/train_1672.jpg,Is the spleen present?,On the patient's left,train
+vqa_rad_images/train_1673.jpg,Is the left kidney abnormal?,Yes,train
+vqa_rad_images/train_1674.jpg,How would you describe the R vertebral artery shape?,Short section irregular contour,train
+vqa_rad_images/test_1675.jpg,Is there a pneumothorax present?,No,test
+vqa_rad_images/train_1676.jpg,Are there air fluid levels?,Yes,train
+vqa_rad_images/train_1677.jpg,Is there any adenopathy?,No,train
+vqa_rad_images/train_1678.jpg,Which side of the lungs are hyperinflated?,Bilateral lungs,train
+vqa_rad_images/train_1679.jpg,How many masses are there?,One,train
+vqa_rad_images/test_1680.jpg,Is there evidence of grey matter edema?,Yes,test
+vqa_rad_images/train_1681.jpg,What type of MR image modality is seen?,T2 weighted,train
+vqa_rad_images/train_1682.jpg,Is there fat in these masses?,Yes,train
+vqa_rad_images/train_1683.jpg,How many kidneys are in this image?,2,train
+vqa_rad_images/train_1684.jpg,Is there a fracture of the clavicle?,No,train
+vqa_rad_images/test_1685.jpg,In what plane is the CT scan?,Axial,test
+vqa_rad_images/train_1686.jpg,Is there mass effect from the lesion?,No,train
+vqa_rad_images/train_1687.jpg,The enhancing soft tissue mass and fluid seen in the left upper quadrant is consistent with what pathology?,Abscess,train
+vqa_rad_images/train_1688.jpg,Are the kidneys in this image abnormal?,Yes,train
+vqa_rad_images/train_1689.jpg,Is the mass enhancing?,No,train
+vqa_rad_images/test_1690.jpg,Are the bronchial airways enlarged?,Yes,test
+vqa_rad_images/train_1691.jpg,Is there a shift of midline structures?,Yes,train
+vqa_rad_images/train_1692.jpg,What does this represent?,Hydropneumothorax,train
+vqa_rad_images/train_1693.jpg,Does the patient have a central line placed?,Yes,train
+vqa_rad_images/train_1694.jpg,Does the L sided lesion enhance?,Yes,train
+vqa_rad_images/test_1695.jpg,Which organ contains the air-fluid level?,Stomach,test
+vqa_rad_images/train_1696.jpg,What type of MRI modality is used?,Dwi diffusion weighted,train
+vqa_rad_images/train_1697.jpg,How many masses are there?,One,train
+vqa_rad_images/train_1698.jpg,Are the findings normal?,Yes,train
+vqa_rad_images/train_1699.jpg,What type of thrombosis is shown?,Basilar artery thrombosis,train
+vqa_rad_images/test_1700.jpg,Is the heart too big?,No,test
+vqa_rad_images/train_1701.jpg,Where is the liver?,Right,train
+vqa_rad_images/train_1702.jpg,Do the ventricles have blood in them?,Yes,train
+vqa_rad_images/train_1703.jpg,Is this a normal image?,No,train
+vqa_rad_images/train_1704.jpg,Are the cystic and common bile ducts dilated?,Yes,train
+vqa_rad_images/test_1705.jpg,Is the cerebellum in view?,Yes,test
+vqa_rad_images/train_1706.jpg,Is there contrast used in the above image?,Yes,train
+vqa_rad_images/train_1707.jpg,Is there contrast present in the bowel?,In the bowel,train
+vqa_rad_images/train_1708.jpg,Is there cortical atrophy?,No,train
+vqa_rad_images/train_1709.jpg,Is there cardiomegaly?,No,train
+vqa_rad_images/test_1710.jpg,Are the hepatic lesions ring enhancing?,No,test
+vqa_rad_images/train_1711.jpg,What image modality is used?,Ct,train
+vqa_rad_images/train_1712.jpg,How many masses are there?,One,train
+vqa_rad_images/train_1713.jpg,Anything abnormal in this image?,No,train
+vqa_rad_images/train_1714.jpg,Are the costophrenic angles preserved?,Yes,train
+vqa_rad_images/test_1715.jpg,Is the gall bladder enlarged?,No,test
+vqa_rad_images/train_1716.jpg,Is there contrast used?,No,train
+vqa_rad_images/train_1717.jpg,Is the right diaphragm visualized?,No,train
+vqa_rad_images/train_1718.jpg,What type of contrast agent is used in this MRI?,Gadolinium,train
+vqa_rad_images/train_1719.jpg,Is the abdominal aorta enlarged?,No,train
+vqa_rad_images/test_1720.jpg,Is there restricted diffusion?,No,test
+vqa_rad_images/train_1721.jpg,Is there mass effect?,No,train
+vqa_rad_images/train_1722.jpg,Is there hilar lymphadenopathy?,No,train
+vqa_rad_images/train_1723.jpg,Is a pneumothorax present?,Yes,train
+vqa_rad_images/train_1724.jpg,Is the gastric bubble shown on the left or right side of the patient?,Right side,train
+vqa_rad_images/test_1725.jpg,Does this scan represent an abnormality?,No,test
+vqa_rad_images/train_1726.jpg,Is the heart clearly visible?,No,train
+vqa_rad_images/train_1727.jpg,Where is the opacity located?,"Right of the midline, superior to the right hilum",train
+vqa_rad_images/train_1728.jpg,Are calcifications present?,Yes,train
+vqa_rad_images/train_1729.jpg,Is there evidence of rib fracture?,No,train
+vqa_rad_images/test_1730.jpg,Was contrast used?,Yes,test
+vqa_rad_images/train_1731.jpg,Is the trachea midline?,In the midline,train
+vqa_rad_images/train_1732.jpg,What imaging modality was used?,Ct,train
+vqa_rad_images/train_1733.jpg,Are the findings normal?,No,train
+vqa_rad_images/train_1734.jpg,How big is the mass in cm?,2.5cm x 1.7cm x 1.6cm,train
+vqa_rad_images/test_1735.jpg,Are there rib fractures present?,No,test
+vqa_rad_images/train_1736.jpg,What plane is this image?,Axial,train
+vqa_rad_images/train_1737.jpg,Is the trachea midline?,Yes,train
+vqa_rad_images/train_1738.jpg,Did this patient receive IV contrast?,Yes,train
+vqa_rad_images/train_1739.jpg,Was IV contrast given to the patient?,Yes,train
+vqa_rad_images/test_1740.jpg,Is the CSF radiolucent or radioopaque?,Radiolucent,test
+vqa_rad_images/train_1741.jpg,What is the intensity signal of CSF?,Hypointense,train
+vqa_rad_images/train_1742.jpg,Are the ventricles larger than normal?,Yes,train
+vqa_rad_images/train_1743.jpg,Is there enlargement of the ventricles,Yes,train
+vqa_rad_images/train_1744.jpg,Are there multiple circumferential opacities located throughout all lung fields?,Yes,train
+vqa_rad_images/test_1745.jpg,Does this chest x-ray show signs of diffuse opacities in both right and left lung fields?,Yes,test
+vqa_rad_images/train_1746.jpg,Was this image taken via MRI?,No,train
+vqa_rad_images/train_1747.jpg,"Are pleural opacities located on the left, right, or both sides of the lung?",Both,train
+vqa_rad_images/train_1748.jpg,Are the pleural opacities bilateral or unilateral?,Bilateral,train
+vqa_rad_images/train_1749.jpg,What modality is this image taken?,Mri,train
+vqa_rad_images/test_1750.jpg,Is this image taken from the top slice of the brain?,No,test
+vqa_rad_images/train_1751.jpg,Was this image taken from a superior-most section of the brain?,No,train
+vqa_rad_images/train_1752.jpg,What imaging modality is seen here?,Ct,train
+vqa_rad_images/train_1753.jpg,Was this image taken with an MRI or CT scanner?,Ct,train
+vqa_rad_images/train_1754.jpg,What plane of section is the brain taken in?,Axial,train
+vqa_rad_images/test_1755.jpg,What cut of the brain is this image taken?,Axial,test
+vqa_rad_images/train_1756.jpg,Can you view the colon in this image?,Yes,train
+vqa_rad_images/train_1757.jpg,Is the transverse colon in view?,Yes,train
+vqa_rad_images/train_1758.jpg,Is the CSF enhanced or non enhanced?,Non-enhanced,train
+vqa_rad_images/train_1759.jpg,How is the CSF enhancement characterized?,Non-enhanced,train
+vqa_rad_images/test_1760.jpg,Are the air fluid levels located in colon?,Yes,test
+vqa_rad_images/train_1761.jpg,What plane was this chest film taken in?,Ap,train
+vqa_rad_images/train_1762.jpg,Is this an AP or PA film?,Ap,train
+vqa_rad_images/train_1763.jpg,What is the section level of this image?,Mid abdomen,train
+vqa_rad_images/train_1764.jpg,Where is this slice located in the human body?,Mid abdomen,train
+vqa_rad_images/test_1765.jpg,Is the appendix non-enlarged?,Yes,test
+vqa_rad_images/train_1766.jpg,Is the appendix normal in size?,Yes,train
+vqa_rad_images/train_1767.jpg,What type of radiograph is this?,Chest radiograph,train
+vqa_rad_images/train_1768.jpg,Is this patient rotated?,No,train
+vqa_rad_images/train_1769.jpg,Was the patient positioned inappropriately?,No,train
+vqa_rad_images/test_1770.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",Flair,test
+vqa_rad_images/train_1771.jpg,Is this MRI taken with FLAIR protocol?,Yes,train
+vqa_rad_images/train_1772.jpg,Is this image of a saggital plane?,No,train
+vqa_rad_images/train_1773.jpg,What structure is seen in the left hemidiaphragmatic area?,Sigmoid flexture of the colon,train
+vqa_rad_images/train_1774.jpg,What structure is superimposed on the left hemidiaphragm?,Sigmoid flexture of the colon,train
+vqa_rad_images/test_1775.jpg,Is there right hemidiaphragm elevation?,Yes,test
+vqa_rad_images/train_1776.jpg,Is the right hemidiaphragm higher than the left?,Yes,train
+vqa_rad_images/train_1777.jpg,Is the jejunal wall enlarged?,Yes,train
+vqa_rad_images/train_1778.jpg,Is there thickening of the jejunum,Yes,train
+vqa_rad_images/train_1779.jpg,Where is the gastric bubble located?,Underneath the right hemidiaphragm,train
+vqa_rad_images/test_1780.jpg,Where is the gastric bubble placed?,Underneath the right hemidiaphragm,test
+vqa_rad_images/train_1781.jpg,What was this image taken with?,X-ray,train
+vqa_rad_images/train_1782.jpg,What is the location of the brain mass?,Posterior fossa,train
+vqa_rad_images/train_1783.jpg,Where is the mass located?,Posterior fossa,train
+vqa_rad_images/train_1784.jpg,Is this patient in a supine position?,Yes,train
+vqa_rad_images/test_1785.jpg,Is the patient lying supine?,Yes,test
+vqa_rad_images/train_1786.jpg,Is the heart contour backwards?,Yes,train
+vqa_rad_images/train_1787.jpg,Is the heart contour a mirror image of normal?,Yes,train
+vqa_rad_images/train_1788.jpg,What is the location of the three circular opacities?,Stomach,train
+vqa_rad_images/train_1789.jpg,Where are the three circular opacities located?,Stomach,train
+vqa_rad_images/test_1790.jpg,What organ is this image of?,Brain,test
+vqa_rad_images/train_1791.jpg,Does the left temporal lobe appear normal?,No,train
+vqa_rad_images/train_1792.jpg,Is there a lesion in the left temporal lobe?,Yes,train
+vqa_rad_images/train_1793.jpg,What brain territory is the hemorrhage located?,Right sylvian fissure,train
+vqa_rad_images/train_1794.jpg,Which fissure is the hemorrhage located?,Right sylvian fissure,train
+vqa_rad_images/test_1795.jpg,Is this an axial view of the brain?,Yes,test
+vqa_rad_images/train_1796.jpg,Is this a saggital brain section?,No,train
+vqa_rad_images/train_1797.jpg,Is this a saggital view of the brain?,No,train
+vqa_rad_images/train_1798.jpg,Does the liver contain at least one hypodensity?,Yes,train
+vqa_rad_images/train_1799.jpg,Is there a hypodensity located in the liver?,Yes,train
+vqa_rad_images/test_1800.jpg,What vein is the central venous catheter located in the patient?,Right subclavian vein,test
+vqa_rad_images/train_1801.jpg,Where is the central venous catheter placed?,Right subclavian vein,train
+vqa_rad_images/train_1802.jpg,Was this image taken by x-ray?,No,train
+vqa_rad_images/train_1803.jpg,Is the aorta visible in this section?,Yes,train
+vqa_rad_images/train_1804.jpg,Is the aorta in view?,Yes,train
+vqa_rad_images/test_1805.jpg,Are the kidneys hyper attenuated?,Yes,test
+vqa_rad_images/train_1806.jpg,Do the kidneys show a high level of contrast enhancement?,Yes,train
+vqa_rad_images/train_1807.jpg,Are both kidneys in view?,Yes,train
+vqa_rad_images/train_1808.jpg,Are both kidneys visible?,Yes,train
+vqa_rad_images/train_1809.jpg,Does the appendix appear normal or abnormal?,Normal,train
+vqa_rad_images/test_1810.jpg,Is there appendix normal or abnormal in appearance?,Normal,test
+vqa_rad_images/train_1811.jpg,What plane of the abdomen is this image?,Axial,train
+vqa_rad_images/train_1812.jpg,Is this a chest radiograph?,Yes,train
+vqa_rad_images/train_1813.jpg,Does the heart border appear normal?,Yes,train
+vqa_rad_images/train_1814.jpg,Is there a normal contour of the heart?,Yes,train
+vqa_rad_images/test_1815.jpg,Is this an AP or PA film?,Pa,test
+vqa_rad_images/train_1816.jpg,What form of contrast did the patient receive?,Oral and iv,train
+vqa_rad_images/train_1817.jpg,What types of contrast did this patient have?,Oral and iv,train
+vqa_rad_images/train_1818.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/train_1819.jpg,Is there evidence of cardiomegaly?,No,train
+vqa_rad_images/test_1820.jpg,What cut of the body is this image?,Axial,test
+vqa_rad_images/train_1821.jpg,Is this an AP or PA film?,Pa,train
+vqa_rad_images/train_1822.jpg,How was this film taken?,Pa,train
+vqa_rad_images/train_1823.jpg,Are the ground glass opacities located more in the apex or base of the lung?,Base,train
+vqa_rad_images/train_1824.jpg,What parts of the lung fields contain the most prominent ground glass opacities?,Lower lung fields,train
+vqa_rad_images/test_1825.jpg,How is the artifact in this image categorized?,Motion,test
+vqa_rad_images/train_1826.jpg,What type of artifact is shown in this image?,Motion,train
+vqa_rad_images/train_1827.jpg,What is located in the sigmoid colon?,Diverticuli,train
+vqa_rad_images/train_1828.jpg,What are the findings in the sigmoid colon?,Diverticuli,train
+vqa_rad_images/train_1829.jpg,What brain region demonstrates edema?,Basal ganglia,train
+vqa_rad_images/test_1830.jpg,What area of the brain is edematous?,Basal ganglia,test
+vqa_rad_images/train_1831.jpg,What type of plane is this image of?,Axial,train
+vqa_rad_images/train_1832.jpg,What plane was this image taken in?,Axial,train
+vqa_rad_images/train_1833.jpg,What is the muscle adjacent to the vertebrae?,Psoas major muscle,train
+vqa_rad_images/train_1834.jpg,What muscle surrounds the vertebrae?,Psoas major muscle,train
+vqa_rad_images/test_1835.jpg,What section is this image?,Axial,test
+vqa_rad_images/train_1836.jpg,What plane is this image taken?,Axial,train
+vqa_rad_images/train_1837.jpg,Is there oral contrast located in the colon?,Yes,train
+vqa_rad_images/train_1838.jpg,Is there oral contrast in the colon?,Yes,train
+vqa_rad_images/train_1839.jpg,Is this an axial or saggital view of the brain?,Axial,train
+vqa_rad_images/test_1840.jpg,What cross section of the brain is this image?,Axial,test
+vqa_rad_images/train_1841.jpg,Did this patient receive IV contrast?,Yes,train
+vqa_rad_images/train_1842.jpg,Was this patient given IV contrast?,Yes,train
+vqa_rad_images/train_1843.jpg,What category is the hemmorhage?,Subarachnoid,train
+vqa_rad_images/train_1844.jpg,What type of hemorrhage is shown?,Subarachnoid,train
+vqa_rad_images/test_1845.jpg,Did this patient receive IV contrast?,Yes,test
+vqa_rad_images/train_1846.jpg,Was IV contrast given to the patient?,Yes,train
+vqa_rad_images/train_1847.jpg,Does the CSF have high signal intensity?,Yes,train
+vqa_rad_images/train_1848.jpg,Is there high signal intensity in the CSF?,Yes,train
+vqa_rad_images/train_1849.jpg,What modality is this image taken?,Mri,train
+vqa_rad_images/test_1850.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",Flair,test
+vqa_rad_images/train_1851.jpg,What is the MRI modality depicted in this image?,Flair,train
+vqa_rad_images/train_1852.jpg,What contrast was administered to this patient?,Oral and iv,train
+vqa_rad_images/train_1853.jpg,What types of contrast does this patient have?,Oral and iv,train
+vqa_rad_images/train_1854.jpg,Which half the cerebellum is the largest mass located?,Right,train
+vqa_rad_images/test_1855.jpg,Which side of the cerebellum contains the largest mass?,Right,test
+vqa_rad_images/train_1856.jpg,What organ is this image of?,Brain,train
+vqa_rad_images/train_1857.jpg,Does this image use GI contrast?,Yes,train
+vqa_rad_images/train_1858.jpg,Is this a contrast enhanced image?,Yes,train
+vqa_rad_images/train_1859.jpg,What type of modality was this image taken?,Mri - t2 weighted,train
+vqa_rad_images/test_1860.jpg,What is the MR weighting in this image?,Mri - t2 weighted,test
+vqa_rad_images/train_1861.jpg,Where are the densities identified in the patient?,Posterior to the gastric antrum,train
+vqa_rad_images/train_1862.jpg,What are the hyperattenuations located around the patient?,Ribs,train
+vqa_rad_images/train_1863.jpg,Is there cardiomegaly?,No,train
+vqa_rad_images/train_1864.jpg,Is the heart enlarged?,No,train
+vqa_rad_images/test_1865.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",Flair,test
+vqa_rad_images/train_1866.jpg,What is the imaging modality?,Mr-flair,train
+vqa_rad_images/train_1867.jpg,What are the hyperdense lesions noted at the edges of the aorta?,Calcified atherosclerosis,train
+vqa_rad_images/train_1868.jpg,What are the hyperintensities surrounding the aorta?,Calcified atherosclerosis,train
+vqa_rad_images/train_1869.jpg,What are the internal morphologic features of this mass?,Cystic,train
+vqa_rad_images/test_1870.jpg,Is this a cystic or solid mass?,Cystic,test
+vqa_rad_images/train_1871.jpg,Does this CT use IV contrast material?,No,train
+vqa_rad_images/train_1872.jpg,Is this a contrast or non contrast CT?,Non-contrast,train
+vqa_rad_images/train_1873.jpg,Are the lungs hyperinflated?,Yes,train
+vqa_rad_images/train_1874.jpg,Is there hypoinflation or hyperinflation of the lung,Hyperinflation,train
+vqa_rad_images/test_1875.jpg,Does the left hemidiaphragm appear flat?,Yes,test
+vqa_rad_images/train_1876.jpg,Is there flattening of the left hemidiaphragm?,Yes,train
+vqa_rad_images/train_1877.jpg,Is this a PA film?,Yes,train
+vqa_rad_images/train_1878.jpg,Are the small bubbles of air seen normal or abnormal?,Abnormal,train
+vqa_rad_images/train_1879.jpg,The small bubbles of air seen in the lumen are normal or abnormal?,Abnormal,train
+vqa_rad_images/test_1880.jpg,Is there any costophrenic angle blunting present?,No,test
+vqa_rad_images/train_1881.jpg,Is there presence of any costophrenic angle blunting?,No,train
+vqa_rad_images/train_1882.jpg,What part of the CNS is this image showing?,Brain,train
+vqa_rad_images/train_1883.jpg,Do you see a pleural effusion?,No,train
+vqa_rad_images/train_1884.jpg,Is there a pleural effusion present?,No,train
+vqa_rad_images/test_1885.jpg,Are the ventricles visualized in this image?,No,test
+vqa_rad_images/train_1886.jpg,Are you able to see the ventricles in this image?,No,train
+vqa_rad_images/train_1887.jpg,What is the sequence of this MRI?,T2-weighted,train
+vqa_rad_images/train_1888.jpg,The lesion is located where in this image?,Right lobe of the liver,train
+vqa_rad_images/train_1889.jpg,Where is the lesion located in this image?,Right lobe of the liver,train
+vqa_rad_images/test_1890.jpg,In which vessel is calcification present?,Aorta,test
+vqa_rad_images/train_1891.jpg,The calcification is located in what vessel?,Aorta,train
+vqa_rad_images/train_1892.jpg,What condition is found in the above image?,Right subdural hematoma,train
+vqa_rad_images/train_1893.jpg,What pathology is seen in this image?,Right subdural hematoma,train
+vqa_rad_images/train_1894.jpg,In what organ do you see swelling?,Appendix,train
+vqa_rad_images/test_1895.jpg,What organ is edematous in this image?,Appendix,test
+vqa_rad_images/train_1896.jpg,What pathology is seen in this image?,Soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy,train
+vqa_rad_images/train_1897.jpg,What is wrong with the patient's scan?,Soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy,train
+vqa_rad_images/train_1898.jpg,This image is suspicious of what cancerous pathology?,Hepatocellular carcioma,train
+vqa_rad_images/train_1899.jpg,What cancer does this patient have?,Hepatocellular carcioma,train
+vqa_rad_images/test_1900.jpg,Is this a noncontrast CT?,Yes,test
+vqa_rad_images/train_1901.jpg,The infarcts seen are most likely what type?,Punctate,train
+vqa_rad_images/train_1902.jpg,What types of infarcts are these most likely?,Punctate,train
+vqa_rad_images/train_1903.jpg,Is this a pneumonia vs. pleural effusion?,Pleural effusion,train
+vqa_rad_images/train_1904.jpg,Is a pneumonia or pleural effusion seen in this image?,Pleural effusion,train
+vqa_rad_images/test_1905.jpg,How was this film taken?,Pa,test
+vqa_rad_images/train_1906.jpg,Are the sulci abnormal?,No,train
+vqa_rad_images/train_1907.jpg,Do the sulci look abnormal in this image?,No,train
+vqa_rad_images/train_1908.jpg,"On what side of the body is there pathology, and what is it?",Right sided pleural effusion,train
+vqa_rad_images/train_1909.jpg,What is the pathology?,Right sided pleural effusion,train
+vqa_rad_images/test_1910.jpg,What pathology is seen int his image? ,Right sided pleural effusion,test
+vqa_rad_images/train_1911.jpg,What pathology is seen int his image? What side?,Right sided pleural effusion,train
+vqa_rad_images/train_1912.jpg,On what side of the body is there pathology?,Right sided pleural effusion,train
+vqa_rad_images/train_1913.jpg,What side is the pathology?,Right sided pleural effusion,train
+vqa_rad_images/train_1914.jpg,The image probably had what incidental finding?,Cavum vergae,train
+vqa_rad_images/test_1915.jpg,What was probably found incidentally on this image?,Cavum vergae,test
+vqa_rad_images/train_1916.jpg,Is there deviation in the trachea?,No,train
+vqa_rad_images/train_1917.jpg,Is there tracheal deviation?,No,train
+vqa_rad_images/train_1918.jpg,What organ system is highlighted by contrast?,Gi,train
+vqa_rad_images/train_1919.jpg,Describe the intensity of the abnormality seen in this image? (central vs. surrounding),Central hyperintensity and surrounding hypointensity,train
+vqa_rad_images/test_1920.jpg,How would you describe the central and surrounding intesities of the abnormality seen?,Central hyperintensity and surrounding hypointensity,test
+vqa_rad_images/train_1921.jpg,Is this a CT or an MRI?,Mri,train
+vqa_rad_images/train_1922.jpg,Was a CT or MRI used to take the above image?,Mri,train
+vqa_rad_images/train_1923.jpg,Is the pathology seen hyperintense or hypointense in nature?,Hyperintense,train
+vqa_rad_images/train_1924.jpg,Is the abnormality hyperintense or hypointense?,Hyperintense,train
+vqa_rad_images/test_1925.jpg,This image is taken in what plane?,Axial,test
+vqa_rad_images/train_1926.jpg,The contrast is enhancing what inside the lesion?,Calcifications,train
+vqa_rad_images/train_1927.jpg,What is enhanced by contrast in the lesion?,Calcifications,train
+vqa_rad_images/train_1928.jpg,Describe the density of this lesion?,"5.6cm focal, predominantly hypodense",train
+vqa_rad_images/train_1929.jpg,What is the density of the lesion?,"5.6cm focal, predominantly hypodense",train
+vqa_rad_images/test_1930.jpg,Describe the size of this lesion?,"5.6cm focal, predominantly hypodense",test
+vqa_rad_images/train_1931.jpg,What is the size of the lesion?,"5.6cm focal, predominantly hypodense",train
+vqa_rad_images/train_1932.jpg,Describe the size and density of this lesion?,"5.6cm focal, predominantly hypodense",train
+vqa_rad_images/train_1933.jpg,What is the size and density of the lesion?,"5.6cm focal, predominantly hypodense",train
+vqa_rad_images/train_1934.jpg,What vascular problem is seen above?,Portal vein occlusion,train
+vqa_rad_images/test_1935.jpg,What vein is occluded?,Portal vein,test
+vqa_rad_images/train_1936.jpg,Do you see cardiomegaly?,No,train
+vqa_rad_images/train_1937.jpg,Is cardiomegaly present?,No,train
+vqa_rad_images/train_1938.jpg,Is this an axial plane image?,Yes,train
+vqa_rad_images/train_1939.jpg,Why are there no sulci seen in this image?,There is massive cerebral hemisphere edema,train
+vqa_rad_images/test_1940.jpg,Why do you not see sulci in the image?,There is massive cerebral hemisphere edema,test
+vqa_rad_images/train_1941.jpg,Is this a KUB film?,No,train
+vqa_rad_images/train_1942.jpg,Is a noncontrast CT the first imaging test for a suspected brain bleed?,Yes,train
+vqa_rad_images/train_1943.jpg,What plane is this image in?,Axial,train
+vqa_rad_images/train_1944.jpg,Is the heart size abnormal?,Yes,train
+vqa_rad_images/test_1945.jpg,Are the ventricles an abnormal size?,No,test
+vqa_rad_images/train_1946.jpg,Is the size of the ventricles abnormal?,No,train
+vqa_rad_images/train_1947.jpg,Is there any tracheal deviation present?,No,train
+vqa_rad_images/train_1948.jpg,Is the trachea deviated in this image?,No,train
+vqa_rad_images/train_1949.jpg,This image is consistent with what condition?,Appendicitis,train
+vqa_rad_images/test_1950.jpg,What condition does the patient have?,Appendicitis,test
+vqa_rad_images/train_1951.jpg,In what plane was this image taken?,Axial,train
+vqa_rad_images/train_1952.jpg,What plane was this image taken in?,Axial,train
+vqa_rad_images/train_1953.jpg,The image has an abnormality located where?,Retrocardiac,train
+vqa_rad_images/train_1954.jpg,Where is the abnormality located in this image?,Retrocardiac,train
+vqa_rad_images/test_1955.jpg,Are there any abnormalities seen in the spleen?,No,test
+vqa_rad_images/train_1956.jpg,What is the pathology seen in the spleen?,Nothing,train
+vqa_rad_images/train_1957.jpg,What structure in the left basal ganglia is spared?,Left thalamus,train
+vqa_rad_images/train_1958.jpg,What is spared in the left basal ganglia?,Left thalamus,train
+vqa_rad_images/train_1959.jpg,Pathology seen in this image?,Small subdural hematoma with cerebral edema,train
+vqa_rad_images/test_1960.jpg,What is the condition seen in this image?,Small subdural hematoma with cerebral edema,test
+vqa_rad_images/train_1961.jpg,Are there pleural effusions present?,No,train
+vqa_rad_images/train_1962.jpg,Is there presence of pleural effusions in this patient?,No,train
+vqa_rad_images/train_1963.jpg,Where Is there obstruction present?,Proximal aspect of the appendix,train
+vqa_rad_images/train_1964.jpg,"Where is obstruction present, if any?",Proximal aspect of the appendix,train
+vqa_rad_images/test_1965.jpg,Free air is seen where in this image?,Adjacent to the appendix,test
+vqa_rad_images/train_1966.jpg,Where is the free-air seen in this image?,Adjacent to the appendix,train
+vqa_rad_images/train_1967.jpg,Is this an MRI image?,No,train
+vqa_rad_images/train_1968.jpg,The infarction is likely caused by what vessel?,Left mca,train
+vqa_rad_images/train_1969.jpg,What vessel is likely the cause of this infarction?,Left mca,train
+vqa_rad_images/test_1970.jpg,Is this film taken AP?,No,test
+vqa_rad_images/train_1971.jpg,Are there any abnormalities in the kidneys?,No,train
+vqa_rad_images/train_1972.jpg,Notice any abnormality in the kidneys?,No,train
+vqa_rad_images/train_1973.jpg,What would you call the lesions seen?,Ms plaques,train
+vqa_rad_images/train_1974.jpg,What is the name of the lesions seen in this image?,Ms plaques,train
+vqa_rad_images/test_1975.jpg,Is this a plain film xray?,Yes,test
+vqa_rad_images/train_1976.jpg,Are the costophrenic angles blunted?,No,train
+vqa_rad_images/train_1977.jpg,Is there any blunting of the costophrenic angle(s)?,No,train
+vqa_rad_images/train_1978.jpg,"There is mesenteric lymphadenopathy present, what additional region is seeded?",Peritoneum,train
+vqa_rad_images/train_1979.jpg,"We see mesenteric lymphadenopathy in the above image, where else is there cancer?",Peritoneum,train
+vqa_rad_images/test_1980.jpg,What is the vascular distribution of these infarcts?,All three vascular distributions,test
+vqa_rad_images/train_1981.jpg,Where are the infarcts located?,Diffuse,train
+vqa_rad_images/train_1982.jpg,The pathology seen in this image is typical of what disease?,Multiple sclerosis,train
+vqa_rad_images/train_1983.jpg,What disease does the pathology suggest?,Multiple sclerosis,train
+vqa_rad_images/train_1984.jpg,In what parts of the brain are the lesions located?,Cerebrum and lateral ventricles,train
+vqa_rad_images/test_1985.jpg,Where do you see the lesions?,Cerebrum and lateral ventricles,test
+vqa_rad_images/train_1986.jpg,Any tracheal deviation present?,No,train
+vqa_rad_images/train_1987.jpg,Is there any presence of tracheal deviation?,No,train
+vqa_rad_images/train_1988.jpg,Where is the abnormality located?,Right convexity,train
+vqa_rad_images/train_1989.jpg,Where is the pathology located?,Right convexity,train
+vqa_rad_images/test_1990.jpg,The image shows what abnormality?,Abnormal hyperintensity in the right occipital lobe,test
+vqa_rad_images/train_1991.jpg,What is abnormal in this image?,Abnormal hyperintensity in the right occipital lobe,train
+vqa_rad_images/train_1992.jpg,Is this image a CT or MRI image?,Ct,train
+vqa_rad_images/train_1993.jpg,Is the GI tract is highlighted by contrast?,Yes,train
+vqa_rad_images/train_1994.jpg,Is this a special kind of X-ray?,No,train
+vqa_rad_images/test_1995.jpg,This image is concerning for what lung pathology?,Pneumonia,test
+vqa_rad_images/train_1996.jpg,What lung pathology is this image concerning for?,Pneumonia,train
+vqa_rad_images/train_1997.jpg,Do you see cardiomegaly?,No,train
+vqa_rad_images/train_1998.jpg,Is there cardiomegaly present?,No,train
+vqa_rad_images/train_1999.jpg,The soft-tissue density seen in this image contains what?,Air,train
+vqa_rad_images/test_2000.jpg,What is filling the soft-tissue density seen in this image?,Air,test
+vqa_rad_images/train_2001.jpg,Is this a sagittal plane image?,No,train
+vqa_rad_images/train_2002.jpg,From what do you see stranding?,Fat,train
+vqa_rad_images/train_2003.jpg,What is stranding in this image?,Fat,train
+vqa_rad_images/train_2004.jpg,The image above shows an abnormality where?,Hyperintensity of the left basal ganglia,train
+vqa_rad_images/test_2005.jpg,Where is the abnormality in this image?,Hyperintensity of the left basal ganglia,test
+vqa_rad_images/train_2006.jpg,Is there evidence of left lung field hyperinflation?,Yes,train
+vqa_rad_images/train_2007.jpg,Has the left lung collapsed?,Yes,train
+vqa_rad_images/train_2008.jpg,Is the grey/white matter border well differentiated?,Yes,train
+vqa_rad_images/train_2009.jpg,Is there blurring of the grey-white matter junction?,No,train
+vqa_rad_images/test_2010.jpg,Does the pancreatic head appear enlarged?,Yes,test
+vqa_rad_images/train_2011.jpg,Is the size of the pancreatic head large?,Yes,train
+vqa_rad_images/train_2012.jpg,Is there evidence of mediastinal shift?,No,train
+vqa_rad_images/train_2013.jpg,Is there a midline shift?,No,train
+vqa_rad_images/train_2014.jpg,Is there evidence of hilar enlargement?,No,train
+vqa_rad_images/test_2015.jpg,Is there increased lung markings near the hilum?,No,test
+vqa_rad_images/train_2016.jpg,Is the mass compressing the inferior vena cava?,No,train
+vqa_rad_images/train_2017.jpg,Is the inferior vena cava compressed by the tumor?,No,train
+vqa_rad_images/train_2018.jpg,Are the kidneys normal?,Yes,train
+vqa_rad_images/train_2019.jpg,Are these normal looking kidneys?,Yes,train
+vqa_rad_images/test_2020.jpg,What is happening to the right heart border?,Partial silhouetting,test
+vqa_rad_images/train_2021.jpg,How would you describe the R heart border?,Partial silhouetting,train
+vqa_rad_images/train_2022.jpg,What is the small mass near the left kidney?,Splenule,train
+vqa_rad_images/train_2023.jpg,What is located near the Left kidney,Splenule,train
+vqa_rad_images/train_2024.jpg,Is the right costophrenic angle sharp?,No,train
+vqa_rad_images/test_2025.jpg,Is the right costophrenic angle easily visualized?,No,test
+vqa_rad_images/train_2026.jpg,Are the ventricles symmetrical?,No,train
+vqa_rad_images/train_2027.jpg,Are the ventricles the same size?,No,train
+vqa_rad_images/train_2028.jpg,What does the brighter outer ring of the lesion represent?,Necrosis,train
+vqa_rad_images/train_2029.jpg,What is indicated by the bright ring around the lesion?,Necrosis,train
+vqa_rad_images/test_2030.jpg,Where in relation to the mass is the left kidney located in this image?,Posteriorly,test
+vqa_rad_images/train_2031.jpg,Where is the mass located in relation to the left kidney?,Posteriorly,train
+vqa_rad_images/train_2032.jpg,On which side is air under the diaphragm?,Right,train
+vqa_rad_images/train_2033.jpg,Is free air present under the patient's left or right hemidiaphragm?,Right,train
+vqa_rad_images/train_2034.jpg,Are any ventricles visualized on this image?,Yes,train
+vqa_rad_images/test_2035.jpg,Can you see ventricles?,Yes,test
+vqa_rad_images/train_2036.jpg,Are there any other organs visualized in this image?,Yes,train
+vqa_rad_images/train_2037.jpg,What other organs are present?,The lungs,train
+vqa_rad_images/train_2038.jpg,Which lung are more markings present in?,Right lung,train
+vqa_rad_images/train_2039.jpg,Where are the most lung markings?,Right lung,train
+vqa_rad_images/test_2040.jpg,Are both kidneys visualized?,Yes,test
+vqa_rad_images/train_2041.jpg,Can you see both kidneys in this image?,Yes,train
+vqa_rad_images/train_2042.jpg,Is there evidence of calcification in the pancreas?,No,train
+vqa_rad_images/train_2043.jpg,Is the pancreas calcified?,No,train
+vqa_rad_images/train_2044.jpg,what test or procedure might reveal the diagnosis?,Head/neck ct,train
+vqa_rad_images/test_2045.jpg,What can be done to get to a diagnosis?,Biopsy,test
+vqa_rad_images/train_2046.jpg,What is your differential diagnoses?,"Metastases, infection/abcess, glioblastoma",train
+vqa_rad_images/train_2047.jpg,What are the possible diagnoses?,"Toxoplasma, lymphoma, abscesses, other brain tumors",train
+vqa_rad_images/train_2048.jpg,Which is more likely? Cancer or hemorrhage?,Hemorrhage,train
+vqa_rad_images/train_2049.jpg,Is this cancer or hemorrhage?,Cancer,train
+vqa_rad_images/test_2050.jpg,What is the most likely explanation for a enlarged kidney in this image?,Ureteral obstruction,test
+vqa_rad_images/train_2051.jpg,Why is the right kidney enlarged?,Ureteral obstruction,train
+vqa_rad_images/train_2052.jpg,"what is the alternate name for lens-shaped""""",Lentiform,train
+vqa_rad_images/train_2053.jpg,What term is synonymous with lens-shaped?,Biconvex,train
+vqa_rad_images/train_2054.jpg,What are the hypoattenuated round structures surrounding the veterbral column?,Psoas muscles,train
+vqa_rad_images/test_2055.jpg,What are the structures near the vertebral column?,Psoas muscles,test
+vqa_rad_images/train_2056.jpg,What is the most likely diagnosis?,Epidural hematoma,train
+vqa_rad_images/train_2057.jpg,What is going on with this patient?,Sinusitis,train
+vqa_rad_images/train_2058.jpg,Do you favor a viral process or parasitic process or other?,Viral,train
+vqa_rad_images/train_2059.jpg,Is this a viral or parasitic process?,Parasitic,train
+vqa_rad_images/test_2060.jpg,Is the heart displaced?,No,test
+vqa_rad_images/train_2061.jpg,Is the heart in the wrong position?,No,train
+vqa_rad_images/train_2062.jpg,How do you determine cardiomegaly?,If the heart diameter is greater than half the diameter of the thoracic cavity.,train
+vqa_rad_images/train_2063.jpg,How do you determine if the heart is enlarged?,C-t ratio,train
+vqa_rad_images/train_2064.jpg,the internal gas and enhancing rim suggests what type of lesion?,Abcess,train
+vqa_rad_images/test_2065.jpg,What type of hepatic lesion has internal gas and enhancing rim?,Abcess,test
+vqa_rad_images/train_2066.jpg,"What does tram-track""-ing indictate?""",Bronchiectasis,train
+vqa_rad_images/train_2067.jpg,What is meant by tram-track?,Thickening of bronchi,train
+vqa_rad_images/train_2068.jpg,Is there hyperinflation of the lung(s)?,No,train
+vqa_rad_images/train_2069.jpg,Are the lungs increased in size?,No,train
+vqa_rad_images/test_2070.jpg,Is there an aortic aneurysm?,No,test
+vqa_rad_images/train_2071.jpg,Can an aortic aneurysm be appreciated?,No,train
+vqa_rad_images/train_2072.jpg,How can you tell if contrast has been utilized?,Csf is brightly lit,train
+vqa_rad_images/train_2073.jpg,What are the signs of contrast being used?,Aorta enhancement,train
+vqa_rad_images/train_2074.jpg,Is mass effect obvious?,Yes,train
+vqa_rad_images/test_2075.jpg,Does there seem to be a mass effect?,Yes,test
+vqa_rad_images/train_2076.jpg,The dark space in the central portion of the image represents what structure(s)?,Lateral ventricles,train
+vqa_rad_images/train_2077.jpg,What do the dark spaces in the center show?,Lateral ventricles,train
+vqa_rad_images/train_2078.jpg,Is there a midline shift?,No,train
+vqa_rad_images/train_2079.jpg,Is the trachea shifted?,No,train
+vqa_rad_images/test_2080.jpg,What indicates a pleural effusion?,Costophrenic angle blunting,test
+vqa_rad_images/train_2081.jpg,What is a pleural effusion,Fluid in the pleural space,train
+vqa_rad_images/train_2082.jpg,How can you confirm contrast was used?,Aorta is bright,train
+vqa_rad_images/train_2083.jpg,How do you know if contrast was used?,Enhancement of vessels,train
+vqa_rad_images/train_2084.jpg,Is the vertebra fractured?,No,train
+vqa_rad_images/test_2085.jpg,Is there a vertebral fracture?,No,test
+vqa_rad_images/train_2086.jpg,Which way is the trachea deviating in this image?,Left,train
+vqa_rad_images/train_2087.jpg,Is the trachea deviated to the right or left?,Left,train
+vqa_rad_images/train_2088.jpg,Do you suspect vascular process or a genetic process?,Genetic,train
+vqa_rad_images/train_2089.jpg,Is the etiology genetic or vascular?,Vascular,train
+vqa_rad_images/test_2090.jpg,what shape would the lesion be if this were a subdural hematoma?,Crescent,test
+vqa_rad_images/train_2091.jpg,What shape is the lesion in a subdural hematoma?,Concave,train
+vqa_rad_images/train_2092.jpg,can this patient be managed with medical therapy alone?,No,train
+vqa_rad_images/train_2093.jpg,Will medical therapy be enough?,Yes,train
+vqa_rad_images/train_2094.jpg,what is the pathology?,Hydropneumothorax,train
+vqa_rad_images/test_2095.jpg,What is abnormal in this image?,Hydropneumothorax,test
+vqa_rad_images/train_2096.jpg,What vascular territory is the lesion?,Right mca,train
+vqa_rad_images/train_2097.jpg,In what vascular territory is the lesion located?,Right mca,train
+vqa_rad_images/train_2098.jpg,Is this a vascular lesion,Yes,train
+vqa_rad_images/train_2099.jpg,Does this lesion involve the vascular system?,Yes,train
+vqa_rad_images/test_2100.jpg,What is the foreign body?,A catheter,test
+vqa_rad_images/train_2101.jpg,Please identify the foreign body.,A catheter,train
+vqa_rad_images/train_2102.jpg,is there wall enhancement of the GB?,Yes,train
+vqa_rad_images/train_2103.jpg,Is the gallbladder wall enhanced by contrast?,Yes,train
+vqa_rad_images/train_2104.jpg,Are the lymph nodes enlarged,Yes,train
+vqa_rad_images/test_2105.jpg,Is there hilar lymphadenopathy?,Yes,test
+vqa_rad_images/train_2106.jpg,What neuro deficits will are predicted by image location?,"Quadrantopia, aphasia, memory deficit, etc.",train
+vqa_rad_images/train_2107.jpg,What deficits are suggested by the location of the lesion?,"Motor weakness, sensory deficits, and left neglect",train
+vqa_rad_images/train_2108.jpg,Is this a tension pneumothorax?,No,train
+vqa_rad_images/train_2109.jpg,Does this image show a tension pneumothorax?,No,train
+vqa_rad_images/test_2110.jpg,what is the most likely etiology,Viral/inflammatory,test
+vqa_rad_images/train_2111.jpg,What is most likely causing these lesions?,Cva,train
+vqa_rad_images/train_2112.jpg,where is the pathology?,In the cortex and basal ganglia bilaterally,train
+vqa_rad_images/train_2113.jpg,Where is the pathology located?,In the cortex and basal ganglia bilaterally,train
+vqa_rad_images/train_2114.jpg,Is there a pancreatic pseudocsyst?,No,train
+vqa_rad_images/test_2115.jpg,Is there a pseudocyst in the pancreas?,No,test
+vqa_rad_images/train_2116.jpg,is there tracheal deviation?,No,train
+vqa_rad_images/train_2117.jpg,Is the trachea deviated?,No,train
+vqa_rad_images/train_2118.jpg,what is the pathology,Left lobe mass 1.5 x 1.8 cm,train
+vqa_rad_images/train_2119.jpg,What is abnormal in this image?,Left lobe mass 1.5 x 1.8 cm,train
+vqa_rad_images/test_2120.jpg,How can you tell the mass is hemorrhagic and pushing the optic chiasm?,Not sure,test
+vqa_rad_images/train_2121.jpg,Where is the mass?,Pituitary fossa,train
+vqa_rad_images/train_2122.jpg,What is the hypodensity on the posteriolateral edge of the left kidney?,Nephroblastomatosis,train
+vqa_rad_images/train_2123.jpg,What is seen in the posterolateral L kidney?,Nephroblastomatosis,train
+vqa_rad_images/train_2124.jpg,How can you tell that one side is small Bowen and the other side is large bowel?,Location of the contrast?,train
+vqa_rad_images/test_2125.jpg,How do you know that small bowel and colon are on different sides of midline?,Haustra,test
+vqa_rad_images/train_2126.jpg,Would you expect pleural plaques on other pleural surfaces vs just the hemithoraces?,Not sure,train
+vqa_rad_images/train_2127.jpg,Do you expect the patient to have plaques on other pleura as well?,Maybe,train
+vqa_rad_images/train_2128.jpg,What are the white nodules on bilateral kidneys?,Contrast,train
+vqa_rad_images/train_2129.jpg,What are the hyperintensities seen in the bilateral kidneys?,Contrast,train
+vqa_rad_images/test_2130.jpg,What symptoms would this patient present with?,"Ruq pain, jaundice,weight loss?",test
+vqa_rad_images/train_2131.jpg,What did the patient likely complain of?,Abdominal pain,train
+vqa_rad_images/train_2132.jpg,What are the densities in both mid-lung fields?,Pleural plaques,train
+vqa_rad_images/train_2133.jpg,What do the densities in the lung fields represent?,Pleural plaques,train
+vqa_rad_images/train_2134.jpg,what are defining Radiological features of large bowel?,Air?,train
+vqa_rad_images/test_2135.jpg,How do you distinguish large bowel?,Haustra,test
+vqa_rad_images/train_2136.jpg,How can you tell if it�s the common bile duct vs the cystic duct?,Trace the gallbladder emptying?,train
+vqa_rad_images/train_2137.jpg,What differentiates the common bile duct and cystic duct?,Cystic duct is more tortuous,train
+vqa_rad_images/train_2138.jpg,What are common causes of cystic and cbd obstruction?,"Tumors, gallstones",train
+vqa_rad_images/train_2139.jpg,What can cause these findings on imaging?,"Stones, cancer, infection, anatomic variants",train
+vqa_rad_images/test_2140.jpg,Is gray or white matter highlighted in this image?,Gray matter,test
+vqa_rad_images/train_2141.jpg,"Which is highlighted in this image, white or gray matter?",Gray matter,train
+vqa_rad_images/train_2142.jpg,What lung are the pulmonary nodules in?,Bilateral lungs,train
+vqa_rad_images/train_2143.jpg,Where are the nodules located?,Bilateral lungs,train
+vqa_rad_images/train_2144.jpg,Do the two findings have the same etiology?,Yes,train
+vqa_rad_images/test_2145.jpg,Is there a unified process?,No,test
+vqa_rad_images/train_2146.jpg,What are defining radiological features of the small bowel?,Not sure,train
+vqa_rad_images/train_2147.jpg,How do you identify small bowel?,Plicae circulares,train
+vqa_rad_images/train_2148.jpg,Are there any abnormalities with the shape of the aortic arch?,No,train
+vqa_rad_images/train_2149.jpg,Is the aortic arch shape abnormal?,No,train
+vqa_rad_images/test_2150.jpg,Why does less enhancement mean less acute?,More acute means more inflammation-leading to enhancement?,test
+vqa_rad_images/train_2151.jpg,What makes a lesion less acute?,Less enhancement,train
+vqa_rad_images/train_2152.jpg,How do you know this is a T2 weighted image?,Csf is white.,train
+vqa_rad_images/train_2153.jpg,What tells you that the image is T2?,White versus grey matter brightness,train
+vqa_rad_images/train_2154.jpg,What are the lesions indicative of?,Adenopathy,train
+vqa_rad_images/test_2155.jpg,What are the lesions consistent with?,Infection,test
+vqa_rad_images/train_2156.jpg,Is this an infectious process?,Maybe,train
+vqa_rad_images/train_2157.jpg,Does this represent infectious process?,Yes,train
+vqa_rad_images/train_2158.jpg,Where are the lesions located?,Paratracheal area,train
+vqa_rad_images/train_2159.jpg,Where are the lesions?,Paratracheal area,train
+vqa_rad_images/test_2160.jpg,How common is bilateral Wilms?,Not sure.,test
+vqa_rad_images/train_2161.jpg,About how often do you see bilateral Wilms tumor?,5%,train
+vqa_rad_images/train_2162.jpg,How would you describe the pathology seen in the above image?,"Rounded, well-defined pulmonary nodules varying in size and pattern",train
+vqa_rad_images/train_2163.jpg,What is the pathology seen in this image?,Pulmonary nodules,train
+vqa_rad_images/train_2164.jpg,What is the pathology seen above?,Bilateral pleural effusion,train
+vqa_rad_images/test_2165.jpg,What abnormality is seen in this image?,Bilateral pleural effusion,test
+vqa_rad_images/train_2166.jpg,Is the patient's heart enlarged?,No,train
+vqa_rad_images/train_2167.jpg,Does the heart look enlarged?,No,train
+vqa_rad_images/train_2168.jpg,Is there any bleeding in this patient's brain?,No,train
+vqa_rad_images/train_2169.jpg,Is there bleeding present in this patient's brain?,No,train
+vqa_rad_images/test_2170.jpg,What brain structures would be affected by the lesion in the right frontal area of the brain?,Basal ganglia (caudate and putamen),test
+vqa_rad_images/train_2171.jpg,Which brain structures could be affected by the lesion located in the right frontal brain area?,Basal ganglia (caudate and putamen),train
+vqa_rad_images/train_2172.jpg,Where do we see multiple infarcts in the above image?,Cerebellum,train
+vqa_rad_images/train_2173.jpg,Location of the multiple infarcts?,Cerebellum,train
+vqa_rad_images/train_2174.jpg,What organ system is shown in the above image?,Cardiopulmonary,train
+vqa_rad_images/test_2175.jpg,The image shows what organ system?,Cardiopulmonary,test
+vqa_rad_images/train_2176.jpg,Does the patient have ascites?,Yes,train
+vqa_rad_images/train_2177.jpg,Is there ascites present?,Yes,train
+vqa_rad_images/train_2178.jpg,In what position was the patient in when this image was taken?,Semi-upright position,train
+vqa_rad_images/train_2179.jpg,What position is the patient in for this image?,Semi-upright position,train
+vqa_rad_images/test_2180.jpg,Can gray-white differentiation be well assessed with this image?,No,test
+vqa_rad_images/train_2181.jpg,Is there significant difference between gray and white matter here?,Yes,train
+vqa_rad_images/train_2182.jpg,What indicates there is no pleural effusion present?,Sharp costophrenic angles,train
+vqa_rad_images/train_2183.jpg,What sign determines the absence of a pleural effusion?,Sharp costophrenic angles,train
+vqa_rad_images/train_2184.jpg,Is the occipital lobe visible in this image?,No,train
+vqa_rad_images/test_2185.jpg,Is the occipital lobe present?,No,test
+vqa_rad_images/train_2186.jpg,Is there infiltrate in the sinuses?,No,train
+vqa_rad_images/train_2187.jpg,Are the sinuses abnormal?,No,train
+vqa_rad_images/train_2188.jpg,What lobe is the infarct in?,Right parietal,train
+vqa_rad_images/train_2189.jpg,Which lobe is infarcted,Right parietal,train
+vqa_rad_images/test_2190.jpg,What is the organ pictured superior to the aorta?,Horsehoe kidney,test
+vqa_rad_images/train_2191.jpg,What is above the aorta in this image?,Horsehoe kidney,train
+vqa_rad_images/train_2192.jpg,Where in the cortex are the lesions present?,Diffuse,train
+vqa_rad_images/train_2193.jpg,Which cerebral cortex contains the lesion?,Diffuse,train
+vqa_rad_images/train_2194.jpg,Why is there air seen in the bottom of the image?,Posterior lung seen in the image section,train
+vqa_rad_images/test_2195.jpg,Why is free air present in the image?,Pneumothorax,test
+vqa_rad_images/train_2196.jpg,Is cerebral cortex present in this image?,No,train
+vqa_rad_images/train_2197.jpg,Can the cerebral cortex be visualized at this level?,No,train
+vqa_rad_images/train_2198.jpg,Is the hyperinflation unilateral or bilateral?,Bilateral,train
+vqa_rad_images/train_2199.jpg,Is the lung hyperinflated on one or both sides?,Both sides,train
+vqa_rad_images/test_2200.jpg,Are the lines seen on the exterior or interior of the patient?,Exterior,test
+vqa_rad_images/train_2201.jpg,Are the lines in the image inside or outside of the patient?,Outside,train
+vqa_rad_images/train_2202.jpg,What indicates there is a consolidation in the right lung?,"Blunting of the costophrenic angle, loss of the right hemidiaphragm and right heart border",train
+vqa_rad_images/train_2203.jpg,What is the observed sign of pulmonary consolidation on the right side?,"Blunting of the costophrenic angle, loss of the right hemidiaphragm and right heart border",train
+vqa_rad_images/train_2204.jpg,Name one abnormality in the radiograph.,Increased opacity in the left retrocardiac region,train
+vqa_rad_images/test_2205.jpg,What is one abnormality that can be seen in the image?,Increased opacity in the left retrocardiac region,test
+vqa_rad_images/train_2206.jpg,What is the abnormality?,Right paratracheal mass lesion,train
+vqa_rad_images/train_2207.jpg,What is wrong in this image?,Right paratracheal mass lesion,train
+vqa_rad_images/train_2208.jpg,What abnormal findings are present in this image?,Ring-enhancing lesion,train
+vqa_rad_images/train_2209.jpg,What is the lesion in this image?,Ring-enhancing lesion,train
+vqa_rad_images/test_2210.jpg,Are the lungs clear?,No,test
+vqa_rad_images/train_2211.jpg,Are there lungs free of consolidation?,Yes,train
+vqa_rad_images/train_2212.jpg,Is there fat stranding?,No,train
+vqa_rad_images/train_2213.jpg,Is fat stranding present?,No,train
+vqa_rad_images/train_2214.jpg,Do the lungs appear hyperinflated?,Yes,train
+vqa_rad_images/test_2215.jpg,Is hyperinflation depicted?,Yes,test
+vqa_rad_images/train_2216.jpg,What is wrong with the aortic area?,It is enlarged with prominence of the aortic knob,train
+vqa_rad_images/train_2217.jpg,What pathology is shown in the aorta?,It is enlarged with prominence of the aortic knob,train
+vqa_rad_images/train_2218.jpg,How would you describe the mass on the left kidney?,Well-circumscribed,train
+vqa_rad_images/train_2219.jpg,What is the left kidney mass?,Exophytic cyst,train
+vqa_rad_images/test_2220.jpg,What is the appearance of the liver?,Shrunken and nodular,test
+vqa_rad_images/train_2221.jpg,how would you describe the liver?,Shrunken and nodular,train
+vqa_rad_images/train_2222.jpg,What does the hyperlucency indicate?,Infarcts,train
+vqa_rad_images/train_2223.jpg,What pathology does the hyperlucency represent?,Embolus,train
+vqa_rad_images/train_2224.jpg,Is the bowel distended?,No,train
+vqa_rad_images/test_2225.jpg,Is bowel distension present?,No,test
+vqa_rad_images/train_2226.jpg,Is the cardiac silhouette enlarged?,Yes,train
+vqa_rad_images/train_2227.jpg,Is cardiomegaly present?,Yes,train
+vqa_rad_images/train_2228.jpg,Is there fat stranding present?,No,train
+vqa_rad_images/train_2229.jpg,Is fat stranding depicted in this image?,No,train
+vqa_rad_images/test_2230.jpg,Where are the hyperintensities located?,Cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,test
+vqa_rad_images/train_2231.jpg,What is the location of the hyperintensitites?,Cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,train
+vqa_rad_images/train_2232.jpg,Is the mass in the liver regular or irregular in contour?,Irregular,train
+vqa_rad_images/train_2233.jpg,What is the shape of the liver mass?,Infiltrative,train
+vqa_rad_images/train_2234.jpg,How many ribs are superimposed on the lung fields?,12,train
+vqa_rad_images/test_2235.jpg,How many ribs are present in vertical order on this chest radiograph,12,test
+vqa_rad_images/train_2236.jpg,Is there a midline shift?,No,train
+vqa_rad_images/train_2237.jpg,Is there structural deviation from the midline?,No,train
+vqa_rad_images/train_2238.jpg,Is the circular opacity (located in the middle of this image) found on top of the patient or within the patient?,On top of the patient,train
+vqa_rad_images/train_2239.jpg,Is the opacity located in the middle of the image inside the patient or superficial to the patient's skin?, superficial to the patient's skin,train
+vqa_rad_images/test_2240.jpg,Is there decreased aeration at the apex?,Yes,test
+vqa_rad_images/train_2241.jpg,Is the apical aeration normal or decreased?,Normal,train
+vqa_rad_images/train_2242.jpg,"Is this a T1 weighted, T2 weighted, or FLAIR image?",Flair,train
+vqa_rad_images/train_2243.jpg,"Is this image modality T1, T2, or FLAIR?",Flair,train
+vqa_rad_images/train_2244.jpg,Is this a PA film?,Yes,train
+vqa_rad_images/test_2245.jpg,Is this film taken in a PA modality?,Yes,test
+vqa_rad_images/train_2246.jpg,What is the hypodensity located inside the vertebrae?,Nucleus pulposus,train
+vqa_rad_images/train_2247.jpg,What is the hypo-dense area seen in the vertebrae?,Nucleus pulposus,train

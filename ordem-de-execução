@@ -1,0 +1,8 @@
+pre_proc.py
+fine_tuning.py
+blip.py
+avaliação.py
+
+execução streamlit run vqa_app.py
+vqa_app.py
+
